@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-11-30T11:10:17.084964+00:00'
+  generated_at: '2026-12-01T18:44:57.871144+00:00'
   git:
     branch: main
-    commit: 65cfaa7fb48709d33503999b98e2a78ad43dddf0
-  data_hash: 46cdb15eaf23d2bc3ba2173b11ea4e8e6d9658e4ce2e2d6d6167a6548128b506
+    commit: 010e9c3b7a5c6be48fa2e3a775f37d0c0d73251f
+  data_hash: 688d24eb7a8463fdbfd6ff2310bf8b248eac9614380f613385e2922edc813047
 data:
   Yle Radio 1:
     programmes:
@@ -29,8 +29,9 @@ data:
       - title: Aamuhartaus
         start_time: '2026-12-12T08:25:00+02:00'
         end_time: '2026-12-12T08:35:00+02:00'
-        description: |2-
-           Pastori Heikki Järvi, Baptistiyhdyskunta, Kokkola
+        description: |-
+          "Ajatonta viisautta"
+          Pastori Heikki Järvi, Baptistiyhdyskunta, Kokkola lukee Sananlaskujen kirjaa ja puhuu ikiaikaisesta viisaudesta.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-12T08:35:00+02:00'
         end_time: '2026-12-12T08:40:00+02:00'
@@ -76,6 +77,8 @@ data:
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2026-12-12T11:57:00+02:00'
         end_time: '2026-12-12T12:00:00+02:00'
+        description: |-
+          Matti Turkian (1871-1946) ironinen runo Kirkossa. 
       - title: Yle Uutiset ja sää
         start_time: '2026-12-12T12:00:00+02:00'
         end_time: '2026-12-12T12:05:00+02:00'
@@ -139,9 +142,11 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-12T17:00:00+02:00'
         end_time: '2026-12-12T17:05:00+02:00'
-      - title: Marko Gustafsson
+      - title: 'Marko Gustafsson: Käännekohdissa Jukka Perko'
         start_time: '2026-12-12T17:05:00+02:00'
         end_time: '2026-12-12T17:58:00+02:00'
+        description: |
+          Nykyään kehoitetaan ihmisiä olemaan itselleen armollisia. Saksofonisti Jukka Perko näkee asian toisin päin. ”Minusta on tärkeämpää olla armollinen toisille ja yrittää ymmärtää ja kuunnella muita, vaikka heillä olisi erilainen arvomaailma”, Perko toteaa. Ohjelma on uusinta ajalta 2.4.2026.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-12T17:53:00+02:00'
         end_time: '2026-12-12T18:00:00+02:00'

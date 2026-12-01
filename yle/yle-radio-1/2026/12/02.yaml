@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-11-30T11:10:14.791318+00:00'
+  generated_at: '2026-12-01T18:44:49.638308+00:00'
   git:
     branch: main
-    commit: 65cfaa7fb48709d33503999b98e2a78ad43dddf0
-  data_hash: 46cdb15eaf23d2bc3ba2173b11ea4e8e6d9658e4ce2e2d6d6167a6548128b506
+    commit: 010e9c3b7a5c6be48fa2e3a775f37d0c0d73251f
+  data_hash: 688d24eb7a8463fdbfd6ff2310bf8b248eac9614380f613385e2922edc813047
 data:
   Yle Radio 1:
     programmes:
@@ -142,6 +142,8 @@ data:
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2026-12-02T11:57:00+02:00'
         end_time: '2026-12-02T12:00:00+02:00'
+        description: |-
+          Edith Södergranin runo Ole rauhassa lapseni, suomennos Uuno Kailas. 
       - title: Yle Uutiset ja sää
         start_time: '2026-12-02T12:00:00+02:00'
         end_time: '2026-12-02T12:05:00+02:00'
@@ -150,9 +152,20 @@ data:
         end_time: '2026-12-02T12:40:00+02:00'
         description: |-
           Ylivääpeli Samuel Doen sekä parinkymmenen muun kersantin ja maltillisen sotilasarvon omaavan henkilön tekemä onnistunut sotilasvallankaappaus Liberiassa vuonna 1980 yllätti kaikki, eikä vähiten kaappareita itseään. Yhdysvallat antoi operaatiolle nimen ”onnistunut vahinko”. Toimittaja Raimo Tyykiluodon vieraana kirjailija ja filosofi Leif Sundström. 
-      - title: Politiikkaradio
+      - title: Musiikkikamari
+        start_time: '2026-12-02T12:40:00+02:00'
+        end_time: '2026-12-02T13:00:00+02:00'
+        description: |+
+          Kajanus: Suomalainen rapsodia n:o 1 d-molli (RSO/Leif Segerstam).
+
+          Wagner: Poloneesi D-duuri (Tiina Karakorpi ja Eero Heinonen, piano).
+
+      - title: 'Politiikkaradio: Antoiko EIT uusi linjaus puhtaat paperit Suomen rajalaille?'
         start_time: '2026-12-02T13:00:00+02:00'
         end_time: '2026-12-02T13:30:00+02:00'
+        description: |+
+          Euroopan ihmisoikeustuomioistuimen päätöksen mukaan Puolalla, Latvialla ja Liettualla oli oikeus työntää turvapaikanhakijat takaisin Valko-Venäjän vyöryttäessä siirtolaisia maiden rajan yli syksyllä 2021. Suomessa pääministeri Petteri Orpo (kok.) on hehkuttanut EIT:n päätöstä siunauksena myös Suomen kiistellylle rajalaille. Antaako EIT:n linjaus puhtaat paperit Suomen rajalaille? Painostivatko maat EIT:tä ihmisoikeuksien kannalta kiistanalaiseen ratkaisuun? Aiheesta keskustelevat eduskunnan perustuslakivaliokunnan puheenjohtaja Heikki Vestman (kok.) sekä kansainvälisen oikeuden emeritusprofessori Martti Koskenniemi. Toimittajana on Tapio Pajunen.
+
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-02T13:30:00+02:00'
         end_time: '2026-12-02T13:35:00+02:00'
@@ -196,11 +209,12 @@ data:
           Macha Gharibian: Mana mana.
 
 
-      - title: Kulttuuriykkönen
+      - title: 'Kulttuuriykkönen: Mieli tehokkuuden, tekoälyn ja sosiaalisen median aikakaudella'
         start_time: '2026-12-02T15:00:00+02:00'
         end_time: '2026-12-02T15:58:00+02:00'
-        description: |-
-          Rentoa puhetta, kiinnostavimmat vieraat ja kulttuurin ajankohtaisaiheet debatoitavina. Suorana maanantaista perjantaihin.
+        description: |
+          Mitä uusin tutkimus kertoo mielen toiminnasta nykyajan tehokkuusvaatimusten, tekoälyn ja somen aikakaudella. Mitä siitä seuraa jos ulkoistamme ajattelun koneille? Entä miten ajattelun tavalliset oikopolut voivat johtaa ihmisen uskomuskupliin? 
+          Keskustelemassa tekoälystä kirjoittanut filosofi Pii Telakivi ja uupumuksen historiasta kirjoittanut poliittisen historian dosentti Mona Mannevuo sekä ihmisen ja teknologian vuorovaikutukseen ja mm. outoihin uskomuksiin ja kokemuksiin perehtynyt dosentti Jukka Häkkinen. 
       - title: Yle Uutiset ja sää
         start_time: '2026-12-02T16:00:00+02:00'
         end_time: '2026-12-02T16:07:00+02:00'
@@ -268,7 +282,7 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-02T19:00:00+02:00'
         end_time: '2026-12-02T19:02:00+02:00'
-      - title: Tarmo Peltokoski ja Hong Kongin filharmonikot Musiikkitalossa
+      - title: 'Kotimaisia konsertteja: Tarmo Peltokoski ja Hong Kongin filharmonikot Musiikkitalossa'
         start_time: '2026-12-02T19:02:00+02:00'
         end_time: '2026-12-02T21:00:00+02:00'
         description: |-
@@ -301,9 +315,11 @@ data:
         description: |-
           Marinin viiden naisen hallituksesta tulee kansainvälisen median suosikki. Se joutuu kuitenkin keskelle kriisiä, kun Al-Hol -tapaus ravistelee maata. Maailmalla leviävä koronavirus aiheuttaa uhan myös Suomessa. Mitä tekee Sanna Marin, kun monet valtaapitävät miehet kyseenalaistavat nuoren pääministerin johtajuuden?
           (ensies. v. 2024)
-      - title: 'Ulkolinja-podcast  '
-        start_time: '2026-12-02T23:20:00+02:00'
-        end_time: '2026-12-02T23:39:30+02:00'
+      - title: 'Ulkolinja-podcast:  Ranska ajaa paperittomia maahanmuuttajia yhä ahtaammalle '
+        start_time: '2026-12-02T23:22:05+02:00'
+        end_time: '2026-12-02T23:38:59+02:00'
+        description: |-
+          Ranskassa hallitus on kiristänyt viime vuosina oleskeluluvan saamisen ehtoja voimakkaasti. Tilanne vaikeuttaa paperittomien maahanmuuttajien asemaa ja heistä moni pelkää menettävänsä työpaikkkansa ja asuntonsa. 
       - title: Yöklassinen
         start_time: '2026-12-02T23:40:00+02:00'
         end_time: '2026-12-03T06:30:00+02:00'

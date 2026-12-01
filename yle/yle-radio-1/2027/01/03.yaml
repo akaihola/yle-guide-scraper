@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-11-30T11:10:22.198541+00:00'
+  generated_at: '2026-12-01T18:45:05.012072+00:00'
   git:
     branch: main
-    commit: 65cfaa7fb48709d33503999b98e2a78ad43dddf0
-  data_hash: 46cdb15eaf23d2bc3ba2173b11ea4e8e6d9658e4ce2e2d6d6167a6548128b506
+    commit: 010e9c3b7a5c6be48fa2e3a775f37d0c0d73251f
+  data_hash: 688d24eb7a8463fdbfd6ff2310bf8b248eac9614380f613385e2922edc813047
 data:
   Yle Radio 1:
     programmes:
@@ -83,11 +83,9 @@ data:
         end_time: '2027-01-03T15:00:00+02:00'
         description: |-
           Perusteltuja näkökulmia ajankohtaisiin aiheisiin. Kuuntele ja ylläty, riemastu tai ärsyynny
-      - title: 'Tosi tarina: Jumalan soturit'
+      - title: Tiina Luoman ääni
         start_time: '2027-01-03T15:00:00+02:00'
         end_time: '2027-01-03T15:48:00+02:00'
-        description: |
-          Mikä saa ihmisen jättämään entisen elämänsä ja pukemaan ylleen Pelastusarmeijan univormun? Päivi Leinon tekemässä dokumentissa kolme tuoretta pelastusarmeijalaista kertoo kutsumuksestaan sopan, saippuan ja sielunhoidon äärellä. Uusinta vuodelta 2020
       - title: Musiikkikamari
         start_time: '2027-01-03T15:48:00+02:00'
         end_time: '2027-01-03T16:00:00+02:00'
