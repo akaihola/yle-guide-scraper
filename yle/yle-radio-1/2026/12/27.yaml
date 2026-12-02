@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-01T18:45:02.927348+00:00'
+  generated_at: '2026-12-02T23:57:05.807691+00:00'
   git:
     branch: main
-    commit: 010e9c3b7a5c6be48fa2e3a775f37d0c0d73251f
-  data_hash: 688d24eb7a8463fdbfd6ff2310bf8b248eac9614380f613385e2922edc813047
+    commit: 8d6a50f970ea71b834d588a6a5933d2099de3d95
+  data_hash: 4def1e9322336064fde8b8e02eded47d250e54f48aee283d5b4e57ee6fcabb44
 data:
   Yle Radio 1:
     programmes:
@@ -137,9 +137,11 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-27T19:00:00+02:00'
         end_time: '2026-12-27T19:02:05+02:00'
-      - title: 'Jazzklubin viikon keikka '
+      - title: 'Jazzklubin viikon keikka: Delay Lake JazzBaltica-festivaalilla. '
         start_time: '2026-12-27T19:02:30+02:00'
         end_time: '2026-12-27T20:00:00+02:00'
+        description: |-
+          Äänitetty Maritim Seehotelissa Timmerdorfer Strandissa 27.6.2026.
       - title: Jumalanpalvelus Kangasalan Helluntaiseurakunnasta
         start_time: '2026-12-27T20:00:00+02:00'
         end_time: '2026-12-27T21:00:00+02:00'
