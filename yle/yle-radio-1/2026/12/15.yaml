@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-02T23:57:02.846102+00:00'
+  generated_at: '2026-12-04T02:54:06.334819+00:00'
   git:
     branch: main
-    commit: 8d6a50f970ea71b834d588a6a5933d2099de3d95
-  data_hash: 4def1e9322336064fde8b8e02eded47d250e54f48aee283d5b4e57ee6fcabb44
+    commit: 654edabd58af75f44cedc6892f8fd711b29207e6
+  data_hash: 6a519c34ad67104495f5ae6d8babee909b92fedd43da66b88ad2cd7030281737
 data:
   Yle Radio 1:
     programmes:
@@ -119,11 +119,11 @@ data:
         end_time: '2026-12-15T13:35:00+02:00'
         description: |
           Dany Brillant: Tant qu'il y aura des femmes.
-      - title: Aitiovieras
+      - title: 'Aitiovieras: Balettitanssija Johan Pakkanen on tänä syksynä luonut kauhun tunnelmaa Draculana ja jännitystä Pähkinänsärkijän Hiirikuninkaana'
         start_time: '2026-12-15T13:35:00+02:00'
         end_time: '2026-12-15T14:00:00+02:00'
-        description: |2-
-           Lämminhenkistä keskustelua kulttuurista.
+        description: |-
+          Balettitanssija Johan Pakkanen on tänä syksynä tanssinut Suomen Kansallisbaletissa mm. Draculassa, Hamletissa ja Joutsenlammessa. Jouluisessa Pähkinänsärkijä ja ja Hiirikuningas -baletissa hän on Hiirikuninkaan roolissa. Miia Lahti haastattelee Johan Pakkasta.
       - title: 'Musiikkiaitio: Momento'
         start_time: '2026-12-15T14:00:00+02:00'
         end_time: '2026-12-15T15:00:00+02:00'
@@ -210,7 +210,8 @@ data:
         start_time: '2026-12-15T18:50:00+02:00'
         end_time: '2026-12-15T19:00:00+02:00'
         description: |-
-          Kirjastonhoitaja Virva Suvitie, Ortodoksinen kirkko, Heinävesi
+          "Aikamme on korvaamaton lahja"
+          Kirjastonhoitaja Virva Suvitie, Ortodoksinen kirkko, Heinävedeltä puhuu joulunodotuksesta myös kaipauksen aikana ja kehottaa pysähtymään olennaisen ääreen.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-15T19:00:00+02:00'
         end_time: '2026-12-15T19:02:00+02:00'

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-02T23:57:01.315127+00:00'
+  generated_at: '2026-12-04T02:54:04.158235+00:00'
   git:
     branch: main
-    commit: 8d6a50f970ea71b834d588a6a5933d2099de3d95
-  data_hash: 4def1e9322336064fde8b8e02eded47d250e54f48aee283d5b4e57ee6fcabb44
+    commit: 654edabd58af75f44cedc6892f8fd711b29207e6
+  data_hash: 6a519c34ad67104495f5ae6d8babee909b92fedd43da66b88ad2cd7030281737
 data:
   Yle Radio 1:
     programmes:
@@ -127,11 +127,11 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-09T13:30:00+02:00'
         end_time: '2026-12-09T13:35:00+02:00'
-      - title: 'Aitiovieras:  Kanttori Outi Noponen: Joulun pyhien rauha on keidas työvuoden kierrossa'
+      - title: 'Aitiovieras: Kanttori Outi Noponen: Joulun pyhien rauha on keidas työvuoden kierrossa'
         start_time: '2026-12-09T13:35:00+02:00'
         end_time: '2026-12-09T14:00:00+02:00'
         description: |-
-          Miten kanttori valmistutuu jouluun? Kanttori Outi Noponen Espoon Leppävaaran seurakunnasta kertoo kanttorin työstä niin arkena kuin pyhänä. Haastattelijana on Tuija Kurvinen.
+          Miten kanttori valmistautuu jouluun? Kanttori Outi Noposta Espoon Leppävaaran seurakunnasta haastattelee Tuija Kurvinen.
       - title: 'Musiikkiaitio: Winter serenade'
         start_time: '2026-12-09T14:00:00+02:00'
         end_time: '2026-12-09T15:00:00+02:00'
@@ -161,11 +161,15 @@ data:
 
           Gaby Moreno: Blues de mar.
 
-      - title: Kulttuuriykkönen
+      - title: 'Kulttuuriykkönen: Miksi Michel Foucault puhuttaa edelleen?'
         start_time: '2026-12-09T15:00:00+02:00'
         end_time: '2026-12-09T15:58:00+02:00'
-        description: |-
-          Rentoa puhetta, kiinnostavimmat vieraat ja kulttuurin ajankohtaisaiheet debatoitavina. Suorana maanantaista perjantaihin.
+        description: |
+          Tänä vuonna tulee kuluneeksi sata vuotta ranskalaisen filosofin Michel Foucault’n (1926–1984) syntymästä. Alkuvuodesta ilmestyy suomeksi Didier Eribonin kirjoittaman Foucault-elämäkerran uudistettu ja laajennettu laitos.
+          Foucault oli yksi 1900-luvun vaikutusvaltaisimmista ajattelijoista, ja hän kuuluu edelleen maailman siteeratuimpiin yhteiskunta- ja ihmistieteiden tutkijoihin. Hän tarkasteli tiedon ja vallan suhdetta, seksuaalisuutta sekä sitä, miten yhteiskunnalliset instituutiot ja käytännöt muokkaavat käsitystämme ihmisestä, normaaliudesta ja poikkeavuudesta.
+          Mikä tekee Foucault’n ajattelusta edelleen merkityksellistä yli 40 vuotta hänen kuolemansa jälkeen? Miten hänen ajattelunsa on muuttanut tapaamme ymmärtää yhteiskuntaa ja itseämme? Entä millaista kritiikkiä hänen ajatteluunsa kohdistuu?
+          Kulttuuriykkösessä Foucault’n elämästä, ajattelusta ja vaikutuksesta keskustelevat Helsingin yliopiston dosentti Markku Koivusalo ja sukupuolentutkimuksen emeritaprofessori Tuija Pulkkinen.
+          Ohjelman toimittaa Ville Talola.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-09T16:00:00+02:00'
         end_time: '2026-12-09T16:07:00+02:00'
