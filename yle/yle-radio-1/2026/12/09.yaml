@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-04T02:54:04.158235+00:00'
+  generated_at: '2026-12-05T10:17:17.218169+00:00'
   git:
     branch: main
-    commit: 654edabd58af75f44cedc6892f8fd711b29207e6
-  data_hash: 6a519c34ad67104495f5ae6d8babee909b92fedd43da66b88ad2cd7030281737
+    commit: 92f721c1c37d8aaac698736b86fdfe94d6e01526
+  data_hash: 227b60ed57290e49930dcd09ff8993ce3ffc1b4f0379e4941937665dad33b45f
 data:
   Yle Radio 1:
     programmes:
@@ -15,6 +15,17 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-09T06:30:50+02:00'
         end_time: '2026-12-09T06:50:00+02:00'
+        description: |+
+          Ruotsalainen kansankoraali: Te laaksot, notkot, nouskaa (B.A.M.B.U. -kören/Ann-Catrin Wulff).
+
+          Koraalitoisinto (sov. Lehtoaho): Joutukaa, sielut, on aikamme kallis (virsi 408) (Mikko Salakari, tenori, ja Miikka Lehtoaho, urut).
+
+          Wennerberg: Psalmi n:o 24 (Tehkää korkeiksi portit) (Paavo Rusava, bassobaritoni, Tempori-kuoro/Ognian Vassilev, sekä Juhani Romppanen, urut).
+
+          Lehman: Jumalan suurta rakkautta (Lasse Riutamaa, tenori, Piritta Heinonen, laulu, ja orkesteri/Seppo J. Järvinen, piano).
+
+          Tuntematon (sov. Praetorius): Laulakaa, portit aukaiskaa (Jubilate/Astrid Riska).
+
       - title: Aamuhartaus
         start_time: '2026-12-09T06:50:00+02:00'
         end_time: '2026-12-09T06:59:59+02:00'
@@ -219,6 +230,13 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-09T18:35:00+02:00'
         end_time: '2026-12-09T18:50:00+02:00'
+        description: |+
+          T. Kuusisto: Suomalainen rukous (Soile Isokoski, sopraano, ja Helsingin kaupunginork./John Storgårds).
+
+          Albert: Herra, annat sanassasi (RKK/Timo Nuoranne, ja Harri Viitanen, urut).
+
+          Lauridsen: O magnum mysterium (Voces8). 
+
       - title: Iltahartaus
         start_time: '2026-12-09T18:50:00+02:00'
         end_time: '2026-12-09T19:00:00+02:00'

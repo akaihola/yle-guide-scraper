@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-04T02:54:03.930128+00:00'
+  generated_at: '2026-12-05T10:17:17.026377+00:00'
   git:
     branch: main
-    commit: 654edabd58af75f44cedc6892f8fd711b29207e6
-  data_hash: 6a519c34ad67104495f5ae6d8babee909b92fedd43da66b88ad2cd7030281737
+    commit: 92f721c1c37d8aaac698736b86fdfe94d6e01526
+  data_hash: 227b60ed57290e49930dcd09ff8993ce3ffc1b4f0379e4941937665dad33b45f
 data:
   Yle Radio 1:
     programmes:
@@ -15,6 +15,19 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-08T06:30:50+02:00'
         end_time: '2026-12-08T06:50:00+02:00'
+        description: |+
+          Nordqvist: Joulu (Polyteknikkojen Kamarikuoro Dominante/Seppo Murto, sekä Saara Rautio, harppu). 
+
+          Reger: Nun komm, der Heiden Heiland (Rosalinde Haas, urut).
+
+          Anonyymi: Oi saavu jo, Immanuel (Henna-Mari Sivula, sopraano, Sirkka Rautakoski, altto, Tero Ylönen, tenori, Markku Liukkonen, basso, sekä SRK:n jousiork./Olli Heikkilä).
+
+          Hesse: Jeesus puolees käännyn (Sirkka-Liisa Jussila-Gripentrog, urut).
+
+          Koraalitoisinto: Jeesus, tule luokseni (Herännäisnuorten kuoro/Samuli Korkalainen).
+
+          Kuusisto: Oi saavu, suuri rauhanjuhla (Juha Yli-Knuuttila, baritoni, ja Pietari Korhonen, urut).
+
       - title: Aamuhartaus
         start_time: '2026-12-08T06:50:00+02:00'
         end_time: '2026-12-08T06:59:59+02:00'
@@ -225,6 +238,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-08T18:35:00+02:00'
         end_time: '2026-12-08T18:50:00+02:00'
+        description: |+
+          Löytty: Ilouutinen (Pekka Laukkarinen Trio).
+
+          P. Syrjäniemi: Taivaan viesti (Syrjäniemen perhekuoro/Pekka Syrjäniemi).
+
+          Kansanlaulu: Down to the river to pray (Alison Krauss).
+
+          Häggkvist: Taivas sylissäni (Maria Laakso).
+
       - title: Iltahartaus
         start_time: '2026-12-08T18:50:00+02:00'
         end_time: '2026-12-08T19:00:00+02:00'
@@ -250,9 +272,11 @@ data:
         end_time: '2026-12-08T20:15:00+02:00'
         description: |-
           Ajankohtaista asiaa romaneista.
-      - title: Ulkolinja-podcast
+      - title: 'Ulkolinja-podcast: Brittipopulistit  lopettaisivat turvapaikanhaun kokonaan '
         start_time: '2026-12-08T20:15:00+02:00'
         end_time: '2026-12-08T20:35:00+02:00'
+        description: |-
+          Britanniassa oikeistopopulistinen reformipuolue Reform UK haluaisi lopettaa turvapaikanhakemisen kokonaan. Puolue on nostanut nopeasti kannatustaan tiukalla maahanmuuttovastaisuudellaan.   
       - title: 'Maailman tärkein pieni asia: kitarakeräilijä Henry Lehto'
         start_time: '2026-12-08T20:35:00+02:00'
         end_time: '2026-12-08T20:55:00+02:00'

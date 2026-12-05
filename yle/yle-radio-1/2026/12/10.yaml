@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-04T02:54:04.629424+00:00'
+  generated_at: '2026-12-05T10:17:17.393946+00:00'
   git:
     branch: main
-    commit: 654edabd58af75f44cedc6892f8fd711b29207e6
-  data_hash: 6a519c34ad67104495f5ae6d8babee909b92fedd43da66b88ad2cd7030281737
+    commit: 92f721c1c37d8aaac698736b86fdfe94d6e01526
+  data_hash: 227b60ed57290e49930dcd09ff8993ce3ffc1b4f0379e4941937665dad33b45f
 data:
   Yle Radio 1:
     programmes:
@@ -15,6 +15,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-10T06:30:50+02:00'
         end_time: '2026-12-10T06:50:00+02:00'
+        description: |+
+          Tuntematon: Valmistu, Herran kansa (virsi 7) (RKK/Timo Nuoranne, Harri Viitanen, urut, ja Mika Suihkonen, barokkisello).
+
+          Hultman: Nyt riemuiten laulaa mun sydämeni (Musica Fidei/Tomi Aalto, ja Matti Pesonen, piano).
+
+          Koraalitoisinto (sov. Peltoniemi): Pyhä kirkkaus, autuas aamumme koi (Oulun körttiopiskelijoiden kuoro/Juho Peltoniemi).
+
+          Köhler - Asikainen: Nyt sytytämme kynttilän (Hannes Asikainen, kitara).
+
       - title: Aamuhartaus
         start_time: '2026-12-10T06:50:00+02:00'
         end_time: '2026-12-10T06:59:59+02:00'
@@ -101,9 +110,15 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-10T12:00:00+02:00'
         end_time: '2026-12-10T12:05:00+02:00'
-      - title: Maailma tarinoina
+      - title: 'Maailma tarinoina: Miksi Mulholland Drive vainoaa meitä yhä?'
         start_time: '2026-12-10T12:05:00+02:00'
         end_time: '2026-12-10T13:00:00+02:00'
+        description: |-
+          David Lynch edusti amerikkalaistaiteilijoiden sukupolvea, joka koki vetoa itämaiseen henkisyyteen vaihtoehtona aiemmille uskomuksille ja arvoille. Tämä näkyi ohjaajan elämässä ja tuotannossa, kuten elokuvassa Mulholland drive, joka sekin nyrjäyttää katsojan odotukset elokuvakerronnasta unenomaisella maailmallaan. Miten Lynchin taidetta voi tulkita myytin ja rituaalin käsitteiden kautta? Miksi Lynch kuvasi henkisessä hajoamispisteessä olevia naisia ja Hollywoodin pimeää puolta? Voiko ohjaajaa kritisoida kulttuurisesta omimisesta tai seksismistä?
+
+          David Lynchin omaleimaista tyyliä ja vaikuttimia sen taustalla hahmottavat Marja Vehkasen vieraina kirjailija, toimittaja Jani Saxell ja sosiaali- ja kulttuuriantropologi Emmi Huhtaniemi.
+
+          Ohjelma on uusinta kesäkuulta 2026.
       - title: Politiikkaradio
         start_time: '2026-12-10T13:00:00+02:00'
         end_time: '2026-12-10T13:30:00+02:00'
@@ -147,10 +162,44 @@ data:
 
           Lepistö: Waltz for Eino (Markku Lepistö, harmonikka).
 
-      - title: Kulttuuriykkönen
+      - title: 'Kulttuuriykkönen: Talven taidevinkit'
         start_time: '2026-12-10T15:00:00+02:00'
         end_time: '2026-12-10T15:58:00+02:00'
         description: |-
+          Jouluna ja vuodenvaihteessa on aikaa käydä taidenäyttelyissä. Valitsimme talven kiinnostavimmat näyttelyt eri puolilta Suomea. 
+
+          Syksyn rohkeimpiin ja suosituimpiin taidenäyttelyihin kuuluu Kiasman katsaus Emma Ainalan värikkääseen ja virkistävän provosoivaan taiteeseen. Näyttelyn nimi Like a Prayer viittaa Ainalan mukaan sekä maalaamiseen että teosten katsomiseen. Mitä vähäpukeisten, iloittelevien ja jopa eläimiksi muuttuvien tyttöjen ja naisten mielissä tapahtuu? Millä tavalla taidehistoria ja muoti saavat uuden muodon Emma Ainalan öljyvärimaalauksissa? Miksi Ainala kuvaa metamorfooseja? Millä tavalla hänen taiteensa ottaa kantaa aikamme ilmiöihin kuten misogyniaan, narsismiin ja sosiaalisen median kuvastoon?
+
+          Emma Ainala: Like a Prayer. Kiasma, Helsinki 9.10.2026–14.2.2027 
+
+          Martta Wendelin (1893–1986) kuuluu suomalaisten kestosuosikkeihin. Hänen Kotiliesi-lehteen tekemänsä pehmeät, akvarellimaiset kansikuvat ovat tehneet hänestä laajasti tunnetun. Niistä on tullut myös keräilykohteita. Kotiliettä Wendelin kuvitti vuodesta 1923, ja hänen uransa huippu oli 1930-luvulla. Hän jatkoi kuvitusten tekoa vielä 1950-luvulle asti.
+
+          Wendelin piirsi usein naishahmoja, jotka olivat ajan naiskäsityksen mukaisia. Millä tavalla tuon ajan naisellisuus ja muoti näyttivät hänen tulkitsemana? Millainen hänen elämäntarinansa ja persoonansa oli?
+
+          Martta Wendelinin joulu. Heinolan Kaupunginmuseo 21.11.2026 – 6.1.2027 ja Taidemuseo 10.12.2026 – 6.1.2027
+
+          Karjalaisuuksia on poikkitaiteellinen ja raikas katsaus karjalaisuuteen ajastamme käsin. Kysymykset juurista, identiteetistä ja ylisukupolvisesta muistista ovat nousseet näyttelyn teemaksi. Viime vuosina, erityisesti Ukrainaan kohdistuneen hyökkäyssodan jälkeen, kiinnostus oman suvun historiaan ja Karjalan pakkomuuton vaikutuksiin on kasvanut, todetaan näyttelyn kuvauksessa. Millä tavalla Suvi Saloniemen omat karjalaiset juuret ovat heränneet henkiin tämän näyttelyn myötä? 
+
+          Millaisen karjalaisuuden modernin näyttelyn taiteilijat ovat yhdessä luoneet? Useat heistä ovat toisen ja kolmannen sukupolven siirtokarjalaisia tai -pakolaisia. Mitä erityistä on karjalaisuudesta ammentavassa nykytaiteessa ja muodissa? Miksi hiljaisuus ja suru ovat läsnä karjalaisuudessa ilon ja punaisen värin rinnalla? Yhden yhtenäisen määritelmän sijaan puhutaan karjalaisuuksista. 
+
+          Karjalaisuuksia. Malva, Lahti 11.12.2026-2.5.2027
+
+          Lontoossa ja Italiassa asuva kuvataiteilija Emma Talbot (s. 1969) tarkastelee taiteessaan ihmisen moninaisia suhteita luontoon ajassa, jota määrittävät itsekkyys, ilmastokriisi, luontokato ja teknologinen murros. Millä tavalla Talbotin omat kokemukset ja pohdinta laajenevat henkilökohtaisesta kohti yhteistä muodostaen kertomuksia ajastamme? Miksi hän on valinnut piirtämisen?  Näyttelyssä on hänelle tyypillisiä silkille tehtyjä maalauksia, tilataideteoksia ja piirroksia.
+
+          Näyttelyssä nähdään suosittu animaatio Et ole keskipiste, jossa teoksen kertoja kokee maailmaan erilaisten eläimien ja hyönteisten kautta. Mitä Talbot haluaa teoksellaan kertoa meistä ihmisistä ja miksi hän nostaa eläimet keskiöön?
+          Emma Talbotin teoksissa ihminen ei asetu maailman keskipisteeksi. Mikä on ihmisen rooli hänen taiteellisessa maailmankaikkeudessa? Millainen asema Emma Talbotilla on Englannin taidemaailmassa?
+
+          Emma Talbot - Et ole keskipiste. HAM, Helsinki 09.10.2026 -25.04.2027 
+
+          Valon arkkitehtuuria -näyttely syventyy kahden luovan tekijän, arkkitehti Alvar Aallon ja metalliseppämestari Viljo Hirvosen yhteistyön tuloksena syntyneisiin valaisimiin. Alvar Aallon (1898–1976) rakennuksissa valolla ja valaisimilla on tärkeä rooli. Hänen kokonaissuunnittelun ajatukseen kuului, että valaisimet ovat merkittävä osa arkkitehtuuria. Monet tuntevat Aallon lempinimillä kutsutut lamput kuten Mehiläispesän, Enkelinsiiven, Nauriin, Juolukan tai Lentävän lautasen. Mikä on tyypillistä Aallon valaisimille?
+          Valon arkkitehtuuria -näyttelyn ovat kuratoineet Minttu Vesala ja Hokke Långstedt. Näyttelyssä nähdään Aallon suunnittelemia uniikkivalaisimia, prototyyppejä ja klassikoita. Millaisista tunnetuista kohteista nämä valaisimet ovat kotoisin?
+
+          Valon arkkitehtuuria. Aalto2 -museokeskuksen Taidehalli, Jyväskylä 9.12.2026 – 21.3.2027 
+
+          Ohjelman vieraina ovat kuraattorit Suvi Saloniemi, Riitta Koskinen, Anna Mustonen ja Kati Kivinen. 
+
+          Ohjelman juontaa Pia-Maria Lehtola. 
+
           Rentoa puhetta, kiinnostavimmat vieraat ja kulttuurin ajankohtaisaiheet debatoitavina. Suorana maanantaista perjantaihin.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-10T16:00:00+02:00'
@@ -210,6 +259,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-10T18:35:00+02:00'
         end_time: '2026-12-10T18:50:00+02:00'
+        description: |+
+          O. Mäki-Reini: Sun nimesi (Eve ja Ossi).
+
+          S. Heikkilä: Ilojuhla (Sakari Heikkilä ja yhtye).
+
+          Holmén: Maranata (Gospel Covertajat, ja Tulus/Esa Jaakkola).
+
+          Itävaltalainen kansanl.(sov. Kröger - Jauhiainen): Maria, Herran piikanen (Tuire Nyyssönen, laulu, Anu Kiviranta, taustalaulu, Mira Kröger, saksofoni, Ossi Jauhiainen, piano, Jussi Koljonen, basso, ja Antti-Pekka Rissanen, rummut).
+
       - title: Iltahartaus
         start_time: '2026-12-10T18:50:00+02:00'
         end_time: '2026-12-10T19:00:00+02:00'
