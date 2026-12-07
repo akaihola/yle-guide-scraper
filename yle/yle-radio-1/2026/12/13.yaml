@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-06T09:57:56.895653+00:00'
+  generated_at: '2026-12-07T11:03:02.608112+00:00'
   git:
     branch: main
-    commit: 156f2d7e402934525ce26c50d51b47b2e6ae0f55
-  data_hash: d0090345b7c213d768480efaf2daef34e7909546a1c19fb8dab806b126c90ab0
+    commit: 3edc62d28bec9b36ec09e03f096be27f094a1161
+  data_hash: e1701b2455e011aa74a1cfebbf03d95ceae232601adb9f6b261e1a29fe9d5f1e
 data:
   Yle Radio 1:
     programmes:
@@ -33,6 +33,17 @@ data:
       - title: Aamusoitto
         start_time: '2026-12-13T09:03:00+02:00'
         end_time: '2026-12-13T09:53:00+02:00'
+        description: |+
+          J.S. Bach: Preludi sarj. soolosellolle n:o 6 D-duuri (Janos Starker).
+
+          Mozart: Rondo pianolle a-molli (Richard Goode). 
+
+          Koechlin: Sonatiini oboe d'amorelle ja kamariorkesterille n:o 1 (Matthias Arter, oboe, Amar-jousikvartetti, Arion-puhallinkvintetin jäseniä, sekä Priska Zaugg, harppu, Muriel Gross-Schweizer, alttoviulu ja Sabine Bärtschi, sello).
+
+          Locatelli: Concerto grosso G-duuri (Kamarikonsertto) (Amsterdamin barokkiork./Ton Koopman, cembalo).
+
+          S. Dussek: Sonaatti harpulle C-duuri (Floradela Sacchi).
+
       - title: Tervetuloa jumalanpalvelukseen
         start_time: '2026-12-13T09:56:00+02:00'
         end_time: '2026-12-13T09:59:00+02:00'
