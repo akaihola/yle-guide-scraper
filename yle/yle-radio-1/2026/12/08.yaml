@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-07T11:02:58.434154+00:00'
+  generated_at: '2026-12-08T12:52:45.794769+00:00'
   git:
     branch: main
-    commit: 3edc62d28bec9b36ec09e03f096be27f094a1161
-  data_hash: e1701b2455e011aa74a1cfebbf03d95ceae232601adb9f6b261e1a29fe9d5f1e
+    commit: ffc9dcf305ff13a8f1d9c584807c7125191bd21d
+  data_hash: 75d42c231a77002524fbdb3079cf524b4c08ddb3b65af265c1a59621966117bf
 data:
   Yle Radio 1:
     programmes:
@@ -51,6 +51,8 @@ data:
 
           Kuusisto: Oi saavu, suuri rauhanjuhla (Juha Yli-Knuuttila, baritoni, ja Pietari Korhonen, urut).
 
+          Studiossa Inari Tilli.
+
       - title: Aamuhartaus
         start_time: '2026-12-08T06:50:00+02:00'
         end_time: '2026-12-08T06:59:59+02:00'
@@ -91,12 +93,37 @@ data:
 
           Raitio: Scherzo (Kotikissa) (Tapiola Sinfonietta/Tuomas Hannikainen).
 
+          Juontajana Inari Tilli.
+
       - title: Yle Uutiset ja sää
         start_time: '2026-12-08T08:00:00+02:00'
         end_time: '2026-12-08T08:07:00+02:00'
       - title: Radio 1:n aamu
         start_time: '2026-12-08T08:07:00+02:00'
         end_time: '2026-12-08T09:00:00+02:00'
+        description: |
+          Juontajana Paula Jokimies. Ohjelmassa soineet kappaleet:
+
+          Ikonen, Pellinen: Juosta (feat. Seela Sella) (Aili Ikonen).
+
+          Timonen: Polska in red (Vilma Timonen).
+
+          E. Järvelä: Kultaneito (SibA Folk Big Band).
+
+          Lehto: Viulu ja viinantilkka (Polka Chicks).
+
+          Teppo Repo: Inkerin valssi.
+
+          Kansanlaulu: Aamulla varhain (Hyljätyn valitus) (Satu Lii).
+
+          Kärki: Therefore I am sad (Jukka Perko, alttosaksofoni, ja Iiro Rantala, piano). 
+
+          Desiree Saarela: Alma Skog.
+
+          Saarenkylä, Viivi-Maria, Piirainen, J-P: Polska Northflip (Northflip!).
+          Mäenpää: Sellainen (Josen Pimeä Puoli).
+
+          Kuki: Siimes (Kuki Groupe). 
       - title: 'Yle Uutiset '
         start_time: '2026-12-08T09:00:00+02:00'
         end_time: '2026-12-08T09:03:00+02:00'
@@ -140,7 +167,7 @@ data:
         start_time: '2026-12-08T11:57:00+02:00'
         end_time: '2026-12-08T12:00:00+02:00'
         description: |-
-          Finlandia-hymin sanat. Oopperalaulaja Väinö Sola laati sanat Sibeliuksen Finlandiaan jo vuonna 1937 - lähinnä vapaamuurarien käyttöön.  
+          Finlandia-hymin sanat. Oopperalaulaja Väinö Sola laati sanat Sibeliuksen Finlandiaan jo vuonna 1937 - lähinnä vapaamuurarien käyttöön. Lukijana Inari Tilli.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-08T12:00:00+02:00'
         end_time: '2026-12-08T12:05:00+02:00'
@@ -155,9 +182,13 @@ data:
         description: |
           Pasi Heikura vertailee Harry Potter -loitsuja suomalaiseen loitsuperinteeseen uskontotieteilijä Risto Pulkkisen kanssa. Ohjelmassa selviää myös, kuinka käy, kun tuulettimeen osuu öljyä, sekä voiko moduulitalo käydä ja kukkua?
           Ohjelman ovat toimittaneet Pasi Heikura ja Tina Cavén.
-      - title: Politiikkaradio
+      - title: 'Politiikkaradio: SDP ja perussuomalaiset säästäjinä'
         start_time: '2026-12-08T13:00:00+02:00'
         end_time: '2026-12-08T13:30:00+02:00'
+        description: |-
+          Syytökset ovat viuhuneet, kun puolueet ovat julkaisseet ehdotuksiaan julkisen talouden paikkaamisesta ensi vaalikaudella. 
+          Mitä SDP:n ja perussuomalaisten säästölistoissa jää sanomatta? Kuka käänsi takkia eniten?
+          Aiheesta ovat puhumassa SDP:n talousvastaava Joona Räsänen ja perussuomalaisten varapuheenjohtaja Joakim Vigelius. Toimittajana on Antti Pilke. Suora lähetys.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-08T13:30:00+02:00'
         end_time: '2026-12-08T13:35:00+02:00'
@@ -173,7 +204,7 @@ data:
         start_time: '2026-12-08T14:00:00+02:00'
         end_time: '2026-12-08T15:00:00+02:00'
         description: |+
-          Juontajana Miia Lahti. Lähde mukaan musiikin maailmankiertueelle. Kirjailija Markku Heikkilä koki suuren elämyksen kuunnellessaan virolaisen kuoron esittämää Finlandiaa vuonna 1991. Ohjelman ensilähetys oli 22.7.26.
+          Juontajana Miia Lahti. Lähde mukaan musiikin maailmankiertueelle. Kirjailija Markku Heikkilä koki suuren elämyksen kuunnellessaan virolaisen kuoron esittämää Finlandiaa vuonna 1991. Ohjelma on ote 22.7.26 lähetetystä haastattelusta.
           Toimittajana tässä on Juha Virtanen.
 
 
@@ -249,7 +280,8 @@ data:
         start_time: '2026-12-08T17:05:00+02:00'
         end_time: '2026-12-08T17:30:00+02:00'
         description: |-
-          Otsikoiden takana joka arkipäivä.
+          Koijärvi-liike kokosi aikoinaan yhteen ympäristöaktivisteja muuttamaan maailma, heidän työkalupakkiin kuului muun muassa itsensä köyttäminen kaivinkoneisiin. Toiminnalla oli vaikutuksia, ja liikettä pidetään alkuna vihreiden järjestäytymiseksi poliittiseksi puolueeksi. 
+          Mutta miltä kuulostaa, että ympäristöasioihin vaikutetaan oikeussaleissa? Leonard Wilhelmuksen haastateltavana on lakiasiaintoimisto Maailman toimitusjohtaja Laura Kolehmainen.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-08T17:30:00+02:00'
         end_time: '2026-12-08T17:35:00+02:00'
@@ -290,11 +322,12 @@ data:
       - title: Musiikkikamari
         start_time: '2026-12-08T19:30:00+02:00'
         end_time: '2026-12-08T20:00:00+02:00'
-      - title: Romano mirits
+      - title: 'Romano mirits: Helsingin poliisisoittokunta ja romaniartistit juhlistavat yhdessä kansainvälistä romanipäivää 8.4.2027'
         start_time: '2026-12-08T20:00:00+02:00'
         end_time: '2026-12-08T20:15:00+02:00'
-        description: |-
-          Ajankohtaista asiaa romaneista.
+        description: |
+          Musiikin tekeminen ja yhdessä soittaminen yhdistää romaniväestöä laajasti ja on myös vahva yhteinen nimittäjä poliisisoittokuntaan päin, siksi juhlakonsertti romanitaustaisilla solisteilla on hyvä työkalu.
+          Helsingin poliisilaitos/Helsingin poliisisoittokunta, sosiaali- ja terveysministeriö sekä romaniasiain neuvottelukunta rakentavat juhlakonsertin 8.4.2027 Helsinkiin kansainvälisen romanipäivän juhlistamiseksi Finlandia-talolla. Konsertin idean synnystä, romaniväestön ja valtionhallinon suhteiden ja yhteistyön merkityksestä ovat toimittajan kanssa keskustelemassa ylikapellimestari Sami Ruusuvuori ja intendentti Lassi Ikäheimo. Toimittajana on Janette Grönfors.
       - title: 'Ulkolinja-podcast: Brittipopulistit  lopettaisivat turvapaikanhaun kokonaan '
         start_time: '2026-12-08T20:15:00+02:00'
         end_time: '2026-12-08T20:35:00+02:00'
@@ -305,15 +338,21 @@ data:
         end_time: '2026-12-08T20:55:00+02:00'
         description: |-
           Kauniista kitarasta tulee hyvä mieli, sanoo kitarakeräilijä Henry Lehto. Toimittajana Maija Salminen. 
-      - title: 'Politiikkaradio '
+      - title: 'Politiikkaradio: SDP ja perussuomalaiset säästäjinä'
         start_time: '2026-12-08T21:00:00+02:00'
-        end_time: '2026-12-08T21:30:00+02:00'
-      - title: Aitiovieras
-        start_time: '2026-12-08T21:31:00+02:00'
-        end_time: '2026-12-08T21:55:00+02:00'
+        end_time: '2026-12-08T21:30:25+02:00'
+        description: |-
+          Syytökset ovat viuhuneet, kun puolueet ovat julkaisseet ehdotuksiaan julkisen talouden paikkaamisesta ensi vaalikaudella. 
+          Mitä SDP:n ja perussuomalaisten säästölistoissa jää sanomatta? Kuka käänsi takkia eniten?
+          Aiheesta ovat puhumassa SDP:n talousvastaava Joona Räsänen ja perussuomalaisten varapuheenjohtaja Joakim Vigelius. Toimittajana on Antti Pilke. Suora lähetys.
+      - title: 'Aitiovieras: Digitaalisen kulttuurin professori Jaakko Suominen: "Aina on pelätty, että vanhat pelaamisen muodot jäävät sivuun - näin ei ole tapahtunut"'
+        start_time: '2026-12-08T21:31:14+02:00'
+        end_time: '2026-12-08T21:57:35+02:00'
+        description: |-
+          Turun yliopiston digitaalisen kulttuurin professori Jaakko Suominen on perehtynyt mm. pelimuistoihimme ja peliperintöömme. Mitä pelaaminen kertoo meistä, kulttuuristamme ja yhteiskunnastamme ? Jarmo Laitaneva haastattelee.
       - title: Uudet levyt
-        start_time: '2026-12-08T21:56:00+02:00'
-        end_time: '2026-12-08T22:45:48+02:00'
+        start_time: '2026-12-08T21:58:37+02:00'
+        end_time: '2026-12-08T22:45:38+02:00'
         description: |-
           Rautavaara: Etydit (Tähe-Lee Liiv, piano).
 
@@ -322,6 +361,19 @@ data:
           Nuñez (sov.): Arrangements of yiddish folk songs (Pinja Nuñez, sello, Eeva Oksala, viulu, Riitta-Liisa Ristiluoma, alttoviulu, ja Kati Salovaara, kontrabasso).
 
           Ohjelman on toimittanut Markus Virtanen.
+      - title: Radio 1 soi
+        start_time: '2026-12-08T22:50:01+02:00'
+        end_time: '2026-12-08T23:04:50+02:00'
+        description: |+
+          Ravel: Narrin aamulaulu (Dallasin SO/Eduardo Mata).
+
+          J.S. Bach: Adagio viulukonsertosta E-duuri (Hilary Hahn ja Los Angelesin kamariork./Jeffrey Kahane).
+
+      - title: '12 diktaattoria: Kunniatohtori Samuel Doe'
+        start_time: '2026-12-08T23:04:50+02:00'
+        end_time: '2026-12-08T23:39:08+02:00'
+        description: |-
+          Ylivääpeli Samuel Doen sekä parinkymmenen muun kersantin ja maltillisen sotilasarvon omaavan henkilön tekemä onnistunut sotilasvallankaappaus Liberiassa vuonna 1980 yllätti kaikki, eikä vähiten kaappareita itseään. Yhdysvallat antoi operaatiolle nimen ”onnistunut vahinko”. Toimittaja Raimo Tyykiluodon vieraana kirjailija ja filosofi Leif Sundström. 
       - title: Suomalaisen musiikin Yöklassinen
         start_time: '2026-12-08T23:40:00+02:00'
         end_time: '2026-12-09T06:30:00+02:00'

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-07T11:03:02.608112+00:00'
+  generated_at: '2026-12-08T12:52:55.340848+00:00'
   git:
     branch: main
-    commit: 3edc62d28bec9b36ec09e03f096be27f094a1161
-  data_hash: e1701b2455e011aa74a1cfebbf03d95ceae232601adb9f6b261e1a29fe9d5f1e
+    commit: ffc9dcf305ff13a8f1d9c584807c7125191bd21d
+  data_hash: 75d42c231a77002524fbdb3079cf524b4c08ddb3b65af265c1a59621966117bf
 data:
   Yle Radio 1:
     programmes:
@@ -142,14 +142,17 @@ data:
         description: |-
           Merinäkymiä, taivaan tähti ja kuutamo Jupiterissa soivat suomalaisen musiikin päivänä.
           Eva Tigerstedt avaa polkuja musiikkiin.
-      - title: Uusiutuva tiede
+      - title: 'Uusiutuva tiede: Oikeushistoria – miehet mestattiin, naiset hukutettiin'
         start_time: '2026-12-13T22:58:00+02:00'
         end_time: '2026-12-13T23:28:00+02:00'
-      - title: Romano mirits
+        description: |-
+          Länsimainen oikeusperinne ponnistaa erittäin vahvasti roomalaisesta oikeudesta. Myös kanonisella oikeudella eli katolisella kirkolla oli suuri merkitys Suomen alueella keskiajalla. Millaisia rikoksia käräjätuvissa puitiin menneinä vuosisatoina, ja minkälaisia rangaistuksia jaettiin? Montako markkaa oli mustelman tai hengen hinta? Miksi naiset piti hukuttaa tai haudata elävältä hirttämisen tai mestauksen sijaan? Juridiikan historiasta kertoo oikeushistorioitsija, oikeustieteen tohtori Pia Letto-Vanamo. Toimittajana Samppa Korhonen
+      - title: 'Romano mirits: Helsingin poliisisoittokunta ja romaniartistit juhlistavat yhdessä kansainvälistä romanipäivää 8.4.2027'
         start_time: '2026-12-13T23:26:00+02:00'
         end_time: '2026-12-13T23:39:30+02:00'
-        description: |-
-          Ajankohtaista asiaa romaneista.
+        description: |
+          Musiikin tekeminen ja yhdessä soittaminen yhdistää romaniväestöä laajasti ja on myös vahva yhteinen nimittäjä poliisisoittokuntaan päin, siksi juhlakonsertti romanitaustaisilla solisteilla on hyvä työkalu.
+          Helsingin poliisilaitos/Helsingin poliisisoittokunta, sosiaali- ja terveysministeriö sekä romaniasiain neuvottelukunta rakentavat juhlakonsertin 8.4.2027 Helsinkiin kansainvälisen romanipäivän juhlistamiseksi Finlandia-talolla. Konsertin idean synnystä, romaniväestön ja valtionhallinon suhteiden ja yhteistyön merkityksestä ovat toimittajan kanssa keskustelemassa ylikapellimestari Sami Ruusuvuori ja intendentti Lassi Ikäheimo. Toimittajana on Janette Grönfors.
       - title: Yöklassinen
         start_time: '2026-12-13T23:40:00+02:00'
         end_time: '2026-12-14T06:30:00+02:00'
