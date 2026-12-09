@@ -1,17 +1,44 @@
 metadata:
-  generated_at: '2026-12-08T12:52:55.340848+00:00'
+  generated_at: '2026-12-09T14:21:51.959443+00:00'
   git:
     branch: main
-    commit: ffc9dcf305ff13a8f1d9c584807c7125191bd21d
-  data_hash: 75d42c231a77002524fbdb3079cf524b4c08ddb3b65af265c1a59621966117bf
+    commit: 01970eac3ae4eab225aa96ef86e8d0a780f05931
+  data_hash: 614b4934dd05b63040355d83e3de34da98607b44ddfd36341d2b7029303bebec
 data:
   Yle Radio 1:
     programmes:
       - title: Yöklassinen
         start_time: '2026-12-12T23:40:00+02:00'
         end_time: '2026-12-13T07:00:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          Parry: Lady Radnor's suite F-duuri (Englantilainen jousiork./William Boughton).
+
+          23:56 W.A. Mozart: Pianotrio n:o 7 G-duuri (Emil Gilels, piano, Leonid Kogan, viulu, ja Mstislav Rostropovitsh, sello).
+
+          00:15 Telemann: Kvartetto kahdelle huilulle, nokkahuilulle ja continuolle d-molli (Sibelius-Akatemian barokkiyhtye).
+
+          00:31 Borodin: Jousikvartetto n:o 1 A-duuri (Borodin-kvartetti).
+
+          01:09 Reinecke: Trio B-duuri (Jasper De Waal, käyrätorvi, Hans Colbers, klarinetti, ja Frank van de Laar, piano).
+
+          01:36 Sor: Les Deux amis (Ystävykset) kahdelle kitaralle (Robert Kubica ja Wilma van Berkel).
+
+          01:55 W.A. Mozart: Divertimento F-duuri (Erste Lodronische Nachtmusik) (Camerata Bern/Thomas Füri).
+
+          02:25 Somervell: Viulukonsertto g-molli (Anthony Marwood ja BBC:n Skotlannin SO/Martyn Brabbins).
+
+          02:58 Kozeluch: Sonaatti G-duuri op.34/2 (Trio Cantabile).
+
+          03:17 Prokofjev: Romeo ja Julia, baletti (Clevelandin ork./Lorin Maazel).
+
+          05:40 Tárrega: Masurkka kitaralle G-duuri (Mattias Schulstad).
+
+          05:43 J. Haydn: Sinfonia n:o 1 D-duuri, n:o 2 C-duuri ja n:o 3 G-duuri (Bolshoi-teatterin kamariork./Mark Ermler).
+
+          06:26 Danzi: Concertante huilulle, klarinetille ja orkesterille B-duuri (Aurèle Nicolet ja Eduard Brunner sekä Württembergin kamariork./Jörg Faerber).
+
+          06:46 Vitali (sov. David): Chaconne g-molli (Ida Haendel, viulu, ja Geoffrey Parsons, piano).
+
       - title: Klasariparatiisi - Suomalaista musiikkia mereltä ja Jupiterista
         start_time: '2026-12-13T07:00:30+02:00'
         end_time: '2026-12-13T07:57:00+02:00'
@@ -77,7 +104,7 @@ data:
         end_time: '2026-12-13T12:05:00+02:00'
       - title: 'Joulukonsertteja ympäri Eurooppaa: Joulukonsertti Gdańskissa'
         start_time: '2026-12-13T12:05:00+02:00'
-        end_time: '2026-12-13T12:58:00+02:00'
+        end_time: '2026-12-13T12:59:00+02:00'
         description: |+
           Euroradion joulukonserttipäivänä kuunnellaan jouluisia konsertteja eri puolelta Eurooppaa. Gdańskissa Rinnat Moriah ja {oh!} Orkiestra esittävät Händelin kantaatteja.
 
@@ -88,7 +115,7 @@ data:
           Euroradion joulukonserttipäivänä kuunnellaan jouluisia konsertteja ympäri Eurooppaa. Madridissa esiintyy saksofonikvartetti Keybart Ensemble, joka esittää joululauluja 1600-luvulta meidän aikaamme asti.
       - title: 'Joulukonsertteja ympäri Eurooppaa: '
         start_time: '2026-12-13T14:00:00+02:00'
-        end_time: '2026-12-13T14:57:00+02:00'
+        end_time: '2026-12-13T14:51:00+02:00'
         description: |
           Euroradion joulukonserttipäivänä kuunnellaan jouluisia konsertteja ympäri Eurooppaa. Riiassa renessanssimusiikki kohtaa latvialaisen kansanmusiikin ja etnon. Sopraano Katrīna Paula Felsberga ystävineen esiintyy.
       - title: 'Joulukonsertteja ympäri Eurooppaa: Joulukonsertti Helsingissä'
@@ -101,10 +128,13 @@ data:
         end_time: '2026-12-13T16:07:00+02:00'
       - title: 'Joulukonsertteja ympäri Eurooppaa: Joulukonsertti Kööpenhaminassa'
         start_time: '2026-12-13T16:07:00+02:00'
-        end_time: '2026-12-13T17:03:00+02:00'
+        end_time: '2026-12-13T17:00:00+02:00'
         description: |+
           Euroradion joulukonserttipäivänä kuunnellaan jouluisia konsertteja ympäri Eurooppaa Tanskan kansallinen vokaaliyhtye esittää tanskalaisia joulusävelmiä viideltä vuosisadalta.
 
+      - title: Yle Uutiset ja sää
+        start_time: '2026-12-13T17:00:00+02:00'
+        end_time: '2026-12-13T17:05:00+02:00'
       - title: Euroradion konsertti-ilta
         start_time: '2026-12-13T17:05:00+02:00'
         end_time: '2026-12-13T18:00:00+02:00'
@@ -120,7 +150,7 @@ data:
         end_time: '2026-12-13T19:02:05+02:00'
       - title: 'Joulukonsertteja ympäri Eurooppaa: Joulukonsertti Vilnassa'
         start_time: '2026-12-13T19:00:00+02:00'
-        end_time: '2026-12-13T19:57:00+02:00'
+        end_time: '2026-12-13T19:55:00+02:00'
         description: |
           Euroradion joulukonserttipäivänä kuunnellaan jouluisia konsertteja ympäri Eurooppaa. Vokalisti Veronika ChiChin ja pianisti Dmitrij Golovanovin konsertissa liettualainen traditionaalinen musiikki kohtaa nykyaikaisen jazz-improvisaation.
       - title: Kotimainen konsertti
@@ -156,5 +186,39 @@ data:
       - title: Yöklassinen
         start_time: '2026-12-13T23:40:00+02:00'
         end_time: '2026-12-14T06:30:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          Tshaikovski: Viulukonsertto D-duuri (Leonid Kogan ja Pariisin konservatorion ork./Constantin Silvestri).
+
+          00:14 Ghedini: Studio da concerto (Giuseppe Buscemi, kitara).
+
+          00:22 M. Haydn: Jousikvartetto Es-duuri (Frankfurtin Sonare-kvartetti).
+
+          00:33 Chopin: Viisi masurkkaa pianolle op.7 (Peter Jablonski).
+
+          00:45 Biber: Requiem f-molli (Catherine Bott ja Tessa Bonner, sopraano, Christopher Robson, kontratenori, John Mark Ainsley, tenori, ja Michael George, baritoni, sekä New London Consort/Philip Pickett).
+
+          01:15 W.A. Mozart: Pianokonsertto n:o 9 Es-duuri (Jenamy) (Leon McCawley ja BBC:n FO/Adrian Leaper).
+
+          01:48 Bartók: Musiikkia kieli- ja lyömäsoittimille sekä celestalle (Saksan radion FO/Pietari Inkinen).
+
+          02:21 Bruckner: Sinfonia n:o 3 d-molli (Dresdenin valtionork./Giuseppe Sinopoli).
+
+          03:22 J.S. Bach: Goldberg-muunnelmat (Ralph Kirkpatrick, cembalo).
+
+          04:06 Pacius: Alkusoitto oopp. Kaarle-kuninkaan metsästys (RSO/Jukka-Pekka Saraste).
+
+          04:14 Gigout: Grand choeur en dialogué (John Longhurst, urut).
+
+          04:20 Tartini: Sonaatti viululle ja continuolle g-molli (Paholaistrilli) (Rachel Barton, viulu, David Schrader, cembalo, ja John Mark Rozendaal, sello).
+
+          04:36 Waldteufel: Estudiantina (Monte Carlon FO/Willi Boskovsky).
+
+          04:44 Marais: Sarja huilulle, viululle ja continuolle (Music's Re-creation). 
+
+          05:08 Fauré: Pianokvartetto nro 1 c-molli (Emanuel Ax, piano, Isaac Stern, viulu, Jaime Laredo, alttoviulu ja Yo-Yo Ma, sello).
+
+          05:41 Tulindberg: Jousikvartetto n:o 3 C-duuri (Pohjanmaa-kvartetti).
+
+          06:02 Weiss: Sonaatti luutulle A-duuri. (Richard Stone).
+
+...

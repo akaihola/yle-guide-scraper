@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-08T12:52:58.122105+00:00'
+  generated_at: '2026-12-09T14:21:52.914803+00:00'
   git:
     branch: main
-    commit: ffc9dcf305ff13a8f1d9c584807c7125191bd21d
-  data_hash: 75d42c231a77002524fbdb3079cf524b4c08ddb3b65af265c1a59621966117bf
+    commit: 01970eac3ae4eab225aa96ef86e8d0a780f05931
+  data_hash: 614b4934dd05b63040355d83e3de34da98607b44ddfd36341d2b7029303bebec
 data:
   Yle Radio 1:
     programmes:
@@ -34,9 +34,11 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-19T08:35:00+02:00'
         end_time: '2026-12-19T08:40:00+02:00'
-      - title: Maailman tärkein pieni asia
+      - title: 'Maailman tärkein pieni asia: Selviytyjät-ekspertti Tommi Manninen'
         start_time: '2026-12-19T08:40:00+02:00'
         end_time: '2026-12-19T09:00:00+02:00'
+        description: |-
+          Tositv-sarja Selviytyjät on kiehtonut Tommi Mannista nuoresta lähtien. Sarja opettaa ennen kaikkea sopeutumista, hän sanoo. Toimittajana Maija Salminen. 
       - title: 'Yle Uutiset '
         start_time: '2026-12-19T09:00:00+02:00'
         end_time: '2026-12-19T09:03:00+02:00'
@@ -83,9 +85,13 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-19T12:00:00+02:00'
         end_time: '2026-12-19T12:05:00+02:00'
-      - title: Maailma tarinoina
+      - title: 'Maailma tarinoina: Eedenistä itään versioi Kainin ja Abelin tarinaa'
         start_time: '2026-12-19T12:05:00+02:00'
         end_time: '2026-12-19T13:00:00+02:00'
+        description: |-
+          John Steinbeckin romaani Eedenistä itään pyörii tahdonvapauden, determinismin ja vastuun kysymysten ympärillä ja tärkeä sana onkin: timshel. Netflixin tuore sarjasovitus klassikkoteoksesta nostaa nykydraamalle tyypilliseen tapaan naisen ja marginalisoidun, Cathyn, äänen esiin. Sarjassa on säilynyt keskeiset romaanin tapahtumat, joskin tietyt asiat painottuvat ja lisäyksiäkin on tehty. Mitä nykysovitus tekee tarinassa keskeiselle hyvän ja pahan rajamailla kieppumiselle?
+
+          Tarinan herättämiä filosofisia kysymyksiä ja kerronnallisia ratkaisuja valottavat Marja Vehkasen vieraina elokuvatutkija Ilona hongisto ja filosofi Ville V. Kokko.
       - title: Näistä levyistä en luovu
         start_time: '2026-12-19T13:00:00+02:00'
         end_time: '2026-12-19T13:55:00+02:00'

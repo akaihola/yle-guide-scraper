@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-08T12:52:53.993724+00:00'
+  generated_at: '2026-12-09T14:21:51.802746+00:00'
   git:
     branch: main
-    commit: ffc9dcf305ff13a8f1d9c584807c7125191bd21d
-  data_hash: 75d42c231a77002524fbdb3079cf524b4c08ddb3b65af265c1a59621966117bf
+    commit: 01970eac3ae4eab225aa96ef86e8d0a780f05931
+  data_hash: 614b4934dd05b63040355d83e3de34da98607b44ddfd36341d2b7029303bebec
 data:
   Yle Radio 1:
     programmes:
@@ -152,7 +152,7 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-12T13:55:00+02:00'
         end_time: '2026-12-12T14:00:00+02:00'
-      - title: Kalle Haatanen
+      - title: 'Kalle Haatanen: Intia matkalla suurvallaksi'
         start_time: '2026-12-12T14:00:00+02:00'
         end_time: '2026-12-12T14:55:00+02:00'
         description: |-
@@ -237,7 +237,8 @@ data:
         start_time: '2026-12-12T18:01:00+02:00'
         end_time: '2026-12-12T18:10:00+02:00'
         description: |-
-          Piispa Jari Jolkkonen, Kuopio
+          "Toivo saadaan lahjana Jumalalta"
+          Joulukuun lauantai-illoissa puhuu Kuopion hiippakunnan piispa Jari Jolkkonen. Tässä hartaudessa hän puhuu kristillisestä toivosta, joka perustuu luottamukseen.
       - title: Lauantain toivotut levyt
         start_time: '2026-12-12T18:10:00+02:00'
         end_time: '2026-12-12T19:00:00+02:00'
@@ -279,5 +280,33 @@ data:
       - title: Yöklassinen
         start_time: '2026-12-12T23:40:00+02:00'
         end_time: '2026-12-13T07:00:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          Parry: Lady Radnor's suite F-duuri (Englantilainen jousiork./William Boughton).
+
+          23:56 W.A. Mozart: Pianotrio n:o 7 G-duuri (Emil Gilels, piano, Leonid Kogan, viulu, ja Mstislav Rostropovitsh, sello).
+
+          00:15 Telemann: Kvartetto kahdelle huilulle, nokkahuilulle ja continuolle d-molli (Sibelius-Akatemian barokkiyhtye).
+
+          00:31 Borodin: Jousikvartetto n:o 1 A-duuri (Borodin-kvartetti).
+
+          01:09 Reinecke: Trio B-duuri (Jasper De Waal, käyrätorvi, Hans Colbers, klarinetti, ja Frank van de Laar, piano).
+
+          01:36 Sor: Les Deux amis (Ystävykset) kahdelle kitaralle (Robert Kubica ja Wilma van Berkel).
+
+          01:55 W.A. Mozart: Divertimento F-duuri (Erste Lodronische Nachtmusik) (Camerata Bern/Thomas Füri).
+
+          02:25 Somervell: Viulukonsertto g-molli (Anthony Marwood ja BBC:n Skotlannin SO/Martyn Brabbins).
+
+          02:58 Kozeluch: Sonaatti G-duuri op.34/2 (Trio Cantabile).
+
+          03:17 Prokofjev: Romeo ja Julia, baletti (Clevelandin ork./Lorin Maazel).
+
+          05:40 Tárrega: Masurkka kitaralle G-duuri (Mattias Schulstad).
+
+          05:43 J. Haydn: Sinfonia n:o 1 D-duuri, n:o 2 C-duuri ja n:o 3 G-duuri (Bolshoi-teatterin kamariork./Mark Ermler).
+
+          06:26 Danzi: Concertante huilulle, klarinetille ja orkesterille B-duuri (Aurèle Nicolet ja Eduard Brunner sekä Württembergin kamariork./Jörg Faerber).
+
+          06:46 Vitali (sov. David): Chaconne g-molli (Ida Haendel, viulu, ja Geoffrey Parsons, piano).
+
+...

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-08T12:53:02.262910+00:00'
+  generated_at: '2026-12-09T14:21:54.571371+00:00'
   git:
     branch: main
-    commit: ffc9dcf305ff13a8f1d9c584807c7125191bd21d
-  data_hash: 75d42c231a77002524fbdb3079cf524b4c08ddb3b65af265c1a59621966117bf
+    commit: 01970eac3ae4eab225aa96ef86e8d0a780f05931
+  data_hash: 614b4934dd05b63040355d83e3de34da98607b44ddfd36341d2b7029303bebec
 data:
   Yle Radio 1:
     programmes:
@@ -27,6 +27,29 @@ data:
       - title: Aamusoitto
         start_time: '2026-12-30T07:06:00+02:00'
         end_time: '2026-12-30T08:00:00+02:00'
+        description: |+
+          J. Haydn: Adagio - Allegro sinf. n:o 6 D-duuri (Aamu) (Freiburgin barokkiork.).
+
+          Musorgski: Impromptu passionné (Margarita Glebov, piano).
+
+          Lauro: Maria Luisa (Eliot Fisk, kitara).
+
+          Senaillé (sov. Perkins): Allegro spiritoso (Laurence Perkins, fagotti, ja The New London Orchestra/Ronald Corp).
+
+          Foster (sov. Heifetz): Jeanie with the light brown hair (Leila Josefowicz, viulu, ja John Novacek, piano).
+
+          Benjamin: Jamaikalainen rumba (Reginald Kell ja Brooks Smith).
+
+          Chopin: Nokturno n:o 2 Es-duuri (Thomas Demenga, sello, ja Thomas Larcher, piano).
+
+          Pierné: Canzonetta (Asko Heiskanen, klarinetti, ja Juhani Lagerspetz, piano).
+
+          Nedbal: Valse triste bal. Tarina Honzasta (Liverpoolin kuninkaallinen FO/Libor Pesek).
+
+          Sibelius: Kuusi (Ralf Gothóni, piano).
+
+          Gaubert: Par un clair matin (Kirkkaana aamuna) teoks. Trois aquarelles (Jean-Marc Phillips-Varjabedian, viulu, Henri Demarquette, sello, ja Marie-Josephe Jude, piano). 
+
       - title: Yle Uutiset ja sää
         start_time: '2026-12-30T08:00:00+02:00'
         end_time: '2026-12-30T08:07:00+02:00'
@@ -39,16 +62,16 @@ data:
       - title: Muistojen bulevardi
         start_time: '2026-12-30T09:04:00+02:00'
         end_time: '2026-12-30T09:59:00+02:00'
-        description: |+
+        description: |-
           Coslow: Romance in the dark (Billie Holiday).
           Pockriss/Hackady: Leijat (Kirka ja The Islanders).
-          Villard: Les trois cloches (Èdith Piaf).
+          Villard: Les trois cloches (Edith Piaf).
           Barbour/Lee: I don't know enough about you (Brook Benton).
           Adler/Alpert/Cooke: Wonderful world (Sam Cooke).
           Merrill: Was kostet das Hundchen dort im Fenster? (Lys Assia).
           Wilson: God only knows (The Beach Boys).
           Pisano/Grano: Sata kelloa (Taisto Tammi).
-          Férré: Est-ce ainsi que les hommes vivent? (Catherine Sauvage).
+          Ferré: Est-ce ainsi que les hommes vivent? (Catherine Sauvage).
           Arlen: Come rain or come shine (James Brown).
           Piha: En tiedä (Monica Aspelund).
           Lara: Cada noche un amor (Ibrahim Ferrer).
@@ -56,9 +79,13 @@ data:
           Kansansäv.: Tuulena, myrskynä rakastan (Anneli Saaristo).
           Rebennack: Right place wrong time (Dr. John).
 
-      - title: Havaintoja muutoksesta
+          Konsertin on laatinut Tuuli Saksala.
+      - title: 'Havaintoja muutoksesta: Kaunokirjallisuus kuljettaa kohti kokemuksellista ymmärrystä'
         start_time: '2026-12-30T10:00:00+02:00'
         end_time: '2026-12-30T10:50:00+02:00'
+        description: |
+          Kaunokirjallisuus voi tehdä näkyväksi jaettua ihmisyyttä ja siihen liittyvää monimutkaisuutta, tilanteisuutta ja suhteisuutta. Millainen pedagoginen työkalu kirjallisuus on ja voisi olla? Miten kirjallisuus voi rakentaa tulevaisuutta?
+          Toimittaja Satu Kivelä keskustelee aiheesta kirjailija ja dokumenttielokuvien ohjaaja Elina Hirvosen ja Diakonia-ammattikorkeakoulun Helsingin kampuksen lehtori Tiina Lintusen kanssa. Ohjelma on uusinta ajalta 9.9.2026.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-30T10:50:00+02:00'
         end_time: '2026-12-30T11:00:00+02:00'
@@ -134,11 +161,12 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-30T17:00:00+02:00'
         end_time: '2026-12-30T17:05:00+02:00'
-      - title: Uutispodcast
+      - title: 'Uutispodcast: Parhaat 2026: Kiina ja Vietnam rakentavat kilpaa tekosaaria – miksi?'
         start_time: '2026-12-30T17:05:00+02:00'
         end_time: '2026-12-30T17:30:00+02:00'
-        description: |-
-          Otsikoiden takana joka arkipäivä.
+        description: |
+          Etelä-Kiinan merellä on käynnissä kilpavarustelu, jossa Kiina ja Vietnam rakentavat kiihtyvällä tahdilla tekosaaria ja sotilastukikohtia. Millaisia jännitteitä Etelä-Kiinan merellä on juuri nyt? Ylen verifiointitiimin toimittaja Satu Helin on selvittänyt saarien rakennusoperaatioita yövalaistusdatan avulla. Reetta Röngän haastattelussa myös tutkija Elina Sinkkonen Ulkopoliittisesta instituutista. 
+          Jakso on uusinta maaliskuulta.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-30T17:30:00+02:00'
         end_time: '2026-12-30T17:35:00+02:00'
@@ -168,9 +196,6 @@ data:
       - title: Tiedetrippi
         start_time: '2026-12-30T21:00:00+02:00'
         end_time: '2026-12-30T21:30:00+02:00'
-      - title: Havaintoja muutoksesta
-        start_time: '2026-12-30T21:31:00+02:00'
-        end_time: '2026-12-30T22:20:00+02:00'
       - title: 'Sanna Marin - miljoonat seuraa: Miljoonan seuraajan tanssi'
         start_time: '2026-12-30T22:21:00+02:00'
         end_time: '2026-12-30T22:50:00+02:00'
