@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-09T14:21:54.411859+00:00'
+  generated_at: '2026-12-10T16:27:04.677304+00:00'
   git:
     branch: main
-    commit: 01970eac3ae4eab225aa96ef86e8d0a780f05931
-  data_hash: 614b4934dd05b63040355d83e3de34da98607b44ddfd36341d2b7029303bebec
+    commit: 26b4679690abc9e80c3b3d05efbbf96a3e860e13
+  data_hash: 6c53934bd337d5d264edb3559a19cdab677e64c5b94bf47e3683986e53efd5d2
 data:
   Yle Radio 1:
     programmes:
@@ -94,6 +94,8 @@ data:
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2026-12-29T11:57:00+02:00'
         end_time: '2026-12-29T12:00:00+02:00'
+        description: |
+          Rainer Maria Rilke: Kirjeitä nuorelle runoilijalle, suomentanut Liisa Enwald, TAI-teos 1993.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-29T12:00:00+02:00'
         end_time: '2026-12-29T12:05:00+02:00'
@@ -108,16 +110,45 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-29T13:30:00+02:00'
         end_time: '2026-12-29T13:35:00+02:00'
+        description: |+
+          Baden Powell: Samba Saravah (Stacey Kent).
+
       - title: Aitiovieras
         start_time: '2026-12-29T13:35:00+02:00'
         end_time: '2026-12-29T14:00:00+02:00'
         description: |2-
            Lämminhenkistä keskustelua kulttuurista.
-      - title: Musiikkiaitio
+      - title: 'Musiikkiaitio: Nikolaksen valssi '
         start_time: '2026-12-29T14:00:00+02:00'
         end_time: '2026-12-29T15:00:00+02:00'
-        description: |-
+        description: |+
           Lähde mukaan musiikin maailmankiertueelle. Lähetyksessä mukana myös kulttuurikokemuksia ja kurkistuksia konserttien kulisseihin.
+
+
+          Felder, Sigler, Tyson: I could have danced all night (Totte Björklöf med orkester).
+
+          Daniele Silvestri: A bocca chiusa.
+
+          Sara Tavares: Quando das um pouco mais.
+
+          Kansansäv.: Nikolaksen valssi (Kiharakolmio).
+
+          Chiwoniso: Nguva ye kufara.
+
+          Lozzi La Cancion del linyera (Daniel Melingo).
+
+          Vehviläinen: Rajapinnat (Anis Kiitu ja DJ Bunuel).
+
+          Busk: Opus 2,5 (Dreamers' Circus).
+
+          Montazo: La Falsa moneda (Concha Buika).
+
+          Parker: Donna Lee (For Art Tatum) (Iiro Rantala, piano).
+
+          Marya: Not so easy (Rupa Marya & The April Fishes).
+
+          Kansanlaulu, Hagfors, Norilo: Unta vailla (Laitakaupungin orkesteri).
+
       - title: 'Ina Mikkola & portinvartijat: “Eihän kukaan katso 1,5 h takkatulta lauantai-iltana”'
         start_time: '2026-12-29T15:00:00+02:00'
         end_time: '2026-12-29T15:58:00+02:00'
@@ -130,6 +161,34 @@ data:
       - title: Faunin iltapäivä
         start_time: '2026-12-29T16:07:00+02:00'
         end_time: '2026-12-29T16:59:00+02:00'
+        description: |-
+          Sibelius: On hanget korkeat, nietokset (Petteri Salomaa, baritoni, ja Ilkka Paananen, piano).
+
+          Parviainen: Rauhan kellot (Key Ensemble/Teemu Honkanen, ja Päivi Severeide, harppu).
+
+          Vivaldi: Konsertto kahdelle trumpetille, jousille ja continuolle C-duuri (Mark Bennett ja Michael Harrison sekä The English Consort/Trevor Pinnock, cembalo).
+
+          C. Schumann: Masurkka g-molli (Aleksei Zaitsev, piano). 
+
+          Kotilainen: Kun joulu on (Laura Pietiläinen ja Sirke Mäki, viulu, Inka Heilimo, alttoviulu, Auroora Perttunen, sello, sekä Kaisa-Mari Pulkkanen, piano). 
+
+          Porra: Aino elok. Kalevala: Kullervon tarina (Sinfonia Lahti/Kristian Sallinen, sekä Lauri Porra, syntetisaattori ja ohjelmointi).
+
+          Cornelius: Die Könige (Tietäjät) (Anne Sofie von Otter, mezzosopraano, ja Bengt Forsberg, piano).
+
+          Kuula (sov. Gustafsson): Chanson sans paroles (Jubilate/Astrid Riska, ja Kaj-Erik Gustafsson, urut).
+
+          Kansansäv.: El cant dels ocells (Lintujen laulu) (Arve Tellefsen, viulu, ja Trondheimin SO).
+
+          Turunen: Joulu (Veikko Tyrväinen, tenori, ja soitinyhtye/George de Godzinsky).
+
+          F. Kern: Einleitung - Giocoso teoks. Vier Stücke für Bläserquintett (Mihi Kim, huilu, Philippe Gonzalez, oboe, Emmanuel Chaussade, klarinetti, Luc Loubry, fagotti, sekä Ivo Hadermann, käyrätorvi).
+
+          Portman: Air konsertosta Tipping points (Niklas Liepe, viulu, ja Kölnin radio-ork./Erina Yashima).
+
+          Kirkpatrick: Away in a manger (Haga Cantare -kuoro, Thijs van Leer, huilu, Alankomaiden jousiork. ja Amsterdamin kamariork., sekä Louis van Dijk, cembalo).
+
+          Ohjelman on toimittanut Laura Korhonen.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-29T17:00:00+02:00'
         end_time: '2026-12-29T17:05:00+02:00'

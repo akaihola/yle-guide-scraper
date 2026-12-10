@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-09T14:21:52.147328+00:00'
+  generated_at: '2026-12-10T16:26:57.450578+00:00'
   git:
     branch: main
-    commit: 01970eac3ae4eab225aa96ef86e8d0a780f05931
-  data_hash: 614b4934dd05b63040355d83e3de34da98607b44ddfd36341d2b7029303bebec
+    commit: 26b4679690abc9e80c3b3d05efbbf96a3e860e13
+  data_hash: 6c53934bd337d5d264edb3559a19cdab677e64c5b94bf47e3683986e53efd5d2
 data:
   Yle Radio 1:
     programmes:
@@ -48,6 +48,13 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-14T06:30:50+02:00'
         end_time: '2026-12-14T06:50:00+02:00'
+        description: |+
+          Albert: Herra, annat sanassasi (Psallamus/Ilmo Riihimäki, ja Juhani Haapasalo, urut).
+
+          Tuntematon: Oi Herra, kaiken luoja (virsi 466) (Jorma Hynninen, baritoni, ja Tapio Tiitu, urut).
+
+          Teschner: Nyt tahdon käydä vastaan (RKK/Timo Nuoranne, Harri Viitanen, urut, ja Mika Suihkonen, barokkisello).
+
       - title: Aamuhartaus
         start_time: '2026-12-14T06:50:00+02:00'
         end_time: '2026-12-14T06:59:59+02:00'
@@ -119,11 +126,11 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-14T10:55:00+02:00'
         end_time: '2026-12-14T11:00:00+02:00'
-      - title: Välilevyjä - Kare Eskola
+      - title: 'Välilevyjä: Aikamme arvoista'
         start_time: '2026-12-14T11:00:00+02:00'
         end_time: '2026-12-14T11:57:00+02:00'
-        description: |-
-          Taidemusiikin tarinoita kertoo ja purkaa Kare Eskola.
+        description: |
+          Taidemusiikin tarinoita kertoo ja purkaa Kare Eskola. Ohjelma on uusinta vuodelta 2023.
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2026-12-14T11:57:00+02:00'
         end_time: '2026-12-14T12:00:00+02:00'
@@ -183,17 +190,42 @@ data:
 
           Nils Landgren: Joe's moonblues.
 
-      - title: Kulttuuriykkönen
+      - title: 'Kulttuuriykkönen: Mitkä kirjat ovat nousseet puheenaiheiksi tänä vuonna?'
         start_time: '2026-12-14T15:00:00+02:00'
         end_time: '2026-12-14T15:58:00+02:00'
-        description: |-
-          Rentoa puhetta, kiinnostavimmat vieraat ja kulttuurin ajankohtaisaiheet debatoitavina. Suorana maanantaista perjantaihin.
+        description: |
+          Kulttuuriykkösessä puhutaan tämän vuoden kirjailmiöistä ja -tapauksista. Mitä kirjaa jopa jonotettiin, entä mikä hurmasi kriitikon? Jouluna on aikaa lukea, joten ohjelmassa jaetaan myös lukusuosituksia.
+          Kirjoista keskustelevat kriitikko Vesa Rantama, booktokkaaja Iida Kalanti ja kirjavaikuttaja Kirsi Ranin. Ohjelman juontaa Miia Gustafsson.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-14T16:00:00+02:00'
         end_time: '2026-12-14T16:07:00+02:00'
       - title: Faunin iltapäivä
         start_time: '2026-12-14T16:07:00+02:00'
         end_time: '2026-12-14T16:59:00+02:00'
+        description: |-
+          Busoni: Nuit de Noel (Jouluyö) (Igor Levit, piano).
+
+          Torelli: Concerto grosso n:o 6 g-molli (Joulukonsertto) (Les Violons du Roy/Bernard Labadie).
+
+          V. Maasalo: Seimelle saapukaa (Lumen Valo).
+
+          Beach: Pastorale (Ambache Chamber Ensemble).
+
+          Clarke: I'll bid my heart be still (Duo Runya).
+
+          Koch: Vinterpastoral (Talvipastoraali) (Lapin kamariork./John Storgårds).
+
+          Carrillo: O magnum mysterium (Musica Intima).
+
+          Grandval: Osia sarj. Quatre morceaux (Neljä kappaletta) (Lajos Lencses, englannintorvi, ja Francois Killian, piano).
+
+          Van Ness: Cor meum est templum sacrum (Sydämeni on pyhä paikka) (Chanticleer/Joseph Jennings).
+
+          Barrios: Villancico de Navidad (Joululaulu) D-duuri (Alexander-Sergei Ramirez, kitara).
+
+          Marks: Jollei jouluna ole lunta (EMO Ensemble/Pasi Hyökki).
+
+          Konsertin on laatinut Eva Tigerstedt.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-14T17:00:00+02:00'
         end_time: '2026-12-14T17:05:00+02:00'
@@ -272,5 +304,41 @@ data:
       - title: Yöklassinen
         start_time: '2026-12-14T23:40:00+02:00'
         end_time: '2026-12-15T06:30:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          Sibelius: Orkesterisarja näyt. Belsassarin pidot (RSO/Jukka-Pekka Saraste).
+
+          23:54 Jongen: Aaria ja Poloneesi (Jörgen van Rijen, pasuuna, ja Paolo Giacometti, piano).
+
+          00:02 W.A. Mozart: Adagio ja fuuga c-molli (Dresdenin Staatskapelle/Peter Schreier).
+
+          00:08 Carulli: La Folle, fantasia kitaralle Albert Grisarin teemasta (Marcello Fantoni).
+
+          00:18 Schubert: Fantasia pianolle 4-kätisesti f-molli (Paul Lewis ja Steven Osborne).
+
+          00:36 Gershwin: Lullaby (Clevelandin ork./Riccardo Chailly).
+
+          00:45 Avison: Concerto grosso D. Scarlattin mukaan n:o 9 C-duuri (The Brandenburg Consort/Roy Goodman).
+
+          00:59 Wagner: Siegfried-idylli (Chicagon SO/Daniel Barenboim).
+
+          01:17 Kuula: Tuijotin tulehen kauan (Jorma Hynninen, baritoni, ja Gustav Djupsjöbacka, piano).
+
+          01:22 Brahms: Kaksi yksinlaulua altolle, alttoviululle ja pianolle Op. 91 (Marilyn Horne, mezzosopraano, Pinchas Zukerman, alttoviulu, ja Martin Katz, piano).
+
+          01:35 Schumann: Sellokonsertto a-molli (Arto Noras ja RSO/Sakari Oramo).
+
+          02:00 Mendelssohn: Elia, 2-osainen oratorio (Thomas Hampson, baritoni, Barbara Bonney, sopraano, Marietta Simpson, mezzosopraano, Henriette Schellenberg, sopraano, Florence Quivar, mezzosopraano, Jerry Hadley, tenori, ja Richard Clement, tenori, sekä Atlantan sinfoniakuoro ja -SO/Robert Shaw). 
+
+          04:13 Tshaikovski: Jousikvartetto n:o 2 F-duuri (Vermeer-kvartetti).
+
+          04:51 Franck: Sonaatti viululle ja pianolle A-duuri (Pinchas Zukerman ja Marc Neikrug).
+
+          05:21 Beethoven: Sinfonia n:o 7 A-duuri (Wienin filharmonikot/Herbert von Karajan).
+
+          05:57 W.A. Mozart: Pianosonaatti n:o 2 F-duuri (Clara Haskil).
+
+          06:10 Manna: Laudate pueri Dominum (Ylistäkää, te Herran palvelijat) (Jakub Józef Orlinski, kontratenori, ja Il Pomo d'oro/Francesco Corti).
+
+          06:28 Kansansäv. (sov. Berio): Onneton on se, jolla on vaimo (Dawn Upshaw, sopraano, ja The Andalucian Dogs).
+
+...

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-09T14:21:51.472088+00:00'
+  generated_at: '2026-12-10T16:26:48.500532+00:00'
   git:
     branch: main
-    commit: 01970eac3ae4eab225aa96ef86e8d0a780f05931
-  data_hash: 614b4934dd05b63040355d83e3de34da98607b44ddfd36341d2b7029303bebec
+    commit: 26b4679690abc9e80c3b3d05efbbf96a3e860e13
+  data_hash: 6c53934bd337d5d264edb3559a19cdab677e64c5b94bf47e3683986e53efd5d2
 data:
   Yle Radio 1:
     programmes:
@@ -96,6 +96,30 @@ data:
       - title: Radio 1:n aamu
         start_time: '2026-12-10T08:07:00+02:00'
         end_time: '2026-12-10T09:00:00+02:00'
+        description: |+
+          Juontajana Paula Jokimies. Ohjelmassa soineet kappaleet:
+
+          Ara: Bierra ber-ante (Ara).
+
+          Kansansävelmä: Polska (Alea).
+
+          Hokkanen: Viva la manouche (Erik Hokkanen ja Lumisudet).
+
+          Chaplin, Rice-Oxley, Hughes: Somewhere only we know (Lily Allen).
+
+          Bo Kaspers Orkester: I denna mörka vintertid.
+
+          Mitchell: River (Joni Mitchell).
+
+          Matveinen: Kutimien kalkkehessa (Suden Aika).
+
+          Pacheco: Cavaleiro monge (Mariza).
+
+          Tuppurainen: Flying (Kokko Quartet).
+
+          Abbey Lincoln: Throw it away.
+
+
       - title: 'Yle Uutiset '
         start_time: '2026-12-10T09:00:00+02:00'
         end_time: '2026-12-10T09:03:00+02:00'
@@ -125,11 +149,11 @@ data:
           Juontajana on Joni Timonen.
       - title: 'Marko Gustafsson: Käännekohdissa Jukka Perko'
         start_time: '2026-12-10T10:00:00+02:00'
-        end_time: '2026-12-10T10:53:00+02:00'
+        end_time: '2026-12-10T10:55:00+02:00'
         description: |
           Nykyään kehoitetaan ihmisiä olemaan itselleen armollisia. Saksofonisti Jukka Perko näkee asian toisin päin. ”Minusta on tärkeämpää olla armollinen toisille ja yrittää ymmärtää ja kuunnella muita, vaikka heillä olisi erilainen arvomaailma”, Perko toteaa. Ohjelma on uusinta ajalta 2.4.2026.
       - title: Yksi on hyvää seuraa
-        start_time: '2026-12-10T10:53:00+02:00'
+        start_time: '2026-12-10T10:55:00+02:00'
         end_time: '2026-12-10T11:00:00+02:00'
       - title: 'Epäilyttävän uutta - Aki Yli-Salomäki: Korvien kartasto'
         start_time: '2026-12-10T11:00:00+02:00'
@@ -272,15 +296,16 @@ data:
 
           R. Strauss: Walzer der Baron Ochs (Paroni Ochsin valssi) sarj. Der Rosenkavalier (Ruusuritari) (Hollywood Bowl -ork./John Mauceri).
 
-          Konsertin on laatinut Ainomaija Pennanen. 
+          Konsertin on laatinut Ainomaija Pennanen. Juontajana on Tuomas Niemelä. 
       - title: Yle Uutiset ja sää
         start_time: '2026-12-10T17:00:00+02:00'
         end_time: '2026-12-10T17:05:00+02:00'
-      - title: Uutispodcast
+      - title: 'Uutispodcast: Miksi Suomi menettää jopa yli miljardin suuryritysten verokikkailuun?'
         start_time: '2026-12-10T17:05:00+02:00'
         end_time: '2026-12-10T17:30:00+02:00'
         description: |-
-          Otsikoiden takana joka arkipäivä.
+          Suuret kansainväliset yritykset siirtävät voittojaan maihin, joissa niitä verotetaan mahdollisimman kevyesti. Millaisia verotuloja  mailta jää saamatta, kun niissä toimivat yritykset verotetaan aivan muualla?
+          Leonard wilhelmuksen haastaltetavana on veroasiantuntija Saara Hietanen  Finnwatchista.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-10T17:30:00+02:00'
         end_time: '2026-12-10T17:35:00+02:00'
@@ -338,12 +363,29 @@ data:
 
           Juontajana Inari Tilli.
 
-      - title: 'Politiikkaradio '
+      - title: 'Politiikkaradio: Ollaanko poliisille antamassa oikeus urkkia kansalaisia?'
         start_time: '2026-12-10T21:00:00+02:00'
-        end_time: '2026-12-10T21:30:00+02:00'
+        end_time: '2026-12-10T21:28:53+02:00'
+        description: |-
+          SDP ilmoitti olevansa valmis harkitsemaan perustuslain muuttamista kiireellisenä yhdessä hallituspuolueiden kanssa. Keskustelemassa kansanedustajat Atte Harjanne (vihr.), Onni Rostila (ps.) ja Johannes Koskinen (sd.). Toimittajana on Linda Pelkonen.
+      - title: 'Väkivallan markkinat K3J7: Teinin karkumatka utopiaan'
+        start_time: '2026-12-10T21:29:53+02:00'
+        end_time: '2026-12-10T22:24:03+02:00'
+        description: |
+          15-vuotias Shamima Begum karkaa kavereidensa kanssa kotoa Lontoosta. Heille on luvattu koti ja yhteisö utopistisesta paikasta, Isisin kalifaatista, keskellä Syyrian veristä sisällissotaa. Isisin markkinointibudjetti oli valtava, ja propagandakoneisto edellä aikaansa ja paljon somejättien sensuuria vikkelämpi. Mikä kalifaatissa houkutti teinityttöjä? 
+
+          Jakson haastateltavat: Tiina Hyyppä, Helsingin yliopiston väitöskirjatutkija, Harry Lehtolaakso, Helsingin yliopiston väitöskirjatutkija, Karla Malm, Helsingin yliopiston väitöskirjatutkija.
+
+          Lähteitä: The Shamima Begum Story, toim. Josh Baker, BBC (dokumentti ja podcast, sarjassa I’m not a monster), Gendering global conflict, Laura Sjoberg.
+      - title: Radio 1 soi
+        start_time: '2026-12-10T22:24:03+02:00'
+        end_time: '2026-12-10T22:29:51+02:00'
+        description: |+
+          Telemann: Viulukonsertto D-duuri (Paul Peabody ja Philharmonia Virtuosi/Richard Kapp).
+
       - title: 'Uudenvuoden kellot: Ennenvanhaan kaikki oli paremmin'
-        start_time: '2026-12-10T22:31:00+02:00'
-        end_time: '2026-12-10T22:59:00+02:00'
+        start_time: '2026-12-10T22:29:51+02:00'
+        end_time: '2026-12-10T23:03:00+02:00'
         description: |-
           Osa 1/4. Trotty Veck on iäkäs lähetti, joka odottaa töitä kirkon portailla. Kirkon, jonka kellot ovat vuosia kannustaneet ja rohkaisseet häntä. Tänä uudenvuodenaattona Trotty Veck on erityisen surullinen: köyhän työväenluokan tulevaisuus ei näytä valoisalta, onko heillä enää edes oikeutta olemassaoloon? Veck alkaa uskoa itsekin, että köyhät ovat pahoja eivätkä he voi muuksi muuttua – ja silloin kellot alkavat puhutella häntä.
           Charles Dickens (1812-1870) oli merkittävä englantilainen romaanikirjailija, jonka teoksissa korostuu vahva poliittinen, sosiaalinen ja moraalinen viesti sekä lämmin huumori ja sydämellisyys. Hänen kirjallinen perintönsä eli havainnot yhteiskunnan epäkohdista ja eriarvoisuudesta ovat edelleen yllättävän ajankohtaisia nykyajassamme. Uudenvuoden kellot (eng. Chimes, 1844) on tarina kirkonkelloista, jotka soittavat vanhan vuoden loppua ja uuden vuoden alkua – auttamalla huonompiosaisia uutena vuotena, on alkava vuosi kaikille onnellisempi. Teos ilmestyi seuraavana jouluna tunnetun Saiturin joulu -kertomuksen jälkeen ja on yksi viidestä Dickensin joulutarinoiden sarjassa.
@@ -357,8 +399,8 @@ data:
           Tuotanto: Laura Jaakkola
           Tilaaja: Matti Kajander, Yle Draama 2025.
       - title: 'Epäilyttävän uutta - Aki Yli-Salomäki: Korvien kartasto'
-        start_time: '2026-12-10T23:01:00+02:00'
-        end_time: '2026-12-10T23:57:00+02:00'
+        start_time: '2026-12-10T23:03:46+02:00'
+        end_time: '2026-12-10T23:59:00+02:00'
         description: |-
           Milloin viimeksi löysit musiikkia, joka tuntuu ystävän halaukselta? Aki Yli-Salomäki poimii digitaalisen sävelavaruuden katkeamattomasta virrasta uutta musiikkia, jonka ääressä aika pysähtyy ja mieli saa levätä.
       - title: Yöklassinen
