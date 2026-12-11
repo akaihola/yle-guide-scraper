@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-10T16:26:58.196927+00:00'
+  generated_at: '2026-12-11T17:43:11.430347+00:00'
   git:
     branch: main
-    commit: 26b4679690abc9e80c3b3d05efbbf96a3e860e13
-  data_hash: 6c53934bd337d5d264edb3559a19cdab677e64c5b94bf47e3683986e53efd5d2
+    commit: edf1095caec1cca5ceebe22019fa7aa445a683cf
+  data_hash: 21cec195b632ccfbdb719e9f5951e5ec08cf7e6706493bb7dec30d26bee3f9c1
 data:
   Yle Radio 1:
     programmes:
@@ -50,6 +50,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-15T06:30:50+02:00'
         end_time: '2026-12-15T06:50:00+02:00'
+        description: |+
+          Webbe: On Jeesus nimi ihanin (Oulun kamarikuoro/Markku Jounela).
+
+          Israelilainen kansansäv. (sov. S.J. Järvinen): Soi Hoosianna (Viktor Klimenko ja orkesteri).
+
+          Rajala (sov.): Maa on niin kaunis (EMO Ensemble/Pasi Hyökki).
+
+          Anonyymi 1400-luvulta: There is no rose (Gabrieli Consort/Paul McCreesh).
+
       - title: Aamuhartaus
         start_time: '2026-12-15T06:50:00+02:00'
         end_time: '2026-12-15T06:59:59+02:00'
@@ -192,11 +201,16 @@ data:
 
           Kämpfert/Gabler: Love (Gregory Porter).
 
-      - title: Kulttuuriykkönen
+      - title: 'Kulttuuriykkönen: Mitä elokuvia kannattaa nyt katsoa?'
         start_time: '2026-12-15T15:00:00+02:00'
         end_time: '2026-12-15T15:58:00+02:00'
         description: |-
-          Rentoa puhetta, kiinnostavimmat vieraat ja kulttuurin ajankohtaisaiheet debatoitavina. Suorana maanantaista perjantaihin.
+          Kulttuuriykkösen elokuvaraati arvioi kiinnostavimpia uutuuselokuvia. Mitä elokuvia kannattaa käydä katsomassa? Vastauksia tarjoavat elokuvakriitikot Matti Rämö, Silja Sahlgren-Fodstad ja Olli Kangassalo. Ohjelman juontaa Nicklas Wancke.
+
+          The Further Misadventures of Cliff Booth siirtyy jouluna Netflixiin laajemman yleisön katsottavaksi. Muut elokuvat ovat elokuvateattereissa.
+
+          Ohjelmassa puhutaan seuraavista elokuvista:
+          Dyyni: osa 3, You Can See Everything, The Further Misadventures of Cliff Booth, La Bola Negra, Club Kid ja Minotaur.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-15T16:00:00+02:00'
         end_time: '2026-12-15T16:07:00+02:00'
@@ -237,7 +251,7 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-15T17:30:00+02:00'
         end_time: '2026-12-15T17:35:00+02:00'
-      - title: Kissankehto - Susanna Vainiola
+      - title: 'Kissankehto - Susanna Vainiola: Pääseekö tonttuovesta tarvittaessa pommisuojaan?'
         start_time: '2026-12-15T17:35:00+02:00'
         end_time: '2026-12-15T18:30:00+02:00'
         description: |-
@@ -245,6 +259,13 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-15T18:35:00+02:00'
         end_time: '2026-12-15T18:50:00+02:00'
+        description: |+
+          Kettunen: Aika on (Miisamaria).
+
+          Laaksonen: Kaikki odotus ja kaipaus täyttyy (Petri Laaksonen, laulu ja flyygeli, Juha Viljanen, viulu, ja Laura Olli, sello).
+
+          Valamon luostarin sävelmä: Kiitä sieluni Herraa! (Kuopion Pyhän Nikolaoksen katedraalikuoro/Anita Lintu, ja Jussi Kauhanen, basso, sekä Timo Hirvonen, resitointi).
+
       - title: Iltahartaus
         start_time: '2026-12-15T18:50:00+02:00'
         end_time: '2026-12-15T19:00:00+02:00'
@@ -270,9 +291,11 @@ data:
         end_time: '2026-12-15T20:35:00+02:00'
         description: |-
           Gazassa on eri tavoin loukkaantunut noin 40 000 lasta Israelin iskuissa. Hoitoa ei saa, koska terveydenhuolto on käytännössä tuhoutunut. Vain harvat onnistuvat pääsemään ulkomaille hoitoon. Podcastissa seurataan gazalaisia lapsipotilaita Jordaniassa.  
-      - title: Maailman tärkein pieni asia
+      - title: 'Maailman tärkein pieni asia: Näyttelijä Pirjo Lonka rakastaa ristikoita'
         start_time: '2026-12-15T20:35:00+02:00'
         end_time: '2026-12-15T20:55:00+02:00'
+        description: |
+          Näyttelijä Pirjo Lonka rakastaa ristikoita. Toimittajana Maija Salminen. 
       - title: 'Politiikkaradio '
         start_time: '2026-12-15T21:00:00+02:00'
         end_time: '2026-12-15T21:29:00+02:00'
