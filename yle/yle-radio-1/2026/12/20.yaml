@@ -1,17 +1,46 @@
 metadata:
-  generated_at: '2026-12-12T16:35:21.536024+00:00'
+  generated_at: '2026-12-13T15:37:32.894552+00:00'
   git:
     branch: main
-    commit: 82767ad1287fd925297fa3fac6a13e3700249adf
-  data_hash: 6cd83baaa2b677ada79b84cbcab5df66a914bbd98f65851d21ccb26d406ba6b0
+    commit: d25424b2c18aab250b06d457117f6374dce3b630
+  data_hash: 5e88f4261f92c771d122515ff5f18c04fb41b7f2e5d998fd80a2de65d63491fd
 data:
   Yle Radio 1:
     programmes:
       - title: Yöklassinen
         start_time: '2026-12-19T23:40:00+02:00'
         end_time: '2026-12-20T07:00:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          Silvestrov: Viisi kappaletta viululle ja pianolle (Natascia Gazzana ja Raffaella Gazzana).
+
+          23:56 J.B. Bach: Sarja orkesterille ja continuolle D-duuri (Freiburgin barokkiork./Thomas Hengelbrock).
+
+          00:17 Rahmaninov: Pianotrio n:o 2 d-molli (Trio élégiaque n:o 2) (Gidon Kremer, viulu, Giedré Dirvanauskaité, sello, ja Daniil Trifonov, piano).
+
+          01:07 Neuendorff: Laulu Wandern, ach wandern oper. Der Rattenfänger (Fritz Wunderlich, tenori, ja Berliinin FFB-orkesteri, joht. Werner Eisbrenner).
+
+          01:12 R. Schumann: Kahdeksan poloneesia pianolle 4-kätisesti (Hector Moreno ja Norberto Capelli).
+
+          01:47 Lalo: Namouna, baletti (Monte-Carlon FO/David Robertson). 
+
+          02:44 Dvorák: Jousikvartetto n:o 12 F-duuri (Amerikkalainen) (Tokio-kvartetti).
+
+          03:13 Jadassohn: Pianotrio n:o 1 F-duuri (Syrius Trio).
+
+          03:34 Händel: Pyhän Cecilian päivän oodi (Simone Kermes, sopraano, ja Virgil Hartinger, tenori, sekä Kölnin kamarikuoro ja Collegium Cartusianum/Peter Neumann).
+
+          04:28 Mahler: Das Lied von der Erde (Placido Domingo, tenori, Bo Skovhus, baritoni, sekä Los Angelesin FO/Esa-Pekka Salonen).
+
+          05:30 Franck: Sonaatti viululle ja pianolle A-duuri. (Ruggiero Ricci, viulu, ja Martha Argerich).
+
+          05:55 Pacius: Jonathanin merimieslaulu oopp. Kaarle-kuninkaan metsästys (Matti Heinikari, tenori, sekä RKK ja RSO/Ilpo Mansnerus).
+
+          06:00 Melartin: Romanssi (Risto Kyrö, piano).
+
+          06:03 Hummel: Septetto d-molli op.74 (Capricorn).
+
+          06:42 J.S. Bach: Ranskalainen sarja n:o 5 G-duuri (Murray Perahia, piano).
+
       - title: Klasariparatiisi - Eva Tigerstedt
         start_time: '2026-12-20T07:00:30+02:00'
         end_time: '2026-12-20T07:57:00+02:00'
@@ -168,5 +197,29 @@ data:
       - title: Yöklassinen
         start_time: '2026-12-20T23:40:00+02:00'
         end_time: '2026-12-21T06:30:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          J.S. Bach: Weihnachts-Oratorium (Jouluoratorio). (Lisa Larsson, sopraano, Christoph Prégardien, tenori, Elisabeth von Magnus, altto, ja Klaus Mertens, basso, sekä Amsterdamin barokkikuoro ja -ork./Ton Koopman).
+
+          02:04 Dixon: Andante religioso (Alexandra Mackenzie, sello, ja Ingrid Sawers, piano).
+
+          02:12 Agrell: Konsertto huilulle, jousille ja continuolle D-duuri (Maria Bania, traverso, ja Concerto Copenhagen/Andrew Manze).
+
+          02:29 Tshaikovski: Serenadi jousiorkesterille C-duuri (Leningradin FO/Jevgeni Mravinski).
+
+          02:59 Rheinberger: Messu Es-duuri (Alankomaiden radion kuoro/Benjamin Goodson).
+
+          03:21 Beethoven: Sonaatti viululle ja pianolle n:o 9 A-duuri (Kreutzer) (Pinchas Zukerman ja Marc Neikrug).
+
+          04:00 W.A. Mozart: Pianokonsertto n:o 21 C-duuri. (Rosina Lhévinne ja Juilliard-ork./Jean Morel).
+
+          04:29 R. Strauss: Sonatiini n:o 2 Es-duuri kuudelletoista puhaltimelle (Orpheus-kamariork.).
+
+          05:07 Lalo: Sellokonsertto d-molli (Pierre Fournier ja Lamoureux-ork./Jean Martinon).
+
+          05:34 Muffat: Sonaatti jousille ja continuolle (Les Elements Amsterdam).
+
+          05:49 Grieg: Slåtter (Eva Knardahl, piano).
+
+          06:26 Schütz: Der Engel sprach zu den Hirten (Roberta Anderson, sopraano, ja William Hite, tenori, sekä Emmanuel Music -kuoro ja soitinyhtye/Craig Smith).
+
+...

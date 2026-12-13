@@ -1,17 +1,40 @@
 metadata:
-  generated_at: '2026-12-12T16:35:21.786945+00:00'
+  generated_at: '2026-12-13T15:37:33.062989+00:00'
   git:
     branch: main
-    commit: 82767ad1287fd925297fa3fac6a13e3700249adf
-  data_hash: 6cd83baaa2b677ada79b84cbcab5df66a914bbd98f65851d21ccb26d406ba6b0
+    commit: d25424b2c18aab250b06d457117f6374dce3b630
+  data_hash: 5e88f4261f92c771d122515ff5f18c04fb41b7f2e5d998fd80a2de65d63491fd
 data:
   Yle Radio 1:
     programmes:
       - title: Yöklassinen
         start_time: '2026-12-20T23:40:00+02:00'
         end_time: '2026-12-21T06:30:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          J.S. Bach: Weihnachts-Oratorium (Jouluoratorio). (Lisa Larsson, sopraano, Christoph Prégardien, tenori, Elisabeth von Magnus, altto, ja Klaus Mertens, basso, sekä Amsterdamin barokkikuoro ja -ork./Ton Koopman).
+
+          02:04 Dixon: Andante religioso (Alexandra Mackenzie, sello, ja Ingrid Sawers, piano).
+
+          02:12 Agrell: Konsertto huilulle, jousille ja continuolle D-duuri (Maria Bania, traverso, ja Concerto Copenhagen/Andrew Manze).
+
+          02:29 Tshaikovski: Serenadi jousiorkesterille C-duuri (Leningradin FO/Jevgeni Mravinski).
+
+          02:59 Rheinberger: Messu Es-duuri (Alankomaiden radion kuoro/Benjamin Goodson).
+
+          03:21 Beethoven: Sonaatti viululle ja pianolle n:o 9 A-duuri (Kreutzer) (Pinchas Zukerman ja Marc Neikrug).
+
+          04:00 W.A. Mozart: Pianokonsertto n:o 21 C-duuri. (Rosina Lhévinne ja Juilliard-ork./Jean Morel).
+
+          04:29 R. Strauss: Sonatiini n:o 2 Es-duuri kuudelletoista puhaltimelle (Orpheus-kamariork.).
+
+          05:07 Lalo: Sellokonsertto d-molli (Pierre Fournier ja Lamoureux-ork./Jean Martinon).
+
+          05:34 Muffat: Sonaatti jousille ja continuolle (Les Elements Amsterdam).
+
+          05:49 Grieg: Slåtter (Eva Knardahl, piano).
+
+          06:26 Schütz: Der Engel sprach zu den Hirten (Roberta Anderson, sopraano, ja William Hite, tenori, sekä Emmanuel Music -kuoro ja soitinyhtye/Craig Smith).
+
       - title: Hartaita säveliä
         start_time: '2026-12-21T06:30:50+02:00'
         end_time: '2026-12-21T06:50:00+02:00'
@@ -226,5 +249,35 @@ data:
       - title: Yöklassinen
         start_time: '2026-12-21T23:40:00+02:00'
         end_time: '2026-12-22T06:30:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          J.S. Bach: Fantasia G-duuri (Enzio Forsblom, urut).
+
+          23:49 Montpellier Codex, ranskalaisia motetteja 1200-luvulta (säv. tuntematon) (Anonymous 4)
+
+          00:55 Salieri: Sarja oopp. Axur, re d'Ormus (Ormusin kuningas Axur) teemoista (Consortium Classicum/Dieter Klöcker, klarinetti).
+
+          01:16 Beethoven: Viulukonsertto D-duuri (Jascha Heifetz ja Bostonin SO/Charles Munch).
+
+          01:55 Kuula: Eteläpohjalainen sarja n:o 1 (RSO/Jorma Panula).
+
+          02:20 Haas: Sarja oboelle ja pianolle (Ernest Rombout ja John Snijders). 
+
+          02:35 Sor: Kaksitoista etydiä kitaralle, osia (Lawrence Johnson).
+
+          03:00 Ravel: Daphnis ja Chloé 3-kohtauksinen baletti kuorolle ja orkesterille. (Chicagon sinfoniakuoro ja Chicago SO/Bernard Haitink).
+
+          03:54 J. Haydn: Sinfonia n:o 103 Es-duuri (Rummunpäristys-) (Lontoon kuninkaallinen FO/Thomas Beecham).
+
+          04:27 Chopin: Pianokonsertto n:o 1 e-molli (Murray Perahia ja New Yorkin FO/Zubin Mehta).
+
+          05:06 Bizet: Arlesitar-sarjat n:o 1 ja n:o 2. (New Yorkin FO/ Leonard Bernstein).
+
+          05:43 Wagner: Poloneesi pianolle 4-kätisesti D-duuri (Elizabeth Buccheri ja Richard Boldrey).
+
+          05:47 W.A. Mozart: Viulukonsertto n:o 4 D-duuri (David Oistrah ja Philadelphian ork./Eugene Ormandy).
+
+          06:13 J.S. Bach: Sonaatti viola da gamballe ja klaveerille n:o 2 D-duuri (Veli-Markus Tapio, viola da gamba, ja Elina Mustonen, cembalo).
+
+          06:27 Monteverdi: Deus tuorum militum (ExTempore/Heyerick Florian). 
+
+...
