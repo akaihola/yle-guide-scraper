@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-13T15:37:32.894552+00:00'
+  generated_at: '2026-12-14T16:56:25.705875+00:00'
   git:
     branch: main
-    commit: d25424b2c18aab250b06d457117f6374dce3b630
-  data_hash: 5e88f4261f92c771d122515ff5f18c04fb41b7f2e5d998fd80a2de65d63491fd
+    commit: 1fed2c2e5a133a7c56c58c85108a2fe318af05b9
+  data_hash: f0d20017d33a9f4601b365d107599ff63febaae108131cd7e02b0c0f4af5347e
 data:
   Yle Radio 1:
     programmes:
@@ -41,10 +41,14 @@ data:
 
           06:42 J.S. Bach: Ranskalainen sarja n:o 5 G-duuri (Murray Perahia, piano).
 
-      - title: Klasariparatiisi - Eva Tigerstedt
+      - title: 'Klasariparatiisi: Ihmemies Telemann - säveltäjä, joka peittosi Bachin'
         start_time: '2026-12-20T07:00:30+02:00'
         end_time: '2026-12-20T07:57:00+02:00'
         description: |-
+          Hän on musiikinhistorian kenties tuottelijain säveltäjä koskaan.
+          Aikanaan hän oli Saksan  suosituin ja menestyksekkäin säveltäjä.
+          “Saksan musiikin isä” oli vain yksi kuvaus Georg Philipp Telemannista.
+          Miksi häntä alettiin 1800-luvulla haukkua pinnalliseksi sävellysautomaatiksi?
           Eva Tigerstedt avaa polkuja musiikkiin.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-20T08:00:00+02:00'
@@ -156,7 +160,7 @@ data:
         end_time: '2026-12-20T17:05:00+02:00'
       - title: 'Kaustinen 2026: Johanna Juhola & Oona Sinkko'
         start_time: '2026-12-20T17:06:00+02:00'
-        end_time: '2026-12-20T18:00:00+02:00'
+        end_time: '2026-12-20T17:59:35+02:00'
         description: |-
           Kaksi suomalaisen nykykansanmusiikin vahvaa tekijää - ja kaksi palkeilla hengittävää kosketinsoitinta. Johanna Juholan ja Oona Sinkon duossa harmonikka ja harmooni kuulostavat välillä yhdeltä suurelta soittimelta, välillä kulkevat omia reittejään.
       - title: Jazzklubi
@@ -165,9 +169,11 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-20T19:00:00+02:00'
         end_time: '2026-12-20T19:02:05+02:00'
-      - title: 'Jazzklubin viikon keikka '
+      - title: 'Jazzklubin viikon keikka: Timo Kämäräinen & UMO Helsinki Jazz Orchestra.'
         start_time: '2026-12-20T19:02:30+02:00'
         end_time: '2026-12-20T20:00:00+02:00'
+        description: |-
+          Äänitetty Nurmijärvellä Monikkotalossa ja Helsingissä Musiikkitalon Black Boxissa 18.9 ja 19.9.2026.
       - title: Aitolahden adventtiseurakunnan jumalanpalvelus Takriko-salista Tampereelta
         start_time: '2026-12-20T20:00:00+02:00'
         end_time: '2026-12-20T21:00:00+02:00'
@@ -181,19 +187,33 @@ data:
       - title: Aitiovieras
         start_time: '2026-12-20T21:25:00+02:00'
         end_time: '2026-12-20T21:50:00+02:00'
-      - title: Klasariparatiisi - Eva Tigerstedt
+      - title: 'Klasariparatiisi: Ihmemies Telemann - säveltäjä, joka peittosi Bachin'
         start_time: '2026-12-20T21:51:00+02:00'
         end_time: '2026-12-20T22:47:00+02:00'
         description: |-
+          Hän on musiikinhistorian kenties tuottelijain säveltäjä koskaan.
+          Aikanaan hän oli Saksan  suosituin ja menestyksekkäin säveltäjä.
+          “Saksan musiikin isä” oli vain yksi kuvaus Georg Philipp Telemannista.
+          Miksi häntä alettiin 1800-luvulla haukkua pinnalliseksi sävellysautomaatiksi?
           Eva Tigerstedt avaa polkuja musiikkiin.
-      - title: 'Vaihtuva sarja  '
+      - title: 'Uusiutuva tiede: Neandertal antoi nikotiinikoukun'
         start_time: '2026-12-20T22:48:00+02:00'
-        end_time: '2026-12-20T23:17:00+02:00'
-      - title: Romano mirits
+        end_time: '2026-12-20T23:19:00+02:00'
+        description: |-
+          Vasta vuonna 2010 selvisi ja varmistui, että nykyihminen on risteytynyt mm. neandertalinihmisen kanssa, eli meillä on ollut geenienvaihtoa. Mitä hyviä ja huonoja ominaisuuksia saimme serkuiltamme? Miksi toisaalta neandertal ja kaikki muutkin ihmislajit katosivat?
+
+          Miten homo sapiens on ylipäätään kehittynyt? Kuinka ihmisen kehityshistoriaa tutkitaan?
+
+          Haastateltavana arkeologi ja apulaisprofessori Miikka Tallavaara Helsingin yliopistosta.
+
+          Toimittajana Samppa Korhonen.
+      - title: Romano mirits:"Lipiäkalan entrausta" ja rekiajelua. Pikkujoulussa muisteltiin menneitä aikoja
         start_time: '2026-12-20T23:26:00+02:00'
         end_time: '2026-12-20T23:39:30+02:00'
         description: |-
-          Ajankohtaista asiaa romaneista.
+          Lakeuden Romanit Ry:n pikkujoulujuhlassa laulettiin kauneimpia joululauluja, kuultiin muistelmia menneiltä ajoilta ja nautittiin joulupuuro torttukahveineen. Juhlaa vietettiin Peräseinäjoella Sampolan nuorisoseurantalolla, jonne oli saapunut lukuisa joukko alueen romaneja ja pääväestön ihmisiä. Moni vieraista totesi, että juhlassa oli menneen ajan yhteisöllistä tunnelmaa. 
+
+          Toimittaja Jaakko Laakso tapasi paikan päällä juhlavieraita ja vastuuhenkilöitä.
       - title: Yöklassinen
         start_time: '2026-12-20T23:40:00+02:00'
         end_time: '2026-12-21T06:30:00+02:00'

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-13T15:37:31.833765+00:00'
+  generated_at: '2026-12-14T16:56:24.314088+00:00'
   git:
     branch: main
-    commit: d25424b2c18aab250b06d457117f6374dce3b630
-  data_hash: 5e88f4261f92c771d122515ff5f18c04fb41b7f2e5d998fd80a2de65d63491fd
+    commit: 1fed2c2e5a133a7c56c58c85108a2fe318af05b9
+  data_hash: f0d20017d33a9f4601b365d107599ff63febaae108131cd7e02b0c0f4af5347e
 data:
   Yle Radio 1:
     programmes:
@@ -135,10 +135,14 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-15T10:55:00+02:00'
         end_time: '2026-12-15T11:00:00+02:00'
-      - title: Klasariparatiisi - Eva Tigerstedt
+      - title: 'Klasariparatiisi: Ihmemies Telemann - säveltäjä, joka peittosi Bachin'
         start_time: '2026-12-15T11:00:00+02:00'
         end_time: '2026-12-15T11:57:00+02:00'
         description: |-
+          Hän on musiikinhistorian kenties tuottelijain säveltäjä koskaan.
+          Aikanaan hän oli Saksan  suosituin ja menestyksekkäin säveltäjä.
+          “Saksan musiikin isä” oli vain yksi kuvaus Georg Philipp Telemannista.
+          Miksi häntä alettiin 1800-luvulla haukkua pinnalliseksi sävellysautomaatiksi?
           Eva Tigerstedt avaa polkuja musiikkiin.
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2026-12-15T11:57:00+02:00'
@@ -148,11 +152,17 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-15T12:00:00+02:00'
         end_time: '2026-12-15T12:05:00+02:00'
-      - title: Uusiutuva tiede
+      - title: 'Uusiutuva tiede: Neandertal antoi nikotiinikoukun'
         start_time: '2026-12-15T12:05:00+02:00'
         end_time: '2026-12-15T12:35:00+02:00'
         description: |-
-          Nykytieto ponnistaa historiasta.
+          Vasta vuonna 2010 selvisi ja varmistui, että nykyihminen on risteytynyt mm. neandertalinihmisen kanssa, eli meillä on ollut geenienvaihtoa. Mitä hyviä ja huonoja ominaisuuksia saimme serkuiltamme? Miksi toisaalta neandertal ja kaikki muutkin ihmislajit katosivat?
+
+          Miten homo sapiens on ylipäätään kehittynyt? Kuinka ihmisen kehityshistoriaa tutkitaan?
+
+          Haastateltavana arkeologi ja apulaisprofessori Miikka Tallavaara Helsingin yliopistosta.
+
+          Toimittajana Samppa Korhonen.
       - title: 'Aristoteleen kantapää: Suomen kielen tunnekausatiivirakenne tekee ihmisestä tunnetilojen kohteen, kun häntä ketuttaa tai naurattaa '
         start_time: '2026-12-15T12:35:00+02:00'
         end_time: '2026-12-15T13:00:00+02:00'
@@ -162,6 +172,8 @@ data:
       - title: Politiikkaradio
         start_time: '2026-12-15T13:00:00+02:00'
         end_time: '2026-12-15T13:30:00+02:00'
+        description: |-
+          Haastattelussa EK:n lakiasiainjohtaja Markus Äimälä ja Insinööriliiton yhteiskuntasuhdejohtaja Maria Mäkynen. Toimittajana on Linda Pelkonen.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-15T13:30:00+02:00'
         end_time: '2026-12-15T13:35:00+02:00'
@@ -281,11 +293,13 @@ data:
         description: |-
           Matkustusrajoitukset hiertävät viisikon välejä. Aamupalakohun keskelle joutuu Sanna Marinin lisäksi myös hänen perheensä. Miten rentoutua nyt, kun kovakaan juoksulenkki ei enää auta? Rankkaan arkeen tulee hetkeksi vastapainoa, kun Sanna järjestää Kesärannassa kulttuurikutsut.
           (ensies. v. 2024)
-      - title: Romano mirits
+      - title: Romano mirits:"Lipiäkalan entrausta" ja rekiajelua. Pikkujoulussa muisteltiin menneitä aikoja
         start_time: '2026-12-15T20:00:00+02:00'
         end_time: '2026-12-15T20:15:00+02:00'
         description: |-
-          Ajankohtaista asiaa romaneista.
+          Lakeuden Romanit Ry:n pikkujoulujuhlassa laulettiin kauneimpia joululauluja, kuultiin muistelmia menneiltä ajoilta ja nautittiin joulupuuro torttukahveineen. Juhlaa vietettiin Peräseinäjoella Sampolan nuorisoseurantalolla, jonne oli saapunut lukuisa joukko alueen romaneja ja pääväestön ihmisiä. Moni vieraista totesi, että juhlassa oli menneen ajan yhteisöllistä tunnelmaa. 
+
+          Toimittaja Jaakko Laakso tapasi paikan päällä juhlavieraita ja vastuuhenkilöitä.
       - title: 'Ulkolinja-podcast: Tuhotusta Gazasta vain harva lapsipotilas pääsee hoitoon ulkomaille '
         start_time: '2026-12-15T20:15:00+02:00'
         end_time: '2026-12-15T20:35:00+02:00'
@@ -298,13 +312,33 @@ data:
           Näyttelijä Pirjo Lonka rakastaa ristikoita. Toimittajana Maija Salminen. 
       - title: 'Politiikkaradio '
         start_time: '2026-12-15T21:00:00+02:00'
-        end_time: '2026-12-15T21:29:00+02:00'
+        end_time: '2026-12-15T21:30:00+02:00'
       - title: Aitiovieras
-        start_time: '2026-12-15T21:30:00+02:00'
+        start_time: '2026-12-15T21:31:00+02:00'
         end_time: '2026-12-15T21:55:00+02:00'
-      - title: Uudet levyt
+      - title: 'Uudet levyt: Bachia suomalaisittain'
         start_time: '2026-12-15T21:56:00+02:00'
         end_time: '2026-12-15T22:51:00+02:00'
+        description: |-
+          Vivaldi (sov. Pulkki): Summer (Quartetto Gelato).
+
+          J.S. Bach (sov. I. Hannikainen): Passacaglia teoks. Passacaglia ja fuuga c-molli (Risto-Matti Marin, piano).
+
+          J.S. Bach (sov. I. Hannikainen): Fuuga teoks. Passacaglia ja fuuga c-molli (Risto-Matti Marin, piano).
+
+          Wennäkoski: Hele (Aspen Contemporary Ensemble/Timothy Weiss).
+
+          Sibelius: Kyllikki (Ellisiv Tandberg, piano).
+
+          E.-P. Salonen: Hornmusic 1 (Bruce Heim, käyrätorvi, ja Naomi Oliphant, piano).
+
+          Ohjelman on toimittanut Markus Virtanen.
+          Juontajana on Joni Timonen.
+      - title: '12 diktaattoria: Lohikäärmenainen Jiang Qing'
+        start_time: '2026-12-15T23:00:00+02:00'
+        end_time: '2026-12-15T23:39:30+02:00'
+        description: |-
+          Mao Zedongin neljäs vaimo nousi 1960-luvulla vain muutamassa kuukaudessa lähes täydestä tuntemattomuudesta hierarkian korkeimpiin portaisiin ja Kiinan katkeran valtataistelun uudeksi voimahahmoksi. Toimittajana Raimo Tyykiluoto vieraanaan uutispäällikkö Mikko Metsämäki.
       - title: Yöklassinen
         start_time: '2026-12-15T23:40:00+02:00'
         end_time: '2026-12-16T06:30:00+02:00'

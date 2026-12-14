@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-13T15:37:32.574616+00:00'
+  generated_at: '2026-12-14T16:56:25.406667+00:00'
   git:
     branch: main
-    commit: d25424b2c18aab250b06d457117f6374dce3b630
-  data_hash: 5e88f4261f92c771d122515ff5f18c04fb41b7f2e5d998fd80a2de65d63491fd
+    commit: 1fed2c2e5a133a7c56c58c85108a2fe318af05b9
+  data_hash: f0d20017d33a9f4601b365d107599ff63febaae108131cd7e02b0c0f4af5347e
 data:
   Yle Radio 1:
     programmes:
@@ -90,11 +90,17 @@ data:
       - title: Maailmanpolitiikan arkipäivää
         start_time: '2026-12-19T10:00:00+02:00'
         end_time: '2026-12-19T10:25:00+02:00'
-      - title: Uusiutuva tiede
+      - title: 'Uusiutuva tiede: Neandertal antoi nikotiinikoukun'
         start_time: '2026-12-19T10:25:00+02:00'
         end_time: '2026-12-19T10:55:00+02:00'
         description: |-
-          Nykytieto ponnistaa historiasta.
+          Vasta vuonna 2010 selvisi ja varmistui, että nykyihminen on risteytynyt mm. neandertalinihmisen kanssa, eli meillä on ollut geenienvaihtoa. Mitä hyviä ja huonoja ominaisuuksia saimme serkuiltamme? Miksi toisaalta neandertal ja kaikki muutkin ihmislajit katosivat?
+
+          Miten homo sapiens on ylipäätään kehittynyt? Kuinka ihmisen kehityshistoriaa tutkitaan?
+
+          Haastateltavana arkeologi ja apulaisprofessori Miikka Tallavaara Helsingin yliopistosta.
+
+          Toimittajana Samppa Korhonen.
       - title: 'Virtasen taloushistoria: Pankkitoiminnan myllerryksen vuosikymmenet'
         start_time: '2026-12-19T11:00:00+02:00'
         end_time: '2026-12-19T11:55:00+02:00'
