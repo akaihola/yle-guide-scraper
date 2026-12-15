@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-14T16:56:26.457572+00:00'
+  generated_at: '2026-12-15T21:16:51.924020+00:00'
   git:
     branch: main
-    commit: 1fed2c2e5a133a7c56c58c85108a2fe318af05b9
-  data_hash: f0d20017d33a9f4601b365d107599ff63febaae108131cd7e02b0c0f4af5347e
+    commit: 5b554e21a06e0caa97aeaae12235f9a390e9e63c
+  data_hash: 7379439b96a54bc455e6234d0b6f6326f0f9e17cf1fda4b8472fb3c8f6cacfbd
 data:
   Yle Radio 1:
     programmes:
@@ -60,6 +60,17 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-23T06:30:50+02:00'
         end_time: '2026-12-23T06:50:00+02:00'
+        description: |+
+          Suokunnas: Ylitse Juudean laidunten (virsi 34) (Vox Cantorum/Heikki Seppänen, ja Markku Mäkinen, urut).
+
+          Köhler: Nyt sytytämme kynttilän (virsi 13) (Kinnusen Tiernapojat ja Tuomo Kangas, piano).
+
+          Anonyymi (sov. Komulainen): Nyt ilovirttä veisaten (virsi 18:1-2,4) (Jubilate/Astrid Riska).
+
+          H. Ahvenainen (sov. T. Virta): Kuulen taivaan tiukujen soivan (Pentti Hietanen, laulu, ja Tessa Virta, piano).
+
+          Tuntematon: Maa on niin kaunis (virsi 30) (Cantores Minores/Hannu Norjanen). 
+
       - title: Aamuhartaus
         start_time: '2026-12-23T06:50:00+02:00'
         end_time: '2026-12-23T06:59:59+02:00'
@@ -179,17 +190,22 @@ data:
 
           Daquin: Muunnelmia joululaulusta Jeesus syntyi jouluna (Michala Petri, nokkahuilu, ja Hanne Petri, cembalo).
 
+      - title: 'Tiedetrippi: Jevonsin paradoksin vangit'
+        start_time: '2026-12-23T13:00:00+02:00'
+        end_time: '2026-12-23T13:30:00+02:00'
+        description: |-
+          Tehokkuus mielletään usein säästöksi, mutta itse asiassa se saattaa ruokkia nälkää. Tällaisen havainnon teki englantilainen taloustieteilijä William Jevons jo 1860-luvulla. Uudet höyrykoneet olivat aiempaa tehokkaampia ja käyttivät vähemmän kivihiiltä polttoaineena, mutta hiilen kulutus vain kasvoi. Näin on tapahtunut myös öljyn kohdalla.  Toimittaja Henry Tikkanen. 
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-23T13:30:00+02:00'
         end_time: '2026-12-23T13:35:00+02:00'
         description: |+
           Jarkko Martikainen: Jollen pääse jouluksi kotiin.
 
-      - title: Aitiovieras
+      - title: 'Aitiovieras: Kirjailija, muusikko Jarkko Martikainen - hyvästä elämästä'
         start_time: '2026-12-23T13:35:00+02:00'
         end_time: '2026-12-23T14:00:00+02:00'
-        description: |2-
-           Lämminhenkistä keskustelua kulttuurista
+        description: |-
+          Muusikko, kirjailija Jarkko Martikaisen viimeisin kirjallinen teos on nimeltään Keskusteluja viisaasta elämästä. Se syntyi yhdessä, vastikään menehtyneet näyttelijä, Seela Sellan kanssa. Martikainen pohtii hyvää elämää. Jarmo Laitaneva haastattelee.
       - title: 'Musiikkiaitio: Tuleppa joulu jongen kongen'
         start_time: '2026-12-23T14:00:00+02:00'
         end_time: '2026-12-23T15:00:00+02:00'
@@ -283,6 +299,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-23T18:35:00+02:00'
         end_time: '2026-12-23T18:50:00+02:00'
+        description: |+
+          Kansansävelmä: Heinillä härkien kaukalon (Lauluyhtye Kuvaja).
+
+          Koraalitoisinto: Valo syttyi, Jeesus syntyi (virsi 28a) (Herännäisnuorten kuoro/Samuli Korkalainen).
+
+          Anonyymi: Kaikki kansat riemuitkaa (virsi 20) (Mieskuoro Kanto/Hannu Lehtikangas).
+
+          Kansansävelmä: Paimenten joulupäivä (Opiston Pojat/Ülle Kenner, ja Janne Seppänen, kitara).
+
       - title: Iltahartaus
         start_time: '2026-12-23T18:50:00+02:00'
         end_time: '2026-12-23T19:00:00+02:00'
@@ -312,7 +337,7 @@ data:
           Tanskassa siirtomaamenneisyys ja Grönlannin asema ovat nyt puheenaiheita sen jälkeen kun Donald Trump uhkasi Grönlannin haltuuotolla. 
       - title: Yöklassinen
         start_time: '2026-12-23T23:40:00+02:00'
-        end_time: '2026-12-24T06:30:00+02:00'
+        end_time: '2026-12-24T07:00:00+02:00'
         description: |+
           Sibelius: En etsi valtaa, loistoa (Tom Krause, baritoni, ja Pentti Savolainen, urut).
 
@@ -324,38 +349,42 @@ data:
 
           00:20 Köhler: Nyt syttyy valot tuhannet  (Polyteknikkojen kamarikuoro Dominante/Seppo Murto sekä Markku Hietaharju, urut).
 
-          00:23 Homilius: Ergreifet die Psalter ihr christlichen Chöre (Katja Fischer, sopraano, Martin Petzold, tenori, Körnerscher Sing-Verein, ja Dresdner Instrumental-Concert/Peter Kopp).  
+          00:23 Llobet (sov.): Diez canciones populares catalanas (David Russell, kitara).
 
-          00:41 Paganini: Sonaatit viululle ja kitaralle n:o 1-6 op. 2. (Scott St. John ja Simon Wynberg).
+          00:44 Homilius: Ergreifet die Psalter ihr christlichen Chöre (Katja Fischer, sopraano, Martin Petzold, tenori, Körnerscher Sing-Verein, ja Dresdner Instrumental-Concert/Peter Kopp).  
 
-          01:07 Gebel (nuor.): Jouluoratorio (Monica Mauch, sopraano, Kai Wessel, kontratenori, Nico van der Meel, tenori, ja Peter Kooij, basso, sekä Cantus Thuringia Capella Thuringia/Bernhard Klapprott).
+          01:02 Kember (sov.): Joululauluja pianoduolle (Risto Lauriala ja Pentti Kotiranta).
 
-          01:44 Montéclair: Airs champestres (Ensemble Odyssee).
+          01:17 Paganini: Sonaatit viululle ja kitaralle n:o 1-6 op. 2. (Scott St. John ja Simon Wynberg).
 
-          02:02 Tournemire: Joulupalvelus kok. L'Orgue mystique (Georges Delvallée, urut).
+          01:43 Gebel (nuor.): Jouluoratorio (Monica Mauch, sopraano, Kai Wessel, kontratenori, Nico van der Meel, tenori, ja Peter Kooij, basso, sekä Cantus Thuringia Capella Thuringia/Bernhard Klapprott).
 
-          02:11 Schubert: Pianosonaatti n:o 21 B-duuri (Rudolf Serkin).
+          02:20 Montéclair: Airs champestres (Ensemble Odyssee).
 
-          02:56 Buxtehude: Toccata d-molli (Olli Porthan, urut).
+          02:38 Tournemire: Joulupalvelus kok. L'Orgue mystique (Georges Delvallée, urut).
 
-          03:04 Tartini: Konsertto D-duuri (Mstislav Rostropovitsh, sello, ja St. Paulin kamariork./Hugh Wolff).
+          02:47 Schubert: Pianosonaatti n:o 21 B-duuri (Rudolf Serkin).
 
-          03:25 Telemann: Sarja nokkahuilulle, jousille ja continuolle a-molli (Erik Bosgraaf ja Alankomaiden radion kamariork./Thierry Fischer).
+          03:31 Buxtehude: Toccata d-molli (Olli Porthan, urut).
 
-          03:54 Vanhal: Missa pastoralis messu G-duuri (Mary Enid Haines, sopraano, Nina Scott Stoddart, altto, Colin Ainsworth, tenori, ja Steven Pitkanen, baritoni sekä Uuden-Seelannin Tower Voices -kuoro ja kamariyhtye Aradia Ensemble/Uwe Grodd).
+          03:40 Tartini: Konsertto D-duuri (Mstislav Rostropovitsh, sello, ja St. Paulin kamariork./Hugh Wolff).
 
-          04:31 Ruppe: Joulukantaatti (Ensemble Bouzignac ja Musica ad Rhenum/Jed Wentz).
+          04:00 Telemann: Sarja nokkahuilulle, jousille ja continuolle a-molli (Erik Bosgraaf ja Alankomaiden radion kamariork./Thierry Fischer).
 
-          05:02 W.A. Mozart: Menuetteja orkesterille (Wienin Mozart-yhtye/Willy Boskovsky).
+          04:30  Vanhal: Missa pastoralis messu G-duuri (Mary Enid Haines, sopraano, Nina Scott Stoddart, altto, Colin Ainsworth, tenori, ja Steven Pitkanen, baritoni sekä Uuden-Seelannin Tower Voices -kuoro ja kamariyhtye Aradia Ensemble/Uwe Grodd).
 
-          05:16 Beethoven: Diabelli-muunnelmat (Friedrich Gulda, piano).
+          05:06  Ruppe: Joulukantaatti (Ensemble Bouzignac ja Musica ad Rhenum/Jed Wentz).
 
-          06:01 Matthias Weckmann: Gegrüsset seiest du holdselige (Terve armoitettu). (Claire Lefilliatre, sopraano, ja Hans Jörg Mammel, tenori, sekä Namurin kamarikuoro ja La Fenice -yhtye/Jean Tubery).
+          05:48 W.A. Mozart: Menuetteja orkesterille (Wienin Mozart-yhtye/Willy Boskovsky).
 
-          06:08 Zielenski: Viderunt omnes fines terrae (Concerto Polacco). 
+          06:02 Beethoven: Diabelli-muunnelmat (Friedrich Gulda, piano).
 
-          06:11 Anonyymi: Enkeli taivaan lausui näin (Kim Borg, basso, ja Arne Bertelsen, urut).
+          06:46 Matthias Weckmann: Gegrüsset seiest du holdselige (Terve armoitettu). (Claire Lefilliatre, sopraano, ja Hans Jörg Mammel, tenori, sekä Namurin kamarikuoro ja La Fenice -yhtye/Jean Tubery).
 
-          06:14 Kember (sov.): Joululauluja pianoduolle (Risto Lauriala ja Pentti Kotiranta).
+          06:53 Zielenski: Viderunt omnes fines terrae (Concerto Polacco). 
+
+          06:56 Anonyymi: Enkeli taivaan lausui näin (Kim Borg, basso, ja Arne Bertelsen, urut).
+
+
 
 ...

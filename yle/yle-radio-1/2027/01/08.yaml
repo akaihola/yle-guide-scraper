@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-14T16:56:32.609659+00:00'
+  generated_at: '2026-12-15T21:16:58.966766+00:00'
   git:
     branch: main
-    commit: 1fed2c2e5a133a7c56c58c85108a2fe318af05b9
-  data_hash: f0d20017d33a9f4601b365d107599ff63febaae108131cd7e02b0c0f4af5347e
+    commit: 5b554e21a06e0caa97aeaae12235f9a390e9e63c
+  data_hash: 7379439b96a54bc455e6234d0b6f6326f0f9e17cf1fda4b8472fb3c8f6cacfbd
 data:
   Yle Radio 1:
     programmes:
@@ -92,6 +92,8 @@ data:
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2027-01-08T11:57:00+02:00'
         end_time: '2027-01-08T12:00:00+02:00'
+        description: |
+          Ote Juhani Ahon teoksesta Lastuja: valikoima kouluja varten Wsoy 1905 
       - title: Yle Uutiset ja sää
         start_time: '2027-01-08T12:00:00+02:00'
         end_time: '2027-01-08T12:05:00+02:00'

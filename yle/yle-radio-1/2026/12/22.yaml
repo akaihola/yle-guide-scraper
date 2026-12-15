@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-14T16:56:26.231887+00:00'
+  generated_at: '2026-12-15T21:16:51.622063+00:00'
   git:
     branch: main
-    commit: 1fed2c2e5a133a7c56c58c85108a2fe318af05b9
-  data_hash: f0d20017d33a9f4601b365d107599ff63febaae108131cd7e02b0c0f4af5347e
+    commit: 5b554e21a06e0caa97aeaae12235f9a390e9e63c
+  data_hash: 7379439b96a54bc455e6234d0b6f6326f0f9e17cf1fda4b8472fb3c8f6cacfbd
 data:
   Yle Radio 1:
     programmes:
@@ -44,6 +44,19 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-22T06:30:50+02:00'
         end_time: '2026-12-22T06:50:00+02:00'
+        description: |+
+          Ojanperä: Jumala kuiskaa joulun (Club For Five).
+
+          Sibelius: Ei valtaa, kultaa, loistoa (virsi 31) (Psallamus/Ilmo Riihimäki, sekä Juhani Haapasalo, urut).
+
+          Anonyymi (sov. Klemetti): Kaikukoot iloiset (SRK:n kuoro/Olli Heikkilä).
+
+          Tuntematon: Tuo armon valkokyyhky (Philomela/Marjukka Riihimäki).
+
+          J.S. Bach: Nyt ilovirttä veisaten (Olli Porthan, urut, ja Klemetti-Opiston kamarikuoro/Matti Hyökki).
+
+          Kansansäv. (sov. Jokinen): Joulupuu on rakennettu (Candomino/Tauno Satomaa, ja Tapio Tiitu, piano).
+
       - title: Aamuhartaus
         start_time: '2026-12-22T06:50:00+02:00'
         end_time: '2026-12-22T06:59:59+02:00'
@@ -120,7 +133,7 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-22T10:55:00+02:00'
         end_time: '2026-12-22T11:00:00+02:00'
-      - title: Klasariparatiisi - Eva Tigerstedt
+      - title: 'Klasariparatiisi: Terve, meren tähti'
         start_time: '2026-12-22T11:00:00+02:00'
         end_time: '2026-12-22T11:57:00+02:00'
         description: |-
@@ -148,11 +161,11 @@ data:
         description: |+
           Kansansäv. (Ruotsi): Kettu juoksi yli järven (Mimmit). 
 
-      - title: Aitiovieras
+      - title: 'Aitiovieras: "Jouluruokaa tarjoo kunnon väki" - Aitiovieraana amanuenssi Laika Nevalainen Hotelli- ja ravintolamuseosta'
         start_time: '2026-12-22T13:35:00+02:00'
         end_time: '2026-12-22T14:00:00+02:00'
-        description: |2-
-           Lämminhenkistä keskustelua kulttuurista.
+        description: |-
+          Mistä glögi, piparit, riisipuuro ja rosolli ovat jouluruokapöytäämme tulleet? Amanuenssi Laika Nevalainen Hotelli- ja ravintolamuseosta kertoo suomalaisesta joulun ruokaperinteestä ennen ja nyt. Toimittajana on Tuija Kurvinen.
       - title: "Musiikkiaitio: Koska meill' on joulu?"
         start_time: '2026-12-22T14:00:00+02:00'
         end_time: '2026-12-22T15:00:00+02:00'
@@ -244,6 +257,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-22T18:35:00+02:00'
         end_time: '2026-12-22T18:50:00+02:00'
+        description: |+
+          Tuntematon: Maa on niin kaunis (virsi 30) (Tapiolan kuoro ja HKO/Jorma Panula).
+
+          Pohjanmies: Tule rakkaus ihmisrintaan (Jorma Hynninen, baritoni, ja Tauno Äikää, urut).
+
+          Anonyymi (sov. Breiner): Veni, veni Emmanuel (Nicolaus Esterhazy Sinfonia/Peter Breiner).
+
+          Anonyymi: Ave Maria (Terve Maria, armoitettu) (Vox Silentii).
+
       - title: Iltahartaus
         start_time: '2026-12-22T18:50:00+02:00'
         end_time: '2026-12-22T19:00:00+02:00'
@@ -258,11 +280,11 @@ data:
         description: |-
           Ukrainan sota ravisuttaa Eurooppaa. Marinin hallitus joutuu elintärkeän päätöksen eteen: liitytäänkö Natoon vai pysytäänkö sotilaallisesti liittoutumattomana? Kesällä Sanna Marin vaihtaa vapaalle ja lähtee Ruisrockiin. Missä pidetään jatkot?
           (ensies. v. 2024)
-      - title: Romano mirits
+      - title: 'Romano mirits:  Roanimusiikkia, arabi- ja juutalaismusiikkia estradilla'
         start_time: '2026-12-22T20:00:00+02:00'
         end_time: '2026-12-22T20:15:00+02:00'
         description: |-
-          Ajankohtaista asiaa romaneista.
+          Kaari & Roni Martin Goes ROOTS -teos on kuin musiikillinen sulatusuuni, jossa arabi-, juutalais- ja romanimusiikki kohtaavat flamencon rytmit ja suomalaisen jouhikon. Osallistumisesta kertomassa Miritza ja Madiana Lundberg.  Haastattelijana Mertsi Lindgren. 
       - title: Ulkolinja-podcast
         start_time: '2026-12-22T20:15:00+02:00'
         end_time: '2026-12-22T20:35:00+02:00'
