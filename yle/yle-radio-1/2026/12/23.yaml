@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-15T21:16:51.924020+00:00'
+  generated_at: '2026-12-16T13:13:49.399590+00:00'
   git:
     branch: main
-    commit: 5b554e21a06e0caa97aeaae12235f9a390e9e63c
-  data_hash: 7379439b96a54bc455e6234d0b6f6326f0f9e17cf1fda4b8472fb3c8f6cacfbd
+    commit: ebbc9da5126c7607ca7fb2d800cc32d93495ffa9
+  data_hash: 4121afcd554c59e73da041c53e3d28d03df1b1aba393b32d58e9cb1663614355
 data:
   Yle Radio 1:
     programmes:
@@ -190,11 +190,11 @@ data:
 
           Daquin: Muunnelmia joululaulusta Jeesus syntyi jouluna (Michala Petri, nokkahuilu, ja Hanne Petri, cembalo).
 
-      - title: 'Tiedetrippi: Jevonsin paradoksin vangit'
+      - title: 'Tiedetrippi: K13J1 Jevonsin paradoksin vangit'
         start_time: '2026-12-23T13:00:00+02:00'
         end_time: '2026-12-23T13:30:00+02:00'
         description: |-
-          Tehokkuus mielletään usein säästöksi, mutta itse asiassa se saattaa ruokkia nälkää. Tällaisen havainnon teki englantilainen taloustieteilijä William Jevons jo 1860-luvulla. Uudet höyrykoneet olivat aiempaa tehokkaampia ja käyttivät vähemmän kivihiiltä polttoaineena, mutta hiilen kulutus vain kasvoi. Näin on tapahtunut myös öljyn kohdalla.  Toimittaja Henry Tikkanen. 
+          Tehokkuus mielletään usein säästöksi, mutta itse asiassa se saattaa ruokkia nälkää. Tällaisen havainnon teki englantilainen taloustieteilijä William Jevons jo 1860-luvulla. Uudet höyrykoneet olivat aiempaa tehokkaampia ja käyttivät vähemmän kivihiiltä polttoaineena, mutta hiilen kulutus vain kasvoi. Näin on tapahtunut myös öljyn kohdalla. 
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-23T13:30:00+02:00'
         end_time: '2026-12-23T13:35:00+02:00'
@@ -320,8 +320,10 @@ data:
       - title: Joululahjavalvojaiset Iiro Rantalan seurassa
         start_time: '2026-12-23T19:02:00+02:00'
         end_time: '2026-12-23T22:00:00+02:00'
+        description: |-
+          Kerro joulun valmisteluun tai oman joulusi tunnelmaan liittyvä tarina suorassa lähetyksessä ja Iiro Rantala muuttaa sen heti musiikiksi. Puhelin suoraan lähetykseen on  09 144 800.
       - title: 'Tiedeykkönen: Lahjan psykologia – miksi annamme lahjoja ja kuinka mokata se pahanpäiväisesti'
-        start_time: '2026-12-23T22:01:30+02:00'
+        start_time: '2026-12-23T22:01:00+02:00'
         end_time: '2026-12-23T22:50:00+02:00'
         description: |-
           Miksi annamme toisillemme lahjoja? Ja mikä tekee eleestä niin tärkeän, että annamme ja vastaanotamme asioita, joita emme edes tarvitse?
