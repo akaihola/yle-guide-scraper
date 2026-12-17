@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-16T13:13:48.956001+00:00'
+  generated_at: '2026-12-17T08:06:39.263138+00:00'
   git:
     branch: main
-    commit: ebbc9da5126c7607ca7fb2d800cc32d93495ffa9
-  data_hash: 4121afcd554c59e73da041c53e3d28d03df1b1aba393b32d58e9cb1663614355
+    commit: 649fa5420df4c08fde5029a9b9a353bd1c0f4990
+  data_hash: 4ec588a7815b0ecfebc7e435a834c25f186612767db5dbd7d62da4a8c97cf329
 data:
   Yle Radio 1:
     programmes:
@@ -126,14 +126,16 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-21T10:55:00+02:00'
         end_time: '2026-12-21T11:00:00+02:00'
-      - title: Välilevyjä - Kare Eskola
+      - title: 'Välilevyjä: Joululevyjä tehdään yhä!'
         start_time: '2026-12-21T11:00:00+02:00'
         end_time: '2026-12-21T11:57:00+02:00'
         description: |-
-          Taidemusiikin tarinoita kertoo ja purkaa Kare Eskola.
+          Uusien joululevyjen kuuntelu on kuin paketteja avaisi: Saattaa saada ihanan yllätyksen, ja vaikkei saisikaan niin ajatus on tärkein. Toimittajana Kare Eskola.
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2026-12-21T11:57:00+02:00'
         end_time: '2026-12-21T12:00:00+02:00'
+        description: |-
+          Kanteletar
       - title: Yle Uutiset ja sää
         start_time: '2026-12-21T12:00:00+02:00'
         end_time: '2026-12-21T12:05:00+02:00'
@@ -188,11 +190,15 @@ data:
 
           Kansansävelmä: Carol of the bells (Celtic Woman).
 
-      - title: Kulttuuriykkönen
+      - title: 'Kulttuuriykkönen: Dyyni-trilogia on valmis - onko se tieteisklassikko vai näyttävä tuote?'
         start_time: '2026-12-21T15:00:00+02:00'
         end_time: '2026-12-21T15:58:00+02:00'
-        description: |-
-          Rentoa puhetta, kiinnostavimmat vieraat ja kulttuurin ajankohtaisaiheet debatoitavina. Suorana maanantaista perjantaihin.
+        description: |
+          Dennis Villeneuven kunnianhimoinen Dyyni-elokuvatrilogia saa päätöksensä Dyyni: Osa kolme -elokuvassa.
+          Vuonna 2021 alkanut elokuvasarja on saanut paljon kiitosta ja valtavasti katsojia. Nyt on aika katsoa kokonaisuutta ja arvioida, miten onnistunut se on. 
+          Trilogia perustuu Frank Herbertin romaaneihin. Minkälaisen tulkinnan niistä Villeneuve on tehnyt? Miten elokuvat käsittelevät kirjojen uskonnollisia, poliittisia ja ekologisia teemoja? Dyyni kertoo tarinan messiaasta, joka sortuu kansanmurhaajaksi. Onko Dyyni lopulta sankaritarina vai sankaritarinoiden kritiikkiä? 
+          Onko Villeneuven trilogiasta aikamme suureksi tieteisklassikoksi? Voiko sitä verrata merkitykseltään Taruun sormusten herrasta tai Tähtien sotaan? Miltä teos näyttää suhteessa David Lynchin 1980-luvun Dyyni-filmatisointiin?
+          Keskustelemassa ovat sarjakuvataiteilija Petri Hiltunen, elokuviin erikoistunut toimittaja Matti Rämö ja runoilija Aura Nurmi. Toimittaja Jussi Ahlroth.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-21T16:00:00+02:00'
         end_time: '2026-12-21T16:07:00+02:00'

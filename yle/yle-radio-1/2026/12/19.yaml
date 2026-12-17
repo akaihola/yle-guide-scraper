@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-16T13:13:48.381809+00:00'
+  generated_at: '2026-12-17T08:06:36.441086+00:00'
   git:
     branch: main
-    commit: ebbc9da5126c7607ca7fb2d800cc32d93495ffa9
-  data_hash: 4121afcd554c59e73da041c53e3d28d03df1b1aba393b32d58e9cb1663614355
+    commit: 649fa5420df4c08fde5029a9b9a353bd1c0f4990
+  data_hash: 4ec588a7815b0ecfebc7e435a834c25f186612767db5dbd7d62da4a8c97cf329
 data:
   Yle Radio 1:
     programmes:
@@ -130,7 +130,7 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-19T13:55:00+02:00'
         end_time: '2026-12-19T14:00:00+02:00'
-      - title: Kalle Haatanen
+      - title: 'Kalle Haatanen: Suomen maahanmuuton historiaa'
         start_time: '2026-12-19T14:00:00+02:00'
         end_time: '2026-12-19T14:55:00+02:00'
         description: |-
@@ -230,14 +230,17 @@ data:
         end_time: '2026-12-19T21:00:00+02:00'
         description: |-
           Juontajina musiikkitoimittajat Noora Hirn ja Riikka Holopainen. Ohjelman suunnittelusta vastaa Markus Virtanen.
-      - title: Uutispodcast
+      - title: 'Uutispodcast: Stubb varoitti lähestyvästä tekoälykatastrofista – mistä on kyse?'
         start_time: '2026-12-19T21:01:00+02:00'
         end_time: '2026-12-19T21:25:00+02:00'
         description: |-
-          Otsikoiden takana joka arkipäivä.
-      - title: 'Aitiovieras '
+          G20-kokouksessa presidentti Alexander Stubb varoitti tekoälykatastrofista. Monen muun maan johtaja peräänkuulutti sen vanavedessä tekoälyn säätelyä. Miltä näyttää tekoälyn tulevaisuus? Mikä tekoälyn aiheuttama katastrofi meitä uhkaa puolen vuoden sisään? Ja mitä asialle voisi tehdä?
+          Leonard Wilhelmuksen haastateltavana on  tietojenkäsittelytieteen professori Teemu Roos Helsingin yliopistosta.
+      - title: 'Aitiovieras: Arja Koriseva: "Joulu saa aikaan monenlaisia ihmeitä"'
         start_time: '2026-12-19T21:26:00+02:00'
         end_time: '2026-12-19T21:50:00+02:00'
+        description: |-
+          Laulaja Arja Koriseva on laulanut kirkoissa, konserttisaleissa ja luonnon helmassa joulukansalle jo yli kolmekymmentä vuotta. Minkälaisen tunnelman hän haluaa konsertteihinsa luoda? Tuija Kurvinen haastattelee.
       - title: 'Kuunnelman tiet 12/13: Äänitaidetta kuuleville korville'
         start_time: '2026-12-19T21:51:00+02:00'
         end_time: '2026-12-19T22:30:00+02:00'

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-16T13:13:49.163448+00:00'
+  generated_at: '2026-12-17T08:06:39.620888+00:00'
   git:
     branch: main
-    commit: ebbc9da5126c7607ca7fb2d800cc32d93495ffa9
-  data_hash: 4121afcd554c59e73da041c53e3d28d03df1b1aba393b32d58e9cb1663614355
+    commit: 649fa5420df4c08fde5029a9b9a353bd1c0f4990
+  data_hash: 4ec588a7815b0ecfebc7e435a834c25f186612767db5dbd7d62da4a8c97cf329
 data:
   Yle Radio 1:
     programmes:
@@ -141,6 +141,8 @@ data:
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2026-12-22T11:57:00+02:00'
         end_time: '2026-12-22T12:00:00+02:00'
+        description: |-
+          Valistuksen lastenlehti 5/1936
       - title: Yle Uutiset ja sää
         start_time: '2026-12-22T12:00:00+02:00'
         end_time: '2026-12-22T12:05:00+02:00'
@@ -149,9 +151,11 @@ data:
         end_time: '2026-12-22T12:35:00+02:00'
         description: |-
           Nykytieto ponnistaa historiasta.
-      - title: Aristoteleen kantapää
+      - title: 'Aristoteleen kantapää: Vain suomalaiset lapset tapaavat joulupukin '
         start_time: '2026-12-22T12:35:00+02:00'
         end_time: '2026-12-22T13:00:00+02:00'
+        description: |
+          Pasi Heikuran vieraana on kuluttajaekonomian emeritusprofessori Visa Heinonen. Pohdinnassa on joulutraditioiden historia ja erityisesti se, milloin lahjoja alettiin antaa, sekä milloin joulusta tuli lasten juhla. Ohjelman ovat toimittaneet Pasi Heikura ja Tina Cavén.
       - title: Politiikkaradio
         start_time: '2026-12-22T13:00:00+02:00'
         end_time: '2026-12-22T13:30:00+02:00'
@@ -276,7 +280,7 @@ data:
         end_time: '2026-12-22T19:02:00+02:00'
       - title: 'Sanna Marin - miljoonat seuraa: Viisikko menee Natoon'
         start_time: '2026-12-22T19:02:00+02:00'
-        end_time: '2026-12-22T19:45:00+02:00'
+        end_time: '2026-12-22T19:27:00+02:00'
         description: |-
           Ukrainan sota ravisuttaa Eurooppaa. Marinin hallitus joutuu elintärkeän päätöksen eteen: liitytäänkö Natoon vai pysytäänkö sotilaallisesti liittoutumattomana? Kesällä Sanna Marin vaihtaa vapaalle ja lähtee Ruisrockiin. Missä pidetään jatkot?
           (ensies. v. 2024)

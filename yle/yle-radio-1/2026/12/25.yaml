@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-16T13:13:49.808547+00:00'
+  generated_at: '2026-12-17T08:06:41.519604+00:00'
   git:
     branch: main
-    commit: ebbc9da5126c7607ca7fb2d800cc32d93495ffa9
-  data_hash: 4121afcd554c59e73da041c53e3d28d03df1b1aba393b32d58e9cb1663614355
+    commit: 649fa5420df4c08fde5029a9b9a353bd1c0f4990
+  data_hash: 4ec588a7815b0ecfebc7e435a834c25f186612767db5dbd7d62da4a8c97cf329
 data:
   Yle Radio 1:
     programmes:
@@ -102,11 +102,20 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-25T12:00:00+02:00'
         end_time: '2026-12-25T12:05:00+02:00'
-      - title: Tiedeykkönen
+      - title: 'Tiedeykkönen: Mitä on eettinen kuunteleminen? Kuuntelemisen tutkimus laajentaa käsitystä kuuntelemisesta'
         start_time: '2026-12-25T12:05:00+02:00'
         end_time: '2026-12-25T12:55:00+02:00'
-        description: |-
-          Ajankohtainen tiedeohjelma tutkii aikamme ilmiöitä tieteen näkökulmasta ja lisää ymmärrystä itsestämme ja maailmasta.
+        description: |
+          Kuunteleminen on keskeinen taito lähisuhteissa, työpaikoilla tai vaikka osana oikeudenkäyntiä. Kuuntelemisesta ei kuitenkaan aina seuraa kokemus siitä, että on tullut kuulluksi. Tekoälyn kanssa keskustellessa voi syntyä kokemus kuulluksi tulemisesta, mutta keskustelun seurauksena ihmisen kyky tarkastella omaa tilannettaan voi kaventua.
+
+          Tiedeykkösen haastateltavana on toistakymmentä vuotta kuuntelemista tutkinut Sanna Ala-Kortesmaa. Ala-Kortesmaa on viestinnän vanhempi yliopistonlehtori Tampereen yliopistossa, sekä oikessaliviestinnnän dosentti. Vuoden 2027 alussa Ala-Kortesmaa aloittaa 
+          International Journal of Listening -julkaisun päätoimittajana. 
+
+          Jaksossa keskustellaan eettisestä kuuntelemisesta, kuuntelemisesta oikeussaleissa, sekä kuuntelemisesta digitaalisissa ympäristöissä. Lisäksi paneudutaan työpaikoilla esiintyvään “organisatoriseen kuuntelemattomuuteen”.
+
+          Haastateltava: Sanna Ala-Kortesmaa (Tampereen yliopisto)
+          Toimittaja: Juuso Pekkinen
+          Äänisuunnittelija: Jukka Herva
       - title: Joulumusiikkia
         start_time: '2026-12-25T13:00:00+02:00'
         end_time: '2026-12-25T13:35:00+02:00'
