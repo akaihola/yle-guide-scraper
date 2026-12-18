@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-17T08:06:38.052050+00:00'
+  generated_at: '2026-12-18T07:49:24.681150+00:00'
   git:
     branch: main
-    commit: 649fa5420df4c08fde5029a9b9a353bd1c0f4990
-  data_hash: 4ec588a7815b0ecfebc7e435a834c25f186612767db5dbd7d62da4a8c97cf329
+    commit: 71b6f6bfa4ef103e3437ee409477f74beb4f33e9
+  data_hash: ed4c8202b5c4a5f31ba9535a3b0f96944fc53e6326135e3a5ac0b009fed0ce2e
 data:
   Yle Radio 1:
     programmes:
@@ -53,11 +53,12 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-20T08:00:00+02:00'
         end_time: '2026-12-20T08:05:05+02:00'
-      - title: Narrin aamulaulu - Outi Paananen
-        start_time: '2026-12-20T08:05:35+02:00'
-        end_time: '2026-12-20T08:59:00+02:00'
+      - title: Narrin aamulaulu - Muuan avioliittosopimus, verollepano, eikä sijaa majatalossa
+        start_time: '2026-12-20T08:05:19+02:00'
+        end_time: '2026-12-20T08:59:36+02:00'
         description: |-
-          Outi Paananen penkoo levyhyllyjä ja tutkailee taiteilijaelämää.
+          Professori, akateemikko Martti Nissinen on lupautunut oppaaksi Outi Paanaselle, joka haluaa selvyyttä evankeliumien ristiriitaisiin joulutapahtumien kuvauksiin.  Puhetta siivittää tietysti jouluihmeen innoittama musiikki.
+          Osa 1/2.
       - title: 'Yle Uutiset '
         start_time: '2026-12-20T09:00:00+02:00'
         end_time: '2026-12-20T09:03:00+02:00'
@@ -83,7 +84,7 @@ data:
         end_time: '2026-12-20T09:59:00+02:00'
       - title: Muskarimessu Taulumäen kirkosta Jyväskylästä
         start_time: '2026-12-20T10:00:00+02:00'
-        end_time: '2026-12-20T10:59:20+02:00'
+        end_time: '2026-12-20T10:37:00+02:00'
         description: |-
           Liturgina ja saarnaajana pastori Matti Väätäinen. Musiikissa Marko Varonen, muskariopet Terhi Hassinen, Sini Viitala ja Katri Montonen, Jukka Hassinen sekä muskarilaisia perheineen. Yhteislaulut: Lasten virsi 2022 ja Kirkkomuskari 2/3/4 -kirjoista: Pieni liekki; LV 10, Piirrän pienen tähden; KM3, Tähtihelinää; KM3, Anna enkeleitä; LV 44:1. säk., Me lapset pienet riennämme; Virsi 32, Joulupuu on rakennettu; LV 20:1.-3. säk.
       - title: Muistojen bulevardi
@@ -186,7 +187,7 @@ data:
         start_time: '2026-12-20T19:00:00+02:00'
         end_time: '2026-12-20T19:02:05+02:00'
       - title: 'Jazzklubin viikon keikka: Timo Kämäräinen & UMO Helsinki Jazz Orchestra.'
-        start_time: '2026-12-20T19:02:30+02:00'
+        start_time: '2026-12-20T19:02:05+02:00'
         end_time: '2026-12-20T20:00:00+02:00'
         description: |-
           Äänitetty Nurmijärvellä Monikkotalossa ja Helsingissä Musiikkitalon Black Boxissa 18.9 ja 19.9.2026.
@@ -194,15 +195,17 @@ data:
         start_time: '2026-12-20T20:00:00+02:00'
         end_time: '2026-12-20T21:00:00+02:00'
         description: |-
-          Tilaisuuden johtaja: Erik Korpijärvi. Saarnaajana pastori Aimo Helminen. Yhteislaulut: Jouluyön hymni, Siunattu olkoon Hän, Joulu tulee, Jippii-laulu Lahjaksi meille, Nyt riemuiten tänne; Virsi 27.
-      - title: Uutispodcast
+          Tilaisuuden johtaja: Erik Korpijärvi. Saarnaajana pastori Aimo Helminen. Yhteislaulut: Jouluyön hymni, Joulu tulee, Jippii-laulu Lahjaksi meille, Juhlimaan tulkaa; Virsi 27.
+      - title: 'Uutispodcast: Onko kansainvälisellä oikeudella yhä väliä, Martti Koskenniemi?'
         start_time: '2026-12-20T21:00:30+02:00'
         end_time: '2026-12-20T21:24:00+02:00'
         description: |-
-          Otsikoiden takana joka arkipäivä.
-      - title: Aitiovieras
+          Kansainvälinen rikostuomioistuin sai tällä viikolla mielipiteenvapauden Saharov-palkinnon. Kun maailman järjestys on muutoksessa, niin miten valtioita ja maiden johtavia syyttävät laitokset voivat toimia?  Reetta Röngän haastateltavana on kansainvälisen oikeuden emeritus-professori Martti Koskenniemi.
+      - title: 'Aitiovieras: Neulomisvaikuttaja Marita Paasonen levittää käsillä tekemisen iloa'
         start_time: '2026-12-20T21:25:00+02:00'
         end_time: '2026-12-20T21:50:00+02:00'
+        description: |-
+          Marita Paasonen rentoutuu neulomalla. Hän jakaa sosiaalisessa mediassa neulomisprojektejaan ja on samalla rohkaissut lukemattomia ihmisiä tarttumaan puikkoihin ensimmäistä kertaa. Marita Paasonen on Miia Lahden vieraana.
       - title: 'Klasariparatiisi: Ihmemies Telemann - säveltäjä, joka peittosi Bachin'
         start_time: '2026-12-20T21:51:00+02:00'
         end_time: '2026-12-20T22:47:00+02:00'

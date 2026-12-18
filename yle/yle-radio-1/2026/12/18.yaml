@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-17T08:06:35.233474+00:00'
+  generated_at: '2026-12-18T07:49:24.176706+00:00'
   git:
     branch: main
-    commit: 649fa5420df4c08fde5029a9b9a353bd1c0f4990
-  data_hash: 4ec588a7815b0ecfebc7e435a834c25f186612767db5dbd7d62da4a8c97cf329
+    commit: 71b6f6bfa4ef103e3437ee409477f74beb4f33e9
+  data_hash: ed4c8202b5c4a5f31ba9535a3b0f96944fc53e6326135e3a5ac0b009fed0ce2e
 data:
   Yle Radio 1:
     programmes:
@@ -40,6 +40,18 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-18T06:30:50+02:00'
         end_time: '2026-12-18T06:50:00+02:00'
+        description: |
+          Anonyymi (sov. Haapasalo): Valmistu, Herran kansa (Psallamus-kuoro/Ilmo Riihimäki sekä Juhani Haapasalo, urut).
+
+          Hela: Jeesuksesta laulan (Aarne Pelkonen, baritoni, ja Juho Alakärppä, piano).
+
+          Schop: Soikoon kiitos Jumalalle (Ranuan kristillisen kansanopiston kuoro/Arto Heikkilä, ja Arto Löppönen, urut).
+
+          Laakso: Luojan kaunein ajatus (Maria Laakso, laulu, Senni Valtonen, huilu, Laura Airola, viulu, Mikko Iivanainen ja Markku Perttilä, kitara, sekä Pekka Nyman, lyömäsoittimet).
+
+          P. Viitanen: Eilen luvattiin lunta (Hoosianna) (Viitasen Piia).
+
+          Studiossa Inari Tilli.
       - title: Aamuhartaus
         start_time: '2026-12-18T06:50:00+02:00'
         end_time: '2026-12-18T06:59:59+02:00'
@@ -76,12 +88,37 @@ data:
 
           Kansansäv.: Kolmen kuninkaan marssi (Kaartin Seitsikko/Harri Karri).
 
+          Juontajana Inari Tilli.
+
       - title: Yle Uutiset ja sää
         start_time: '2026-12-18T08:00:00+02:00'
         end_time: '2026-12-18T08:07:00+02:00'
       - title: Radio 1:n aamu
         start_time: '2026-12-18T08:07:00+02:00'
         end_time: '2026-12-18T09:00:00+02:00'
+        description: |+
+          Kragh-Elmöe, Jörgensen, Hoffmann: Agnes i vinduet (Stundom).
+
+          Vanessa da Mata: Nao me deixe so.
+
+          Kujanpää: Valssi junassa (Teija Niku & Juha Kujanpää).
+
+          Novas: Hoje e natal (Cesaria Evora).
+
+          Lucia, Paco de, D'Anyelica, Juan
+          El Dengue
+          Paco de Lucia
+
+          Jimenez: Amarga Navidad (Lila Downs).
+
+          Karhinen: Joulukatrilli (Freija).
+
+          Anttila: Rantanplan (Riitta Paakki).
+
+          Kahane, P. Kuusisto: The end of days Inn (Council).
+
+          Nordstoga: Jul i svingen (Sissel Kyrkjebö & Odd Nordstuga).
+
       - title: 'Yle Uutiset '
         start_time: '2026-12-18T09:00:00+02:00'
         end_time: '2026-12-18T09:03:00+02:00'
@@ -105,7 +142,7 @@ data:
           Kansanlaulu: We wish you a merry Christmas (Ars Nova/Paul Hillier).
           Martin: Have yourself a merry little Christmas (Diana Krall).
 
-          Konsertin on toimittanut Jenna Bågeberg.
+          Konsertin on toimittanut Jenna Bågeberg. Juontajana Inari Tilli.
       - title: 'Kalle Haatanen: Suomen maahanmuuton historiaa'
         start_time: '2026-12-18T10:00:00+02:00'
         end_time: '2026-12-18T10:55:00+02:00'
@@ -127,7 +164,7 @@ data:
         start_time: '2026-12-18T11:57:00+02:00'
         end_time: '2026-12-18T12:00:00+02:00'
         description: |-
-          Linda Kunnaksen runo Joulun kellot.
+          Linda Kunnaksen runo Joulun kellot. Lukijana Inari Tilli.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-18T12:00:00+02:00'
         end_time: '2026-12-18T12:05:00+02:00'
@@ -137,9 +174,11 @@ data:
         description: |-
           Gravitaatio eli painovoima on yksi neljästä fysiikan perusvuorovaikutuksesta, mutta se on käsittämättömän heikko. Koko maapallon pieneen paperiliittimeen aiheuttama vetovoima on heikompi kuin yhden jääkaappimagneetin siihen kohdistama magneettinen voima. Silti gravitaatio pitää jalkamme Maan pinnalla, Kuun kiertämässä Maata ja planeetat kiertämässä Aurinkoa. Miten tämä on mahdollista? 
           Toimittaja on Mari Heikkilä.
-      - title: Politiikkaradio
+      - title: 'Politiikkaradio: Puheet päreiksi'
         start_time: '2026-12-18T13:00:00+02:00'
         end_time: '2026-12-18T13:30:00+02:00'
+        description: |
+          Mikä on päivänpolitiikan sana? Suomen kielen dosentti Vesa Heikkinen ja Politiikkaradion toimittaja Tapio Pajunen analysoivat politiikan kielen ajankohtaisuuksia ja valitsevat päivänpolitiikan sanan. Voit ehdottaa päivänpolitiikan sanoja verkkolomakkeella, sähköpostitse, tai Bluesky:ssa ja X:ssä @tapiopajunen ja @tosentti. Puheet päreiksi -ohjelmaa esitetään Politiikkaradiossa perjantaisin.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-18T13:30:00+02:00'
         end_time: '2026-12-18T13:35:00+02:00'
@@ -245,6 +284,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-18T18:35:00+02:00'
         end_time: '2026-12-18T18:50:00+02:00'
+        description: |+
+          Pärt: Bogoroditse devo, raduisja (Iloitse, Jumalansynnyttäjä) (Viron filharmonian kamarikuoro/Paul Hillier).
+
+          Geraedts: Mies tänne saapui, virsi 12 (Olli-Jaakko Miettunen laulu, ja Kouta Linjama, kitara).
+
+          Levy (sov. Mattila): Paimenen yösoitto (Jakaranda sekä Pentti Lahti, alttohuilu).
+
+          Tveit (sov. Seppänen - Vuolteenaho): On unen aika (Sanna Vuolteenaho, laulu, ja Elisa Seppänen, sansula).
+
       - title: Iltahartaus
         start_time: '2026-12-18T18:50:00+02:00'
         end_time: '2026-12-18T19:00:00+02:00'
