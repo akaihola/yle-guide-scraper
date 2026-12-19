@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-18T07:49:24.681150+00:00'
+  generated_at: '2026-12-19T07:30:44.398432+00:00'
   git:
     branch: main
-    commit: 71b6f6bfa4ef103e3437ee409477f74beb4f33e9
-  data_hash: ed4c8202b5c4a5f31ba9535a3b0f96944fc53e6326135e3a5ac0b009fed0ce2e
+    commit: aa398613bd81ee23c6428da4b8d1e191bdb172d9
+  data_hash: d1f0b3bdea3074855d62348d9c44c0ff8c64e208ac924c9c6ac6721921d1e9dc
 data:
   Yle Radio 1:
     programmes:
@@ -50,6 +50,12 @@ data:
           “Saksan musiikin isä” oli vain yksi kuvaus Georg Philipp Telemannista.
           Miksi häntä alettiin 1800-luvulla haukkua pinnalliseksi sävellysautomaatiksi?
           Eva Tigerstedt avaa polkuja musiikkiin.
+      - title: Radio 1 soi
+        start_time: '2026-12-20T07:57:08+02:00'
+        end_time: '2026-12-20T08:00:00+02:00'
+        description: |+
+          Zupan: Allegro sonaatista uruille ja jousille (Wolfgang Brunner, urut).
+
       - title: Yle Uutiset ja sää
         start_time: '2026-12-20T08:00:00+02:00'
         end_time: '2026-12-20T08:05:05+02:00'
@@ -125,6 +131,22 @@ data:
       - title: Uudet levyt
         start_time: '2026-12-20T14:00:00+02:00'
         end_time: '2026-12-20T14:55:00+02:00'
+        description: |-
+          Turunen: Me käymme joulun viettohon (Ylioppilaskunnan Laulajat/Pasi Hyökki, ja Jukka Perko, saksofoni).
+
+          Stacey: Johdanto, teema ja neljä muunnelmaa ukrainalaisesta kansansävelmästä Shtshedryk (Jan Lehtola, urut).
+
+          Ikonen: Sydämeni on raskas onnesta (Rajaton).
+
+          Kansansäv.: Hey for Christmas! (Siglo de Oro ja Spinacino Consort/Eric Thomas, luuttu).
+
+          Tuntematon (sov. Sandström): Es ist ein Ros entsprungen (Cambridgen Trinity Collegen kuoro/Steven Grahl).
+
+          Hakim: Fantaisie sur Adeste fideles (Jan Lehtola, urut).
+
+          Lauridsen: O magnum mysterium (Voces8).
+
+          Ohjelman on toimittanut Markus Virtanen.
       - title: 'Ykköskolumni: Tieteen hyödyttömyydestä meuhkaavat kriitikot ovat oikeassa, vaikka eivät sitä itse ymmärräkään'
         start_time: '2026-12-20T14:55:00+02:00'
         end_time: '2026-12-20T15:00:00+02:00'
@@ -193,22 +215,22 @@ data:
           Äänitetty Nurmijärvellä Monikkotalossa ja Helsingissä Musiikkitalon Black Boxissa 18.9 ja 19.9.2026.
       - title: Aitolahden adventtiseurakunnan jumalanpalvelus Takriko-salista Tampereelta
         start_time: '2026-12-20T20:00:00+02:00'
-        end_time: '2026-12-20T21:00:00+02:00'
+        end_time: '2026-12-20T20:59:17+02:00'
         description: |-
           Tilaisuuden johtaja: Erik Korpijärvi. Saarnaajana pastori Aimo Helminen. Yhteislaulut: Jouluyön hymni, Joulu tulee, Jippii-laulu Lahjaksi meille, Juhlimaan tulkaa; Virsi 27.
       - title: 'Uutispodcast: Onko kansainvälisellä oikeudella yhä väliä, Martti Koskenniemi?'
         start_time: '2026-12-20T21:00:30+02:00'
-        end_time: '2026-12-20T21:24:00+02:00'
+        end_time: '2026-12-20T21:23:25+02:00'
         description: |-
           Kansainvälinen rikostuomioistuin sai tällä viikolla mielipiteenvapauden Saharov-palkinnon. Kun maailman järjestys on muutoksessa, niin miten valtioita ja maiden johtavia syyttävät laitokset voivat toimia?  Reetta Röngän haastateltavana on kansainvälisen oikeuden emeritus-professori Martti Koskenniemi.
       - title: 'Aitiovieras: Neulomisvaikuttaja Marita Paasonen levittää käsillä tekemisen iloa'
-        start_time: '2026-12-20T21:25:00+02:00'
-        end_time: '2026-12-20T21:50:00+02:00'
+        start_time: '2026-12-20T21:24:12+02:00'
+        end_time: '2026-12-20T21:49:09+02:00'
         description: |-
           Marita Paasonen rentoutuu neulomalla. Hän jakaa sosiaalisessa mediassa neulomisprojektejaan ja on samalla rohkaissut lukemattomia ihmisiä tarttumaan puikkoihin ensimmäistä kertaa. Marita Paasonen on Miia Lahden vieraana.
       - title: 'Klasariparatiisi: Ihmemies Telemann - säveltäjä, joka peittosi Bachin'
-        start_time: '2026-12-20T21:51:00+02:00'
-        end_time: '2026-12-20T22:47:00+02:00'
+        start_time: '2026-12-20T21:49:56+02:00'
+        end_time: '2026-12-20T22:46:17+02:00'
         description: |-
           Hän on musiikinhistorian kenties tuottelijain säveltäjä koskaan.
           Aikanaan hän oli Saksan  suosituin ja menestyksekkäin säveltäjä.
@@ -216,8 +238,8 @@ data:
           Miksi häntä alettiin 1800-luvulla haukkua pinnalliseksi sävellysautomaatiksi?
           Eva Tigerstedt avaa polkuja musiikkiin.
       - title: 'Uusiutuva tiede: Neandertal antoi nikotiinikoukun'
-        start_time: '2026-12-20T22:48:00+02:00'
-        end_time: '2026-12-20T23:19:00+02:00'
+        start_time: '2026-12-20T22:47:13+02:00'
+        end_time: '2026-12-20T23:15:33+02:00'
         description: |-
           Vasta vuonna 2010 selvisi ja varmistui, että nykyihminen on risteytynyt mm. neandertalinihmisen kanssa, eli meillä on ollut geenienvaihtoa. Mitä hyviä ja huonoja ominaisuuksia saimme serkuiltamme? Miksi toisaalta neandertal ja kaikki muutkin ihmislajit katosivat?
 
@@ -226,6 +248,12 @@ data:
           Haastateltavana arkeologi ja apulaisprofessori Miikka Tallavaara Helsingin yliopistosta.
 
           Toimittajana Samppa Korhonen.
+      - title: Radio 1 soi
+        start_time: '2026-12-20T23:15:33+02:00'
+        end_time: '2026-12-20T23:24:33+02:00'
+        description: |+
+          J.S. Bach: Fantasia ja fuuga a-molli (Ralph Kirkpatrick, cembalo).
+
       - title: Romano mirits:"Lipiäkalan entrausta" ja rekiajelua. Pikkujoulussa muisteltiin menneitä aikoja
         start_time: '2026-12-20T23:24:33+02:00'
         end_time: '2026-12-20T23:39:10+02:00'

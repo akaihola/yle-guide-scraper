@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-18T07:49:26.898214+00:00'
+  generated_at: '2026-12-19T07:30:52.888031+00:00'
   git:
     branch: main
-    commit: 71b6f6bfa4ef103e3437ee409477f74beb4f33e9
-  data_hash: ed4c8202b5c4a5f31ba9535a3b0f96944fc53e6326135e3a5ac0b009fed0ce2e
+    commit: aa398613bd81ee23c6428da4b8d1e191bdb172d9
+  data_hash: d1f0b3bdea3074855d62348d9c44c0ff8c64e208ac924c9c6ac6721921d1e9dc
 data:
   Yle Radio 1:
     programmes:
@@ -15,6 +15,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-31T06:30:50+02:00'
         end_time: '2026-12-31T06:50:00+02:00'
+        description: |+
+          Nicolai: Synkkä yö maan peitti aivan (Kampin Laulu/Timo Lehtovaara, ja Pertti Eerola, urut).
+
+          Anonyymi: Kun on turva Jumalassa (Erkki ja tytöt).
+
+          Holst: In the bleak mid-winter (The King's Singers). 
+
+          Öien: On suuri ihme seurakunta Herran (RKK/Timo Nuoranne, ja Harri Viitanen, urut).
+
       - title: Aamuhartaus
         start_time: '2026-12-31T06:50:00+02:00'
         end_time: '2026-12-31T06:59:59+02:00'
@@ -101,11 +110,11 @@ data:
         end_time: '2026-12-31T13:00:00+02:00'
       - title: 'Tiedetrippi: K13J5 Peliteoria - yhteistyö syntyy pelosta'
         start_time: '2026-12-31T13:00:00+02:00'
-        end_time: '2026-12-31T13:30:00+02:00'
+        end_time: '2026-12-31T13:24:00+02:00'
         description: |-
           Kaksi vankia on eri kuulusteluhuoneissa, eivätkä he voi kommunikoida keskenään – kummankin täytyy valita yhteistyön tai petoksen välillä tietämättä toisen valintaa. Jos molemmat vaikenevat, molemmat saavat lievän tuomion, mutta jos toinen tunnustaa ja toinen vaikenee, tunnustaja pääsee vapaaksi ja vaiennut saa ankaran tuomion. Miten sinä tekisit? (6.7.2026)
       - title: Yksi on hyvää seuraa
-        start_time: '2026-12-31T13:30:00+02:00'
+        start_time: '2026-12-31T13:24:00+02:00'
         end_time: '2026-12-31T13:35:00+02:00'
         description: |+
           Keipi/Ray: Marudds jubileumspolska (Luomuduo).
@@ -184,8 +193,9 @@ data:
       - title: Iltahartaus
         start_time: '2026-12-31T18:50:00+02:00'
         end_time: '2026-12-31T19:00:00+02:00'
-        description: |-
-          Asiantuntija Janne Juhaninmäki, Tansania
+        description: |
+          "Aina ei tarvitse tehdä suuria asioita"
+          Hankeasiantuntija Janne Juhaninmäki Tansaniasta lukee Luukkaan evankeliumista ja pohtii itsensä löytämistä suurien sankarien sijaan Raamatun sivuhenkilöistä.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-31T19:00:00+02:00'
         end_time: '2026-12-31T19:02:00+02:00'
@@ -195,7 +205,7 @@ data:
         description: |-
           Äänitetty Logomon Teatro-salissa 6.3.2026.
       - title: Helsingin Barokkiorkesterin uuden vuoden juhlakonsertti
-        start_time: '2026-12-31T20:16:00+02:00'
+        start_time: '2026-12-31T20:15:00+02:00'
         end_time: '2026-12-31T21:50:00+02:00'
         description: |
           Helsingin Barokkiorkesterin perinteinen uuden vuoden juhlakonsertti Helsingin Musiikkitalossa. Uusinta, ensilähetys 31.12.2024 Ohjelman toimittaa toimittaa Lotta Emanuelsson.
