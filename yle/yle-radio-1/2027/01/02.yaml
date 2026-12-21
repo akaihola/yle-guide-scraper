@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-20T07:40:26.654877+00:00'
+  generated_at: '2026-12-21T08:29:24.115094+00:00'
   git:
     branch: main
-    commit: f70061e0d01767d1d55b834830770880c01d400a
-  data_hash: 9639a7353ad173553860070198775988dcd1247e238e4af669291985506e2407
+    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
+  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
 data:
   Yle Radio 1:
     programmes:
@@ -104,7 +104,7 @@ data:
           Perusteltuja näkökulmia ajankohtaisiin aiheisiin. Kuuntele ja ylläty, riemastu tai ärsyynny
       - title: Puutarhakaupungin murhamysteerit, tapaus perunamurhat
         start_time: '2027-01-02T15:00:00+02:00'
-        end_time: '2027-01-02T15:25:00+02:00'
+        end_time: '2027-01-02T15:30:00+02:00'
         description: |
           Jakso1: Ei kai vaan taas perunamurha?
           Salapoliisi Klaus ”Lasu” Forsblom saa työkutsun Puutarhakaupungin poliisipäällikkö Mirva Paukulta. Kaupungista on jälleen löytynyt ruumis peruna suussa ja tähän ruumiiseen liittyy eräs Jalkanen, joka liittyi myös edellisiin perunamurhiin. Jokin asia on siis pahemman kerran vinossa. Forsblom ottaa tehtävän vastaan, vaikka hänen palovammoista toipuva työparinsa Ugge Imbo joutuukin jäämään auttamaan etänä. Forsblom aloittaa tutkimukset lapsuuden kotikaupunkinsa paikallisten erikoisuuksien parissa.
@@ -124,9 +124,6 @@ data:
           Teemamusiikki: Geraldine (Denny) Green: Bass Clarinet Concerto.
           Bassoklarinetti: Arto Vainio.
           Tuotanto: Laura Jaakkola, Yle Draama 2023.
-      - title: Yksi on hyvää seuraa
-        start_time: '2027-01-02T15:25:00+02:00'
-        end_time: '2027-01-02T15:30:00+02:00'
       - title: 'Aristoteleen kantapää: Small talk ei ole tyhjää puhetta vaan tärkeää toimintaa '
         start_time: '2027-01-02T15:30:00+02:00'
         end_time: '2027-01-02T15:55:00+02:00'
@@ -171,6 +168,9 @@ data:
       - title: 'Marko Gustafsson: Käännekohdissa Jukka Lindström'
         start_time: '2027-01-02T17:05:00+02:00'
         end_time: '2027-01-02T17:58:00+02:00'
+        description: |
+          Harvoja lajeja on opeteltava yleisön edessä, mutta stand-up komiikka on sellaista.
+          Oma sanottava elää yleisökontaktista ja sitä hiotaan suhteessa yleisöön. "Raaka laji, mutta mitä pidempään sitä tekee, niin tajuaa ettei väliä, kunhan pystyy ylittämään häpeän ", sanoo koomikko Jukka Lindström Marko Gustafssonin haastattelussa.
       - title: Yksi on hyvää seuraa
         start_time: '2027-01-02T17:53:00+02:00'
         end_time: '2027-01-02T18:00:00+02:00'
@@ -182,7 +182,7 @@ data:
         end_time: '2027-01-02T18:10:00+02:00'
         description: |-
           "Mene ja tee sinä samoin"
-          Hankeasiantuntija Janne Juhaninmäki Tansaniasta lukee Luukkaan evankelimista kertomuksen laupiaasta samarialaisesta ja pohtii, mikä saa meidät kulkemaan apua tarvitsevan ohi.
+          Suomen Lähetysseuran hankeasiantuntija Janne Juhaninmäki Tansaniasta lukee Luukkaan evankelimista kertomuksen laupiaasta samarialaisesta ja pohtii, mikä saa meidät kulkemaan apua tarvitsevan ohi.
       - title: Lauantain toivotut levyt
         start_time: '2027-01-02T18:10:00+02:00'
         end_time: '2027-01-02T19:00:00+02:00'

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-20T07:40:24.167444+00:00'
+  generated_at: '2026-12-21T08:29:21.294802+00:00'
   git:
     branch: main
-    commit: f70061e0d01767d1d55b834830770880c01d400a
-  data_hash: 9639a7353ad173553860070198775988dcd1247e238e4af669291985506e2407
+    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
+  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
 data:
   Yle Radio 1:
     programmes:
@@ -95,6 +95,28 @@ data:
       - title: Radio 1:n aamu
         start_time: '2026-12-21T08:07:00+02:00'
         end_time: '2026-12-21T09:00:00+02:00'
+        description: |+
+          Jesse Cook: Into the dark.
+
+          Voisin-Boisvinet: Jolanott (Skald).
+
+          Pohjola: Kuu ja jänis (Pohjola Project).
+
+          Leinonen: And he's got the blues (Tjango!).
+
+          Murtola, Svärd, Pirinen: Nunca una sola (Anna Murtola).
+
+          Tammela: Talvitaika (Kirjava lintu). 
+
+          Kansansäv. (Ruotsi): Rekipolska (Juuri ja Juuri). 
+
+          Sibelius: Kiire, kiire jouluun (Etydi pianolle op.76/2) (Mervi Multamäki).
+
+          William Suvanne: Anda Niilas
+
+
+          Pierpont: Vive le vent (Henri Salvador).
+
       - title: 'Yle Uutiset '
         start_time: '2026-12-21T09:00:00+02:00'
         end_time: '2026-12-21T09:03:00+02:00'
@@ -146,7 +168,7 @@ data:
         end_time: '2026-12-21T12:05:00+02:00'
       - title: 'Elävä historia: Älä mene liian myöhään saunaan! – tonttujen hurja historia'
         start_time: '2026-12-21T12:05:00+02:00'
-        end_time: '2026-12-21T12:55:00+02:00'
+        end_time: '2026-12-21T12:50:00+02:00'
         description: |-
           KIlttien joulutonttujen esivanhemmat olivat hurjaa porukkaa. Kansanperinteen tontut ja haltijat suojelivat taloa ja sen väkeä, mutta suuttuessaan ne polttivat saunan, heittelivät huonekaluja tai löylyttivät huonosti käyttäytyvän hengiltä.
           Haastateltavina Heikki Saure ja Kaarina Koski. Toimittaja Kaisa Pulakka. Äänisuunnittelu Katja Kostiainen.
@@ -250,8 +272,9 @@ data:
       - title: Uutispodcast
         start_time: '2026-12-21T17:05:00+02:00'
         end_time: '2026-12-21T17:30:00+02:00'
-        description: |-
-          Otsikoiden takana joka arkipäivä.
+        description: |2
+
+          Yhdysvallat ja Israel hyökkäsivät Iraniin helmikuun lopussa. Tavoitteena oli nopea sota, jolla maan hallinto vaihdetaan. Iranin hengellinen johtaja Ali Khamenei kuoli ensimmäisissä hyökkäyksissä, mutta valta ei vaihtunut. Millä tavalla Yhdysvaltain ja Israelin hyökkäys Iraniin on muuttanut maailmaa? Entä mikä on sodan tilanne juuri nyt? Leonard Wilhelmuksen haastateltavana Lähi-idän tutkimuksen professori Hannu Juusola.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-21T17:30:00+02:00'
         end_time: '2026-12-21T17:35:00+02:00'

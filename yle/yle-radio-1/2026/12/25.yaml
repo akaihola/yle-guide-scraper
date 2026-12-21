@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-20T07:40:25.077125+00:00'
+  generated_at: '2026-12-21T08:29:22.231839+00:00'
   git:
     branch: main
-    commit: f70061e0d01767d1d55b834830770880c01d400a
-  data_hash: 9639a7353ad173553860070198775988dcd1247e238e4af669291985506e2407
+    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
+  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
 data:
   Yle Radio 1:
     programmes:
@@ -129,11 +129,15 @@ data:
       - title: Joulumusiikkia
         start_time: '2026-12-25T13:00:00+02:00'
         end_time: '2026-12-25T13:35:00+02:00'
-      - title: Kirjani tarina
+      - title: 'Kirjani tarina: Rosa Liksom kirjoittaa syystöistä ja selviytymisestä sota-ajan Tornionjokilaaksossa'
         start_time: '2026-12-25T13:35:00+02:00'
         end_time: '2026-12-25T14:00:00+02:00'
-        description: |-
-          Kirjojen syntytarinoita kirjailijoiden kertomana.
+        description: |
+          Talo on kertomus syyskuusta vuonna 1944, talosta väylän varrella, talon asukkaista, ihmisistä syystöissä, jatkosodan päättymisestä ja lapin sodan alkamisesta, sekä huutolaispoika Aalen kasvamisesta omanlaiseensa miehuuteen. Ohjelman toimittaja on Tina Cavén. Ohjelma on uusinta syyskuulta.
+
+
+
+          .
       - title: Radion sinfoniaorkesterin joulu
         start_time: '2026-12-25T14:00:00+02:00'
         end_time: '2026-12-25T15:30:00+02:00'
@@ -162,7 +166,7 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-25T17:00:00+02:00'
         end_time: '2026-12-25T17:05:00+02:00'
-      - title: Näistä levyistä en luovu
+      - title: 'Näistä joululevyistä en luovu: Hannu Jurmu'
         start_time: '2026-12-25T17:05:00+02:00'
         end_time: '2026-12-25T18:00:00+02:00'
         description: |-

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-20T07:40:24.516002+00:00'
+  generated_at: '2026-12-21T08:29:21.555951+00:00'
   git:
     branch: main
-    commit: f70061e0d01767d1d55b834830770880c01d400a
-  data_hash: 9639a7353ad173553860070198775988dcd1247e238e4af669291985506e2407
+    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
+  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
 data:
   Yle Radio 1:
     programmes:
@@ -147,11 +147,11 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-22T12:00:00+02:00'
         end_time: '2026-12-22T12:05:00+02:00'
-      - title: Uusiutuva tiede
+      - title: 'Uusiutuva tiede: Sähköaivoista tekoälykatastrofiin. ATK:n historia'
         start_time: '2026-12-22T12:05:00+02:00'
         end_time: '2026-12-22T12:35:00+02:00'
         description: |-
-          Nykytieto ponnistaa historiasta.
+          Keksivätkö jo antiikin kreikkalaiset ensimmäisen tietokoneen vai kuuluuko kunnia 1800-luvulla eläneelle Charles Babbagelle? Millaisia vaiheita tietokoneiden kehityksessä on nähty? Entä, tuleeko teknologinen singulariteetti, joka aiheuttaa joko utopian tai dystopian? ATK:n historiasta kertoo teknologian kulttuurihistorian dosentti Petri Paju Turun yliopistosta. Toimittajana Samppa Korhonen.
       - title: 'Aristoteleen kantapää: Vain suomalaiset lapset tapaavat joulupukin '
         start_time: '2026-12-22T12:35:00+02:00'
         end_time: '2026-12-22T13:00:00+02:00'
@@ -319,6 +319,23 @@ data:
       - title: Uudet levyt
         start_time: '2026-12-22T21:56:00+02:00'
         end_time: '2026-12-22T22:51:00+02:00'
+        description: |-
+          Turunen: Me käymme joulun viettohon (Ylioppilaskunnan Laulajat/Pasi Hyökki, ja Jukka Perko, saksofoni).
+
+          Stacey: Johdanto, teema ja neljä muunnelmaa ukrainalaisesta kansansävelmästä Shtshedryk (Jan Lehtola, urut).
+
+          Ikonen: Sydämeni on raskas onnesta (Rajaton).
+
+          Kansansäv.: Hey for Christmas! (Siglo de Oro ja Spinacino Consort/Eric Thomas, luuttu).
+
+          Tuntematon (sov. Sandström): Es ist ein Ros entsprungen (Cambridgen Trinity Collegen kuoro/Steven Grahl).
+
+          Hakim: Fantaisie sur Adeste fideles (Jan Lehtola, urut).
+
+          Lauridsen: O magnum mysterium (Voces8).
+
+          Ohjelman on toimittanut Markus Virtanen.
+          Juontajana on Joni Timonen.
       - title: Yöklassinen
         start_time: '2026-12-22T23:40:00+02:00'
         end_time: '2026-12-23T06:30:00+02:00'

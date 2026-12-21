@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-20T07:40:30.788382+00:00'
+  generated_at: '2026-12-21T08:29:29.287839+00:00'
   git:
     branch: main
-    commit: f70061e0d01767d1d55b834830770880c01d400a
-  data_hash: 9639a7353ad173553860070198775988dcd1247e238e4af669291985506e2407
+    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
+  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
 data:
   Yle Radio 1:
     programmes:
@@ -31,3 +31,81 @@ data:
       - title: Aamusoitto
         start_time: '2027-01-24T09:03:00+02:00'
         end_time: '2027-01-24T09:53:00+02:00'
+      - title: Tervetuloa jumalanpalvelukseen
+        start_time: '2027-01-24T09:56:00+02:00'
+        end_time: '2027-01-24T09:59:00+02:00'
+      - title: Jumalanpalvelus Raahen kirkosta
+        start_time: '2027-01-24T10:00:00+02:00'
+        end_time: '2027-01-24T10:59:20+02:00'
+        description: |-
+          Saarnaajana seurakuntapastori Hanna Oja-Nisula.
+      - title: Muistojen bulevardi
+        start_time: '2027-01-24T11:00:00+02:00'
+        end_time: '2027-01-24T11:59:00+02:00'
+      - title: Yle Uutiset ja sää
+        start_time: '2027-01-24T12:00:00+02:00'
+        end_time: '2027-01-24T12:05:00+02:00'
+      - title: Elävä historia
+        start_time: '2027-01-24T12:05:00+02:00'
+        end_time: '2027-01-24T12:55:00+02:00'
+        description: |-
+          Elävä historia vie matkalle menneisyyden ihmisten tarinoihin aina muinaisesta Egyptistä Suomen lähihistoriaan. Kuuntelemalla näet maailman toisin.
+      - title: Välilevyjä - Kare Eskola
+        start_time: '2027-01-24T13:00:00+02:00'
+        end_time: '2027-01-24T13:57:00+02:00'
+        description: |-
+          Taidemusiikin tarinoita kertoo ja purkaa Kare Eskola.
+      - title: Uudet levyt
+        start_time: '2027-01-24T14:00:00+02:00'
+        end_time: '2027-01-24T14:55:00+02:00'
+      - title: Ykköskolumni
+        start_time: '2027-01-24T14:55:00+02:00'
+        end_time: '2027-01-24T15:00:00+02:00'
+        description: |-
+          Perusteltuja näkökulmia ajankohtaisiin aiheisiin. Kuuntele ja ylläty, riemastu tai ärsyynny
+      - title: Uusiutuva tiede
+        start_time: '2027-01-24T15:00:00+02:00'
+        end_time: '2027-01-24T15:55:00+02:00'
+        description: |-
+          Nykytieto ponnistaa historiasta.
+      - title: Yle Uutiset ja sää
+        start_time: '2027-01-24T16:00:00+02:00'
+        end_time: '2027-01-24T16:07:00+02:00'
+      - title: Faunin iltapäivä
+        start_time: '2027-01-24T16:07:00+02:00'
+        end_time: '2027-01-24T16:59:59+02:00'
+      - title: Yle Uutiset ja sää
+        start_time: '2027-01-24T17:00:00+02:00'
+        end_time: '2027-01-24T17:05:00+02:00'
+      - title: Keitaan viikon keikka
+        start_time: '2027-01-24T17:06:00+02:00'
+        end_time: '2027-01-24T18:00:00+02:00'
+      - title: Yle Uutiset ja sää
+        start_time: '2027-01-24T19:00:00+02:00'
+        end_time: '2027-01-24T19:02:05+02:00'
+      - title: Ekumeenisen rukousviikon sanajumalanpalvelus Olarin kirkosta Espoosta
+        start_time: '2027-01-24T20:00:00+02:00'
+        end_time: '2027-01-24T21:00:00+02:00'
+        description: |-
+          Liturgina ja saarnaajana kirkkoherra Antti Malinen, Olarin seurakunta. Urkurina kanttori Päivi Hakomäki, Olarin seurakunta. Virret: 177; 133; 923; 454; 447:1,2,4.
+      - title: Uutispodcast
+        start_time: '2027-01-24T21:00:30+02:00'
+        end_time: '2027-01-24T21:24:00+02:00'
+        description: |-
+          Otsikoiden takana joka arkipäivä.
+      - title: Aitiovieras
+        start_time: '2027-01-24T21:25:00+02:00'
+        end_time: '2027-01-24T21:50:00+02:00'
+      - title: Tosi tarina
+        start_time: '2027-01-24T21:51:00+02:00'
+        end_time: '2027-01-24T22:35:00+02:00'
+      - title: Kalle Haatanen
+        start_time: '2027-01-24T22:45:00+02:00'
+        end_time: '2027-01-24T23:39:30+02:00'
+        description: |-
+          Filosofista keskustelua totuudesta, kauneudesta, hyvästä ja pahasta.
+      - title: Yöklassinen
+        start_time: '2027-01-24T23:40:00+02:00'
+        end_time: '2027-01-25T06:30:00+02:00'
+        description: |-
+          Klassista musiikkia.

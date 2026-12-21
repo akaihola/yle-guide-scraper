@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-20T07:40:28.071233+00:00'
+  generated_at: '2026-12-21T08:29:25.802812+00:00'
   git:
     branch: main
-    commit: f70061e0d01767d1d55b834830770880c01d400a
-  data_hash: 9639a7353ad173553860070198775988dcd1247e238e4af669291985506e2407
+    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
+  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
 data:
   Yle Radio 1:
     programmes:
@@ -29,8 +29,9 @@ data:
       - title: Aamuhartaus
         start_time: '2027-01-09T08:25:00+02:00'
         end_time: '2027-01-09T08:35:00+02:00'
-        description: |-
+        description: |+
           Perushoitaja (eläkkeellä) Irja Jantunen, Metodistikirkko, Kuopio
+
       - title: Yksi on hyvää seuraa
         start_time: '2027-01-09T08:35:00+02:00'
         end_time: '2027-01-09T08:40:00+02:00'
@@ -127,9 +128,12 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2027-01-09T15:25:00+02:00'
         end_time: '2027-01-09T15:30:00+02:00'
-      - title: Aristoteleen kantapää
+      - title: 'Aristoteleen kantapää: Gaius Julius Caesarin arvovalta varmisti latinan kielen valtakauden vielä Rooman tuhon jälkeenkin '
         start_time: '2027-01-09T15:30:00+02:00'
         end_time: '2027-01-09T15:55:00+02:00'
+        description: |
+          Pasi Heikuran vieraat, väitöskirjatutkijat Maria Jokela ja Joonas Vanhala paljastavat, mitä Caesar todella sanoi. Ohjelmassa selvitetään myös, onko alamäellä lakipistettä, ja miten nukutaan unettomia öitä. Ohjelmassa paljastetaan myös Kotuksen kuukauden sana.  
+          Ohjelman ovat toimittaneet Pasi Heikura ja Tina Cavén.
       - title: Yksi on hyvää seuraa
         start_time: '2027-01-09T15:55:00+02:00'
         end_time: '2027-01-09T16:00:00+02:00'
