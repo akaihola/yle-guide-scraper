@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-21T08:29:25.802812+00:00'
+  generated_at: '2026-12-22T08:32:05.084794+00:00'
   git:
     branch: main
-    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
-  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
+    commit: 2d624a07e27af1829a71334d50bec366485d6946
+  data_hash: ebed232f4b9026d1cc402f951380a67878866b40e309c73aef56337aecca8d28
 data:
   Yle Radio 1:
     programmes:
@@ -30,7 +30,8 @@ data:
         start_time: '2027-01-09T08:25:00+02:00'
         end_time: '2027-01-09T08:35:00+02:00'
         description: |+
-          Perushoitaja (eläkkeellä) Irja Jantunen, Metodistikirkko, Kuopio
+          "Onko sinulla ikävä kotiin?"
+          Perushoitaja (eläkkeellä) Irja Jantunen, Metodistikirkko, Kuopio puhuu koti-ikävästä.
 
       - title: Yksi on hyvää seuraa
         start_time: '2027-01-09T08:35:00+02:00'
@@ -83,9 +84,13 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2027-01-09T12:00:00+02:00'
         end_time: '2027-01-09T12:05:00+02:00'
-      - title: Maailma tarinoina
+      - title: 'Maailma tarinoina: Pieni, suuri merenneito etsii paikkaansa normien keskellä'
         start_time: '2027-01-09T12:05:00+02:00'
         end_time: '2027-01-09T13:00:00+02:00'
+        description: |-
+          Vuonna 2027 Hans Christian Andersenin satu Pieni merenneito täyttää 190 vuotta. Traagisesta alkuperäistarinasta on tehty variointeja 1800-luvulta lähtien, joista Disney-animaatio on yksi tunnetuimmista. Oman suhteensa satuun ottaa Teatteri Jurkassa helmikuussa ensi-iltansa saava musiikillinen komedia Suuri merenneito. Miksi queer-yleisön suosima, kristillistäkin ainesta sisältävä satu on lähestyttävä yhä tänään? Mitkä puolet painottuvat nykysovituksissa?
+
+          Andersenin oman elämäntarinan kautta herkästi luetun sadun syvyyksiin ja tulkintoihin sukeltavat Marja Vehkasen kanssa Teatteri Jurkan työryhmästä näyttelijä Pauliina Palo sekä yleisen kirjallisuustieteen väitöskirjatutkija, Disney-adaptaatioihin perehtynyt Meeri Pihlström.
       - title: Näistä levyistä en luovu
         start_time: '2027-01-09T13:00:00+02:00'
         end_time: '2027-01-09T13:55:00+02:00'

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-21T08:29:23.407791+00:00'
+  generated_at: '2026-12-22T08:32:02.808032+00:00'
   git:
     branch: main
-    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
-  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
+    commit: 2d624a07e27af1829a71334d50bec366485d6946
+  data_hash: ebed232f4b9026d1cc402f951380a67878866b40e309c73aef56337aecca8d28
 data:
   Yle Radio 1:
     programmes:
@@ -131,6 +131,18 @@ data:
         end_time: '2026-12-30T12:30:00+02:00'
         description: |-
           Laskuvarjomajuri Mathieu Kerekou hallitsi Beniniä presidenttinä vuosina 1972-1991 ja 1996-2006. Meillä alue tunnetaan ehkä paremmin Afrikan tähti -pelistä orjarannikkona. Uutispäällikkö Mikko Metsämäki on toimittaja Raimo Tyykiluodon vieraana. (v.2021)
+      - title: Musiikkikamari
+        start_time: '2026-12-30T12:30:00+02:00'
+        end_time: '2026-12-30T13:00:00+02:00'
+        description: |+
+          Vivaldi, Antonio [1678-1741]
+          Konsertto viululle, jousille ja continuolle f-molli RV297 op.8/4 (L'inverno, Talvi) kokoelmasta Il cimento dell'armonia e dell'inventione (Vuodenajat) op.8.
+          Kreeta-Maria Kentala, viulu, Barocco Boreale
+
+          Telemann: Sonaatti viululle, alttoviululle ja continuolle a-molli (Ingeborg Scheerer ja Andreas Gerhardus sekä La Stagione Frankfurt/Michael Schneider).
+
+          W.A. Mozart: Teema ja muunnelmia serenadista B-duuri (Skotlannin kansallisorkesterin puhallinyhtye/Paavo Järvi).
+
       - title: 'Tiedetrippi: K13J4 Nykyajan alkemia'
         start_time: '2026-12-30T13:00:00+02:00'
         end_time: '2026-12-30T13:25:00+02:00'

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-21T08:29:22.464403+00:00'
+  generated_at: '2026-12-22T08:32:01.749387+00:00'
   git:
     branch: main
-    commit: f99fcb4ac0dfcf381e2a5eee8bc440556af9775c
-  data_hash: 3f164278a5924790a53ad61d9a6df374a99cf918ef5a30a4361e04d9cf818725
+    commit: 2d624a07e27af1829a71334d50bec366485d6946
+  data_hash: ebed232f4b9026d1cc402f951380a67878866b40e309c73aef56337aecca8d28
 data:
   Yle Radio 1:
     programmes:
@@ -78,13 +78,17 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2026-12-26T08:00:00+02:00'
         end_time: '2026-12-26T08:05:00+02:00'
-      - title: Kirjani tarina
+      - title: 'Kirjani tarina: Rosa Liksom kirjoittaa syystöistä ja selviytymisestä sota-ajan Tornionjokilaaksossa'
         start_time: '2026-12-26T08:05:00+02:00'
-        end_time: '2026-12-26T08:35:00+02:00'
-        description: |-
-          Kirjojen syntytarinoita kirjailijoiden kertomana.
+        end_time: '2026-12-26T08:30:00+02:00'
+        description: |
+          Talo on kertomus syyskuusta vuonna 1944, talosta väylän varrella, talon asukkaista, ihmisistä syystöissä, jatkosodan päättymisestä ja lapin sodan alkamisesta, sekä huutolaispoika Aalen kasvamisesta omanlaiseensa miehuuteen. Ohjelman toimittaja on Tina Cavén. Ohjelma on uusinta syyskuulta.
+
+
+
+          .
       - title: Yksi on hyvää seuraa
-        start_time: '2026-12-26T08:35:00+02:00'
+        start_time: '2026-12-26T08:30:00+02:00'
         end_time: '2026-12-26T08:40:00+02:00'
       - title: 'Maailman tärkein pieni asia: Heli Savola on jouluihminen'
         start_time: '2026-12-26T08:40:00+02:00'
@@ -163,7 +167,7 @@ data:
         start_time: '2026-12-26T13:00:00+02:00'
         end_time: '2026-12-26T13:55:00+02:00'
         description: |-
-          Kiinnostavat ihmiset  kertovat lempimusiikkiinsa liittyviä muistoja ja tarinoita. Uusi jakso joka perjantai. Inari Tillin vieraana kanttori ja oopperalaulaja Hannu Jurmu.
+          Joululla on aina ollut suuri merkitys kanttori ja oopperalaulaja Hannu Jurmun elämässä. Hän on ollut kiinnostunut niin joulun perinteistä kuin joululaulujen historiastakin. Jurmun tapasi joululevyjen äärellä Inari Tilli.
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-26T13:55:00+02:00'
         end_time: '2026-12-26T14:00:00+02:00'
@@ -172,11 +176,11 @@ data:
         end_time: '2026-12-26T14:55:00+02:00'
         description: |
           Euroradion joulukonserttipäivänä kuunnellaan jouluisia konsertteja ympäri Eurooppaa. Helsingissä Kallion kirkossa esiintyi harpisti Laura Hynninen.
-      - title: Ykköskolumni
+      - title: 'Ykköskolumni: Nuorisotyön ammattilaiset ovat huolissaan kulttuurista, joka vetää lapsia väkivallan maailmaan'
         start_time: '2026-12-26T14:55:00+02:00'
         end_time: '2026-12-26T15:00:00+02:00'
         description: |-
-          Perusteltuja näkökulmia ajankohtaisiin aiheisiin. Kuuntele ja ylläty, riemastu tai ärsyynny
+          Lähiösalilla nähdään, miten kova paine lapsilla on hankkia omaa rahaa – ja myös se, miten nurkan takana odottavat velat ja väkivallan uhka, väestötutkija Shadia Rask kertoo.
       - title: 'Uudenvuoden kellot: Vuorovesi nousee'
         start_time: '2026-12-26T15:00:00+02:00'
         end_time: '2026-12-26T15:34:00+02:00'
@@ -257,8 +261,8 @@ data:
         start_time: '2026-12-26T20:30:00+02:00'
         end_time: '2026-12-26T21:00:00+02:00'
       - title: 'Taiteilijatapaaminen: Mari Palo ja Markku Mäkinen'
-        start_time: '2026-12-26T21:01:00+02:00'
-        end_time: '2026-12-26T21:55:00+02:00'
+        start_time: '2026-12-26T21:00:00+02:00'
+        end_time: '2026-12-26T21:56:44+02:00'
         description: |-
           Taiteilijatapaamisessa on puheenaiheena joulu ja joulumusiikki. Oopperalaulaja Mari Palo sekä urkuri, taideopettaja Markku Mäkinen pohtivat joulumusiikkia. Toimittajana Marko Miettinen.
 
@@ -270,14 +274,14 @@ data:
           Tuo armon valkokyyhky (Es ist ein Ros entsprungen)
           Esittäjä: Jukka Perko, saksofoni, ja yhtye (Jukka Perko Avara), Johanna Iivanainen, laulu, sekä Helsingin kaupunginorkesteri.
       - title: 'Kuunnelman tiet 12/13: Äänitaidetta kuuleville korville'
-        start_time: '2026-12-26T21:56:00+02:00'
+        start_time: '2026-12-26T21:57:44+02:00'
         end_time: '2026-12-26T22:34:00+02:00'
         description: |
           Pekka Kyrö kertoo radiokuunnelman kehitysvaiheista ja käännekohdista. Tekninen toteutus Tiina Luoma. 
           Tässä osassa kerrotaan kuunnelman tiestä, josta tuli tärkeä sivupolku. 
           Ohjelma on vuodelta 2010.
       - title: 'Keinuva talo - Mika Kauhanen: Joulu svengaa tropiikissa'
-        start_time: '2026-12-26T22:40:00+02:00'
+        start_time: '2026-12-26T22:40:12+02:00'
         end_time: '2026-12-26T23:39:30+02:00'
         description: |-
           Joululaulut täyttävät ilmatilan tähän aikaan vuodesta. Mutta Keinuvassa talossa valikoima on toisenlainen – kuulemme, kuinka joulu svengaa tropiikissa. 
