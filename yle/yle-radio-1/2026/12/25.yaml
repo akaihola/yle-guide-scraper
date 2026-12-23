@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-22T08:32:01.549633+00:00'
+  generated_at: '2026-12-23T08:24:07.629084+00:00'
   git:
     branch: main
-    commit: 2d624a07e27af1829a71334d50bec366485d6946
-  data_hash: ebed232f4b9026d1cc402f951380a67878866b40e309c73aef56337aecca8d28
+    commit: 69cc25223a8d0eb565c8d1b76bcf21ead40652ee
+  data_hash: 12f308589d60f0f23e90c90b33a0003c12ca6733e1861695a0e578e8c1211444
 data:
   Yle Radio 1:
     programmes:
@@ -98,17 +98,11 @@ data:
 
           Tuo armon valkokyyhky (Es ist ein Ros entsprungen)
           Esittäjä: Jukka Perko, saksofoni, ja yhtye (Jukka Perko Avara), Johanna Iivanainen, laulu, sekä Helsingin kaupunginorkesteri.
-      - title: Yksi on hyvää seuraa
-        start_time: '2026-12-25T10:57:00+02:00'
-        end_time: '2026-12-25T11:00:00+02:00'
       - title: Narrin aamulaulu - Tähti ja itämaan tietäjät
         start_time: '2026-12-25T11:00:00+02:00'
         end_time: '2026-12-25T11:55:00+02:00'
         description: |-
           ”Tähti se kulkeepi itäiseltä maalta” laulavat Tiernapojat. Tähden ja viisaiden miesten jälkiä etsii Outi Paananen oppaanaan akateemikko Martti Nissinen. Puhetta siivittää edelleen jouluihmeen innoittama musiikki. Osa 2/2.
-      - title: Yksi on hyvää seuraa
-        start_time: '2026-12-25T11:55:00+02:00'
-        end_time: '2026-12-25T11:57:00+02:00'
       - title: Yle Uutiset ja sää
         start_time: '2026-12-25T12:00:00+02:00'
         end_time: '2026-12-25T12:05:00+02:00'
@@ -144,11 +138,6 @@ data:
         description: |-
           Kaapo Ijas, kapellimestari, Mari Palo, sopraano, Aarne Pelkonen, baritoni, Ella Kanninen, juontaja.
           RSO:n joulukonsertin ohjelmassa on paitsi rakastettuja kotimaisia joulusävelmiä, myös maagista Tšaikovskia, satumaista Humperdinckiä, ja paljon muuta. Taltioitu Musiikkitalossa 11.12.2025 (Uusinta)
-      - title: Kulttuuriykkönen
-        start_time: '2026-12-25T15:00:00+02:00'
-        end_time: '2026-12-25T15:58:00+02:00'
-        description: |-
-          Rentoa puhetta, kiinnostavimmat vieraat ja kulttuurin ajankohtaisaiheet debatoitavina. Suorana maanantaista perjantaihin.
       - title: 'Taiteilijan joulusaarna: Saarnaajana Atte Kilpinen'
         start_time: '2026-12-25T15:30:00+02:00'
         end_time: '2026-12-25T15:46:00+02:00'
@@ -216,14 +205,20 @@ data:
       - title: Musiikkikamari
         start_time: '2026-12-25T20:30:00+02:00'
         end_time: '2026-12-25T21:00:00+02:00'
-      - title: Sari Valto
+      - title: 'Sari Valto: Mistä löydämme läsnäolon tuntua tässä levottomassa ajassa?'
         start_time: '2026-12-25T21:00:00+02:00'
-        end_time: '2026-12-25T21:55:00+02:00'
+        end_time: '2026-12-25T21:53:37+02:00'
         description: |-
-          Sari Valton keskusteluohjelmassa pohditaan elämän merkityksellisiä asioita. Ohjelman vieraat tarjoavat vertaistukea, näkökulmia ja maailmankuvia, jotka haastavat ajattelemaan syvemmin.
+          Kirjailija Sirpa Kähkönen ja piispa Mari Leppänen keskustelevat läsnäolon voimasta: miten tärkeää on palauttaa voimiaan arjen keskellä läsnäolon hetkillä. Voimme olla toisillemme läsnä myös ajatuksissa tai vaikka kirjeiden välityksellä. Kähkönen ja Leppänen kävivät toistensa kanssa kirjeenvaihtoa 2,5 vuoden ajan. Tekstit julkaistiin kirjana nimeltä Kirjeitä läsnäolosta noin vuosi sitten.
+      - title: Radio 1 soi
+        start_time: '2026-12-25T21:53:37+02:00'
+        end_time: '2026-12-25T22:01:04+02:00'
+        description: |+
+          Vivaldi: Konsertto E-duuri (Joulukonsertto) (Collegium Musicum 90/Simon Standage, viulu).
+
       - title: 'Tuuli Saksalan keidas: Keidas – Joulukortteja Euroopasta'
-        start_time: '2026-12-25T22:00:00+02:00'
-        end_time: '2026-12-25T22:50:00+02:00'
+        start_time: '2026-12-25T22:01:04+02:00'
+        end_time: '2026-12-25T22:49:50+02:00'
         description: |-
           Musiikin avulla voi matkustaa Andien ylängöille, sumuisille saarille tai Kalkutan ruuhkaisille kaduille. Silti mielenkiintoisin matka laulun siivittämänä tehdään jokaisen omaan mieleen. Tuuli Saksalan keidas avaa maailman ihmeitä musiikin keinoin.
       - title: Joulupäivän Yöklassinen
