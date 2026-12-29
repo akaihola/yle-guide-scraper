@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-28T09:25:31.019745+00:00'
+  generated_at: '2026-12-29T09:10:31.154436+00:00'
   git:
     branch: main
-    commit: 5afe00e54c417781a5f16ac11436aacec43ad912
-  data_hash: 217ce71c14d52b30a88abe7bf16dc624c2af67dfdc4a4aae8ee765eb4151650f
+    commit: 63674e06ef13cd1f4db62c2a7f1b0a9c0eb880ac
+  data_hash: 8a80462ee6b22f60a7bdd1022b965fcf8377bd21515dade8e871048ece164d85
 data:
   Yle Radio 1:
     programmes:
@@ -70,6 +70,19 @@ data:
       - title: Klassinen kattaus
         start_time: '2027-01-06T11:00:00+02:00'
         end_time: '2027-01-06T11:57:00+02:00'
+        description: |+
+          Stolz: Frag' nicht warum ich gehe elok. Das Lied ist aus (Jonas Kaufmann, tenori, ja Berliinin radion SO/Jochen Rieder).
+
+          J.S. Bach: Konsertto viululle, oboelle, jousille ja continuolle d-molli (Diana Doherty, oboe, ja Richard Tognetti, viulu, sekä Australian kamariork.).
+
+          Chopin: Muunnelmia Héroldin teemasta B-duuri (Garrick Ohlsson, piano).
+
+          Foote: Pizzicato - Adagietto sarj. jousiorkesterille E-duuri (Indianapolisin SO/Raymond Leppard).
+
+          Hummel: Pianotrio n:o 7 Es-duuri (Beaux Arts Trio). 
+
+          Fauré: Morceau de lecture (Gil Shaham, viulu, ja Akira Eguchi, piano).
+
       - title: Yle Uutiset ja sää
         start_time: '2027-01-06T12:00:00+02:00'
         end_time: '2027-01-06T12:05:00+02:00'
@@ -140,6 +153,32 @@ data:
       - title: Faunin iltapäivä
         start_time: '2027-01-06T16:07:00+02:00'
         end_time: '2027-01-06T16:59:00+02:00'
+        description: |-
+          Kansansäv.: Kolmen kuninkaan marssi (Orphei Drängar/Robert Sund).
+
+          Telemann: La Majeste (Håkan Hardenberger, trumpetti, ja Simon Preston, urut).
+
+          de Manchicourt: Reges terrae (Maan kuninkaat) (Huelgas-yhtye/Paul van Nevel).
+
+          Palmgren: Tammikuu "Uuden vuoden kellot" sarj. Aurinkoa ja pilviä (Izumi Tateno, piano).
+
+          Respighi: Kuninkaiden kumarrus sarj. Trittico Botticelliano (Orpheus-kamariork.).
+
+          Hensel: Januar sarj. Das Jahr (Lauma Skride, piano).
+
+          Berlioz: Paimenten jäähyväiset pyhälle perheelle, oratoriosta Kristuksen lapsuus (St. Martin-in-the-Fields/Neville Marriner).
+
+          J.C.F. Bach: Rondo sinfoniasta B-duuri (Freiburgin barokkiork./Gottfried von der Goltz).
+
+          Falla: Jota teoks. Siete canciones populares espanolas (Seitsemän espanjalaista kansanlaulua) (Aale Lindgren, oboe, ja Jyrki Myllärinen, kitara).
+
+          Copland: Simple gifts bal. Appalachian spring (Empire Brass).
+
+          Sohy: Oubli (Unohdus) sarj. Histoire sentimentale (Tunteellinen tarina) (Orchestre national Avignon-Provence/Debora Waldman).
+
+          Dale: Winter (Talvi) (Voces8, Mari Samuelsen, viulu, Håkon Samuelsen, sello, ja Huw Watkins, celesta).
+
+          Konsertin on laatinut Eva Tigerstedt
       - title: Yle Uutiset ja sää
         start_time: '2027-01-06T17:00:00+02:00'
         end_time: '2027-01-06T17:05:00+02:00'
@@ -151,6 +190,36 @@ data:
       - title: Kauneimmat joululaulut vielä kerran
         start_time: '2027-01-06T18:05:00+02:00'
         end_time: '2027-01-06T19:00:00+02:00'
+        description: |+
+          Gruber: Jouluyö, juhlayö (Juha Uusitalo, bassobaritoni, ja Turun FO/Atso Almila).
+
+          Kansansäv.: Heinillä härkien kaukalon (Tapiolan kuoro/Kari Ala-Pöllänen).
+
+          Maasalo: Joulun kellot (Helsingin kamarikuoro/Nils Schweckendiek ja Jan Lehtola, urut).
+
+          Praetorius (sov.): Tuo armon valkokyyhky (Cantores Minores/Hannu Norjanen).
+
+          Collan: Sylvian joululaulu (Aarne Pelkonen, baritoni, ja Turun FO/Antti Rissanen). 
+
+          Madetoja: Arkihuolesi kaikki heitä (Philomela-kuoro/Marjukka Riihimäki).
+
+          Anonyymi (sov. Öhrwall): Maa on niin kaunis (RKK/Timo Nuoranne, ja Ville Urponen, urut).
+
+          Sibelius (Huttunen): En etsi valtaa, loistoa (Waltteri Torikka, baritoni, ja ork.). 
+
+          Kaski: Mökit nukkuu lumiset (Candomino-kuoro/Esko Kallio).
+
+          Kansansäv. (sov. Kuivanen): Kolmen kuninkaan marssi (Polyteknikkojen Kuoro/Juha Kuivanen).
+
+          Sibelius: On hanget korkeat, nietokset (Jorma Hynninen, baritoni, ja ork./Ilkka Kuusisto).
+
+          P. J. Hannikainen: Tuikkikaa, oi joulun tähtöset
+          (Hanna Rantala,  Suomen Kansallisoopperan lapsikuoro ja orkesteri/Michael Guettler).
+
+          Halonen: Sydämeeni joulun teen (Lahden Musiikkiluokkien Laulupuu-kuoro ja Sinfonia Lahti/Osmo Vänskä).
+
+          Kotilainen: Varpunen jouluaamuna (Monica Groop, mezzosopraano, ja Tampere Filharmonia/Markus Lehtinen).
+
       - title: Yle Uutiset ja sää
         start_time: '2027-01-06T19:00:00+02:00'
         end_time: '2027-01-06T19:02:00+02:00'

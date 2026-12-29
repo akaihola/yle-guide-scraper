@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-28T09:25:31.257816+00:00'
+  generated_at: '2026-12-29T09:10:31.401953+00:00'
   git:
     branch: main
-    commit: 5afe00e54c417781a5f16ac11436aacec43ad912
-  data_hash: 217ce71c14d52b30a88abe7bf16dc624c2af67dfdc4a4aae8ee765eb4151650f
+    commit: 63674e06ef13cd1f4db62c2a7f1b0a9c0eb880ac
+  data_hash: 8a80462ee6b22f60a7bdd1022b965fcf8377bd21515dade8e871048ece164d85
 data:
   Yle Radio 1:
     programmes:
@@ -163,25 +163,26 @@ data:
       - title: Faunin iltapäivä
         start_time: '2027-01-07T16:07:00+02:00'
         end_time: '2027-01-07T16:59:00+02:00'
-        description: |+
-          Korngold: Der Schneemann, osia balettipantomiimista (Linzin Bruckner-ork./Caspar Richter). 
+        description: |-
+          Korngold: Osia balettipantomiimista Der Schneemann (Lumiukko) (Linzin Bruckner-ork./Caspar Richter). 
 
-          R. Schumann: Frühlingsglocken (Die Singphoniker).
+          R. Schumann: Frühlingsglocken kok. Sechs Lieder op.33 (Die Singphoniker).
 
-          Offenbach: Leikkisät lumihiutaleet oper. Matka kuuhun (Les Musiciens du Louvre/Marc Minkowski).
+          Offenbach: Les flocons animés (Leikkisät lumihiutaleet) oper. Le voyage dans la lune (Matka kuuhun) (Les Musiciens du Louvre/Marc Minkowski).
 
-          Liszt: Lumituisku sarj. Taiturietydejä (Janina Fialkowska, piano).
+          Liszt: Chasse-neige (Lumituisku) teoks. Etudes d'execution transcendante (Taiturietydejä) (Janina Fialkowska, piano).
 
-          Poulenc: Luminen ilta, kantaatti (Tenebrae -kuoro/Nigel Short).
+          Poulenc: Un soir de neige (Luminen ilta) kantaatti sekakuorolle (Tenebrae/Nigel Short).
 
-          Sibelius: Talvikuva kok. Viisi luonnosta (Janne Mertanen). 
+          Sibelius: Talvikuva teoks. Viisi luonnosta (Janne Mertanen, piano). 
 
-          Charpentier: Talvi motetista Neljä vuodenaikaa (Francoise Semellaz ja Noémi Rime, sopraano, sekä Le Parlement de Musique/Martin Gester).
+          Charpentier: Hiems (Talvi) motetista Quatuor anni tempestates (Neljä vuodenaikaa) (Francoise Semellaz ja Noémi Rime, sopraano, sekä Le Parlement de Musique/Martin Gester, cembalo).
 
-          Vivaldi: Talvi sarja. Vuodenajat (Kreeta-Maria Kentala, viulu, Barocco Boreale). 
+          Vivaldi: Talvi teoks. Vuodenajat (Kreeta-Maria Kentala, viulu, ja Barocco Boreale). 
 
           Price: Song for snow (Raphaela Gromes, sello, Julian Riem, piano, ja Prahan FO/Gordon Hamilton).
 
+          Konsertin on laatinut Miika Lauriala.
       - title: Yle Uutiset ja sää
         start_time: '2027-01-07T17:00:00+02:00'
         end_time: '2027-01-07T17:05:00+02:00'
@@ -223,6 +224,19 @@ data:
       - title: Klassinen kattaus
         start_time: '2027-01-07T20:00:00+02:00'
         end_time: '2027-01-07T20:57:00+02:00'
+        description: |+
+          Stolz: Frag' nicht warum ich gehe elok. Das Lied ist aus (Jonas Kaufmann, tenori, ja Berliinin radion SO/Jochen Rieder).
+
+          J.S. Bach: Konsertto viululle, oboelle, jousille ja continuolle d-molli (Diana Doherty, oboe, ja Richard Tognetti, viulu, sekä Australian kamariork.).
+
+          Chopin: Muunnelmia Héroldin teemasta B-duuri (Garrick Ohlsson, piano).
+
+          Foote: Pizzicato - Adagietto sarj. jousiorkesterille E-duuri (Indianapolisin SO/Raymond Leppard).
+
+          Hummel: Pianotrio n:o 7 Es-duuri (Beaux Arts Trio). 
+
+          Fauré: Morceau de lecture (Gil Shaham, viulu, ja Akira Eguchi, piano).
+
       - title: 'Tiedetrippi: K13J9 Pimeän metsän teoria'
         start_time: '2027-01-07T21:00:00+02:00'
         end_time: '2027-01-07T21:30:00+02:00'

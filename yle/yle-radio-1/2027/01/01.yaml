@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-28T09:25:29.563409+00:00'
+  generated_at: '2026-12-29T09:10:29.382067+00:00'
   git:
     branch: main
-    commit: 5afe00e54c417781a5f16ac11436aacec43ad912
-  data_hash: 217ce71c14d52b30a88abe7bf16dc624c2af67dfdc4a4aae8ee765eb4151650f
+    commit: 63674e06ef13cd1f4db62c2a7f1b0a9c0eb880ac
+  data_hash: 8a80462ee6b22f60a7bdd1022b965fcf8377bd21515dade8e871048ece164d85
 data:
   Yle Radio 1:
     programmes:
@@ -90,8 +90,6 @@ data:
 
           Britten: A New Year Carol (Anonymous 4 ja Andrew Lawrence-King, barokkiharppu).
 
-          Zelenka: Fanfaari neljälle trumpetille ja patarummuille (Trompeten-Consort Innsbruck).
-
           Finzi: Uuden vuoden musiikkia (St. Martin-in-the-Fields -kamariork./Neville Marriner).
 
           Byrd: O God that guides the cheerful sun (Robin Blaze, kontratenori, ja Concordia-gambayhtye).
@@ -176,7 +174,13 @@ data:
         start_time: '2027-01-01T13:35:00+02:00'
         end_time: '2027-01-01T14:00:00+02:00'
         description: |-
-          Kirjojen syntytarinoita kirjailijoiden kertomana.
+          Natsi-Saksan miehittämässä Pariisissa nuori kirjailijan urasta haaveileva Lucien varastaa antikvariaatista vanhan kirjan ja  huomaa, että hän voi kirjan voimalla muuttaa ihmiskohtaloita.
+
+          Silmät-romaani kertoo miehitetyn Pariisiin kahviloiden, tunnettujen filosofien ja kirjailijoiden kaupungista, joissa arvoitukset, tuttujen ihmisten katoamiset ja petokset punoutuvat eläväksi kuvaukseksi sodasta ja sen jälkeisistä kipeistä vuosikymmenistä.
+
+          Kirjani tarinan vieraana kirjailija Heikki Kännö.
+
+          Tomittaja Jukka Kuosmanen. 
       - title: 'Musiikkiaitio: Aika'
         start_time: '2027-01-01T14:00:00+02:00'
         end_time: '2027-01-01T15:00:00+02:00'
@@ -311,8 +315,8 @@ data:
         description: |-
           Musiikin avulla voi matkustaa Andien ylängöille, sumuisille saarille tai Kalkutan ruuhkaisille kaduille. Silti mielenkiintoisin matka laulun siivittämänä tehdään jokaisen omaan mieleen. Tuuli Saksalan keidas avaa maailman ihmeitä musiikin keinoin.
       - title: 'Tiedetrippi: K13J5 Peliteoria - yhteistyö syntyy pelosta'
-        start_time: '2027-01-01T23:11:00+02:00'
-        end_time: '2027-01-01T23:40:00+02:00'
+        start_time: '2027-01-01T23:15:32+02:00'
+        end_time: '2027-01-01T23:38:46+02:00'
         description: |-
           Kaksi vankia on eri kuulusteluhuoneissa, eivätkä he voi kommunikoida keskenään – kummankin täytyy valita yhteistyön tai petoksen välillä tietämättä toisen valintaa. Jos molemmat vaikenevat, molemmat saavat lievän tuomion, mutta jos toinen tunnustaa ja toinen vaikenee, tunnustaja pääsee vapaaksi ja vaiennut saa ankaran tuomion. Miten sinä tekisit? (6.7.2026)
       - title: Yöklassinen
