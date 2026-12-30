@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-29T09:10:28.620904+00:00'
+  generated_at: '2026-12-30T09:00:51.801559+00:00'
   git:
     branch: main
-    commit: 63674e06ef13cd1f4db62c2a7f1b0a9c0eb880ac
-  data_hash: 8a80462ee6b22f60a7bdd1022b965fcf8377bd21515dade8e871048ece164d85
+    commit: 6c0d95f2bccf87fddc5c2ddd55820750f4315bfa
+  data_hash: a421d5a2037ecc7f724044342f46e216ee7ddf55bc041192de4fe6d279908004
 data:
   Yle Radio 1:
     programmes:
@@ -88,6 +88,29 @@ data:
       - title: Radio 1:n aamu
         start_time: '2026-12-30T08:07:00+02:00'
         end_time: '2026-12-30T09:00:00+02:00'
+        description: |+
+          Juontajana Paula Jokimies. Ohjelmassa soineet kappaleet:
+
+          Robert Svärd: El barrio.
+
+          Arlen: Over the rainbow (Melody Gardot).
+
+          Magalhaes, Leao: Guitarra (Madredeus)
+
+          Topi Saha: Lumen valo.
+
+          Päivi Hirvonen: Kulkijat.
+
+          Matti Kallio: Mindy.
+
+          Pacheco: Ijexa (Clara Nunes).
+
+          Thorn, Watt: Scala (Everything But the Girl).
+
+          Lins, Silva: Passarela no ar (Ivan Lins).
+
+          Dupéré: Querer (Francesca Gagnon & Cirque du Soleil).
+
       - title: 'Yle Uutiset '
         start_time: '2026-12-30T09:00:00+02:00'
         end_time: '2026-12-30T09:03:00+02:00'
@@ -121,6 +144,9 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2026-12-30T10:50:00+02:00'
         end_time: '2026-12-30T11:00:00+02:00'
+        description: |+
+          Dvorak: Vanha kirje kirjan välissä kokoelmasta Sypressejä (Prahan jousikvartetti).
+
       - title: Klassinen kattaus
         start_time: '2026-12-30T11:00:00+02:00'
         end_time: '2026-12-30T11:57:00+02:00'

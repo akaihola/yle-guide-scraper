@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-29T09:10:34.625897+00:00'
+  generated_at: '2026-12-30T09:01:08.446982+00:00'
   git:
     branch: main
-    commit: 63674e06ef13cd1f4db62c2a7f1b0a9c0eb880ac
-  data_hash: 8a80462ee6b22f60a7bdd1022b965fcf8377bd21515dade8e871048ece164d85
+    commit: 6c0d95f2bccf87fddc5c2ddd55820750f4315bfa
+  data_hash: a421d5a2037ecc7f724044342f46e216ee7ddf55bc041192de4fe6d279908004
 data:
   Yle Radio 1:
     programmes:
@@ -86,24 +86,21 @@ data:
         start_time: '2027-01-20T16:07:00+02:00'
         end_time: '2027-01-20T16:59:00+02:00'
         description: |-
-          Faunin iltapäivä
-          20.1.2027 / Noora Hirn
-
           Arenski: Egyptiläinen tanssi bal. Egyptin öitä (Les Siècles/Francois-Xavier Roth).
 
-          Saint-Saëns: Sérénade d'hiver (The King's Singers).
+          Saint-Saëns: Sérénade d'hiver (Talvinen serenadi) (The King's Singers).
 
           V. Aulin: Scherzo (Solveig Funseth, piano).
 
           Verdi: Germontin aaria "Di Provenza il mar" aaria oopp. La Traviata (Placido Domingo, baritoni, ja Valencian ork./Pablo Heras-Casado). 
 
-          Liettualainen kansansäv. - Augustinas: Tykus tykus (Suomen Nuorisokuoro/Elisa Huovinen).
+          Augustinas - Kansansäv.: Tykus tykus (Suomen Nuorisokuoro/Elisa Huovinen).
 
-          Sibelius: Tempo di minuetto sarjasta Kymmenen kappaletta pianolle op. 58 (Olli Mustonen).
+          Sibelius: Tempo di minuetto teoks. Klavierstücke (Olli Mustonen, piano).
 
-          Bartók: Giuoco delle coppie (Parien leikki) konsertosta orkesterille (Budapestin musiikkijuhlien ork./Ivan Fischer).
+          Bartók: Giuoco delle coppie konsertosta orkesterille (Budapestin musiikkijuhlien ork./Ivan Fischer).
 
-          Dowland: Fantasia g-molli  (Paul O'Dette, 8-kielinen luuttu).
+          Dowland: Fantasia g-molli (Paul O'Dette, 8-kielinen luuttu).
 
           Dixon: Andante religioso (Alexandra Mackenzie, sello, ja Ingrid Sawers, piano).
 
@@ -112,6 +109,8 @@ data:
           Portman: Flight (Jess Gillam, saksofoni, ja Anna Lapwood, urut).
 
           Corona: Solo de guitarra (Yksinäinen kitara) (Schola Cantorum Coralina/Alina Orraca Llama).
+
+          Konsertin on laatinut Noora Hirn.
       - title: Yle Uutiset ja sää
         start_time: '2027-01-20T17:00:00+02:00'
         end_time: '2027-01-20T17:05:00+02:00'
