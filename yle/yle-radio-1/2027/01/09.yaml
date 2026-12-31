@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-30T09:01:04.683385+00:00'
+  generated_at: '2026-12-31T08:59:36.194265+00:00'
   git:
     branch: main
-    commit: 6c0d95f2bccf87fddc5c2ddd55820750f4315bfa
-  data_hash: a421d5a2037ecc7f724044342f46e216ee7ddf55bc041192de4fe6d279908004
+    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
+  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
 data:
   Yle Radio 1:
     programmes:
@@ -203,6 +203,13 @@ data:
       - title: 'Musiikkikamari: Klassisen musiikin helmiä'
         start_time: '2027-01-09T19:02:00+02:00'
         end_time: '2027-01-09T21:00:00+02:00'
+        description: |+
+          Debussy: Images (Bostonin SO/Michael Tilson Thomas). 
+
+          Satie: Gnossiennes, seitsemän kappaletta pianolle (Jean-Yves Thibaudet).
+
+          Ravel: Daphnis ja Chloé 3-kohtauksinen baletti kuorolle ja orkesterille. (Chicagon sinfoniakuoro ja Chicago SO/Bernard Haitink).
+
       - title: Kuunnelman vuosisata
         start_time: '2027-01-09T21:01:00+02:00'
         end_time: '2027-01-09T22:41:00+02:00'

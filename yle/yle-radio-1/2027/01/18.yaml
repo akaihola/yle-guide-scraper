@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-30T09:01:07.612810+00:00'
+  generated_at: '2026-12-31T08:59:37.693446+00:00'
   git:
     branch: main
-    commit: 6c0d95f2bccf87fddc5c2ddd55820750f4315bfa
-  data_hash: a421d5a2037ecc7f724044342f46e216ee7ddf55bc041192de4fe6d279908004
+    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
+  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
 data:
   Yle Radio 1:
     programmes:
@@ -27,6 +27,28 @@ data:
       - title: Aamusoitto
         start_time: '2027-01-18T07:06:00+02:00'
         end_time: '2027-01-18T08:00:00+02:00'
+        description: |+
+          Beethoven: Pianotrio B-duuri (Daniel Barenboim, piano, Pinchas Zukerman, viulu, ja Jacqueline Du Pre, sello). 
+
+          Frescobaldi: Canzona settima (Christian Lindberg, pasuuna, ja Neal Peres da Costa, urut). 
+
+          Weiss, S.L.: Allemande sonaatista luutulle A-duuri (Joachim Held).
+
+          Vivaldi: Konsertto kahdelle huilulle, jousille ja continuolle C-duuri
+          (Jari S. Puhakka ja Petra Aminoff, huilu, sekä Kuudennen kerroksen ork./Anssi Mattila).
+
+          Brahms: Capriccio h-molli (Murray Perahia, piano).
+
+          Rahmaninov: Vokaliisi ( Eeva Rysä, sello, ja Jouko Laivuori, piano).
+
+          Glass: Etydi n:o 9 (Lavinia Meijer, harppu).
+
+          Janácek: Preludi oopp. Ovela kettu (Wienin filharmonikot/Charles Mackerras).
+
+          Leiviskä: Sonatiini F-duuri (Terhi Dostal, piano).
+
+          Millöcker: Muukalaisen laulu "O dass ich doch der Räuber wäre" oper. Gasparone (Hermann Prey, baritoni, ja Münchenin radio-ork./Heinz Wallberg).
+
       - title: Yle Uutiset ja sää
         start_time: '2027-01-18T08:00:00+02:00'
         end_time: '2027-01-18T08:07:00+02:00'
@@ -90,7 +112,7 @@ data:
       - title: Faunin iltapäivä
         start_time: '2027-01-18T16:07:00+02:00'
         end_time: '2027-01-18T16:59:00+02:00'
-        description: |
+        description: |-
           Adams: Tromba lontana (Kaukainen trumpetti) (San Franciscon SO/Edo de Waart, sekä Glenn Fischthal ja Laurie McGaw, trumpetti).
 
           Copland: Poeme (Terry King, sello, ja Shizue Sano, piano).
@@ -107,11 +129,11 @@ data:
 
           Kihlstedt: Herring run (Sibelius-lukion tyttökuoro/Reijo Aittakumpu).
 
-          Bernstein: Vanhan rouvan tango "I am easily assimilated" oper. Candide (Elina Garanca, mezzosopraano, sekä Torinon oopperan kuoro ja Italian radion SO/Karel Mark Chichon).
+          Bernstein: Vanhan rouvan tango "I am easily assimilated" oper. Candide (Elina Garanca, mezzosopraano, sekä Coro Filarmonico del Regio di Torino ja Italian radion SO/Karel Mark Chichon).
 
-          Herrmann: Memory waltz (Prahan FO/Paul Bateman).
+          Herrmann: Memory waltz elok. The Snows of Kilimanjaro (Kilimanjaron lumet) (Prahan FO/Paul Bateman).
 
-          Konsertin on laatinut Eva Tigerstedt
+          Konsertin on laatinut Eva Tigerstedt.
       - title: Yle Uutiset ja sää
         start_time: '2027-01-18T17:00:00+02:00'
         end_time: '2027-01-18T17:05:00+02:00'

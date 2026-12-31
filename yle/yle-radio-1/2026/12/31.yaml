@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-30T09:00:55.905887+00:00'
+  generated_at: '2026-12-31T08:59:34.039684+00:00'
   git:
     branch: main
-    commit: 6c0d95f2bccf87fddc5c2ddd55820750f4315bfa
-  data_hash: a421d5a2037ecc7f724044342f46e216ee7ddf55bc041192de4fe6d279908004
+    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
+  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
 data:
   Yle Radio 1:
     programmes:
@@ -48,7 +48,7 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-31T06:30:50+02:00'
         end_time: '2026-12-31T06:50:00+02:00'
-        description: |+
+        description: |-
           Nicolai: Synkkä yö maan peitti aivan (Kampin Laulu/Timo Lehtovaara, ja Pertti Eerola, urut).
 
           Anonyymi: Kun on turva Jumalassa (Erkki ja tytöt).
@@ -57,6 +57,7 @@ data:
 
           Öien: On suuri ihme seurakunta Herran (RKK/Timo Nuoranne, ja Harri Viitanen, urut).
 
+          Juontajana on Tuija Kurvinen.
       - title: Aamuhartaus
         start_time: '2026-12-31T06:50:00+02:00'
         end_time: '2026-12-31T06:59:59+02:00'
@@ -69,7 +70,7 @@ data:
       - title: Aamusoitto
         start_time: '2026-12-31T07:06:00+02:00'
         end_time: '2026-12-31T08:00:00+02:00'
-        description: |+
+        description: |-
           Cairos-Rego: Firelight (Takkatuli) (Katie Zhukov, piano).
 
           Tshaikovski: Lumihiutaleiden tanssi bal. Pähkinänsärkijä (New Yorkin FO/Kurt Masur).
@@ -90,12 +91,36 @@ data:
 
           Klami: Karjalaisia tansseja (RSO/Jussi Jalas).
 
+          Juontajana on Tuija Kurvinen.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-31T08:00:00+02:00'
         end_time: '2026-12-31T08:07:00+02:00'
       - title: Radio 1:n aamu
         start_time: '2026-12-31T08:07:00+02:00'
         end_time: '2026-12-31T09:00:00+02:00'
+        description: |+
+          Juontajana Paula Jokimies. Ohjelmassa soineet kappaleet:
+
+          Ferrer, Beretta: La Rua Madureira (Baptiste Trotignon, piano, ja Arthur Teboul, laulu).
+
+          Chachian, Delmirani, Savill: Cores (Da Lata).
+
+          Dunckel, Godin: Mike Mills (Air).
+
+          Järvelä: Apollo (Aili Järvelä).
+
+          Timo Alakotila: Uusi suunta (New direction).
+
+          Esko Järvelä: Rajrajraj (Frigg).
+
+          Koskelainen: Odotan (Tuuletar).
+
+          Stevens: Mystery of love (Sufjan Stevens, laulu, ja yhtye).
+
+          Kallio, Murphy: Kerouac days in Montana (feat. Mark Murphy) (The Five Corners Quintet).
+
+          Kansansävelmä: Auld lang syne (Pink Martini).
+
       - title: 'Yle Uutiset '
         start_time: '2026-12-31T09:00:00+02:00'
         end_time: '2026-12-31T09:03:00+02:00'
@@ -118,7 +143,7 @@ data:
           Lennon: Imagine (John Lennon).
           Kansansäv.: Hyvää yötä (Georg Ots).
 
-          Konsertin on toimittanut Susanna Vainiola.
+          Konsertin on toimittanut Susanna Vainiola. Juontajana on Tuija Kurvinen.
       - title: 'Marko Gustafsson: Käännekohdissa Jukka Lindström'
         start_time: '2026-12-31T10:00:00+02:00'
         end_time: '2026-12-31T10:53:00+02:00'
@@ -137,7 +162,7 @@ data:
         start_time: '2026-12-31T11:57:00+02:00'
         end_time: '2026-12-31T12:00:00+02:00'
         description: |-
-          Ragnar Jändelin runo Rajamaa kirjassa Viesti Mereen. Antologia Ruotsin uutta runoutta, toimittaneet Otto Varhia ja Viljo Kajava, WSOY 1945.
+          Ragnar Jändelin runo Rajamaa kirjassa Viesti Mereen. Antologia Ruotsin uutta runoutta, toimittaneet Otto Varhia ja Viljo Kajava, WSOY 1945. Lukijana on Tuija Kurvinen.
       - title: Yle Uutiset ja sää
         start_time: '2026-12-31T12:00:00+02:00'
         end_time: '2026-12-31T12:05:00+02:00'
@@ -260,6 +285,15 @@ data:
       - title: Hartaita säveliä
         start_time: '2026-12-31T18:35:00+02:00'
         end_time: '2026-12-31T18:50:00+02:00'
+        description: |+
+          Koraalitoisinto: Kas, yöllä paimenille (Key Ensemble/Teemu Honkanen).
+
+          Tanskanen: Jeesuksen seimellä (Rajaton).
+
+          Papp (sov.): Kuului laulu enkelten (Timotei/Pekka Perko).
+
+          Sibelius: Ei valtaa, kultaa, loistoa (virsi 31) (Soile Isokoski, sopraano, ja Marita Viitasalo, piano).
+
       - title: Iltahartaus
         start_time: '2026-12-31T18:50:00+02:00'
         end_time: '2026-12-31T19:00:00+02:00'
@@ -282,6 +316,15 @@ data:
       - title: Musiikkikamari
         start_time: '2026-12-31T21:50:00+02:00'
         end_time: '2026-12-31T22:30:00+02:00'
+        description: |+
+          Loeillet: Kvintetto kahdelle huilulle, kahdelle nokkahuilulle ja ja continuolle h-molli (Sibelius-Akatemian barokkiyhtye).
+
+          Montanari: Concerto grosso A-duuri (Arion-barokkiork./Stefano Montanari, barokkiviulu). 
+
+          C.H. Graun: Konsertto D-duuri käyrätorvelle, oboe d'amorelle ja continuolle (Ursula Paludan Monberg ja Katharina Spreckelsen, sekä Arcangelo/Jonathan Cohen. cembalo).
+
+          Locatelli: Concerto grosso g-molli op.1/12 (Concerto Köln).
+
       - title: Aitiovieras
         start_time: '2026-12-31T22:30:00+02:00'
         end_time: '2026-12-31T22:55:00+02:00'
@@ -291,8 +334,11 @@ data:
         description: |
           Ilkka Heiskanen lukee osia Eino Leinon runosta.
       - title: Radio 1 toivottaa hyvää uutta vuotta
-        start_time: '2027-01-01T00:01:00+02:00'
+        start_time: '2027-01-01T00:02:12+02:00'
         end_time: '2027-01-01T00:10:00+02:00'
+        description: |+
+          Lehár: Kultaa ja hopeaa (Cincinnati Pops/Erich Kunzel).
+
       - title: Yöklassinen
         start_time: '2027-01-01T00:10:00+02:00'
         end_time: '2027-01-01T08:00:00+02:00'

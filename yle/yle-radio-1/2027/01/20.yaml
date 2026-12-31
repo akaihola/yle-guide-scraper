@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-30T09:01:08.446982+00:00'
+  generated_at: '2026-12-31T08:59:38.169949+00:00'
   git:
     branch: main
-    commit: 6c0d95f2bccf87fddc5c2ddd55820750f4315bfa
-  data_hash: a421d5a2037ecc7f724044342f46e216ee7ddf55bc041192de4fe6d279908004
+    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
+  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
 data:
   Yle Radio 1:
     programmes:
@@ -26,6 +26,27 @@ data:
       - title: Aamusoitto
         start_time: '2027-01-20T07:06:00+02:00'
         end_time: '2027-01-20T08:00:00+02:00'
+        description: |+
+          J. Ch. Bach: Rondeau sinfonia concertantesta A-duuri (Pinchas Zukerman ja Yo-Yo Ma sekä Saint Paulin kamariork./Pichas Zukerman). 
+
+          Soler: Sonaatti G-duuri (Pentti Hildén ja Janne Lehtinen, kitara).
+
+          Hensel: Januar sarj. Das Jahr (Lauma Skride, piano).
+
+          Brahms: Allegro appassionato sonaatista klarinetille ja pianolle Es-duuri (Franklin Cohen ja Vladimir Ashkenazy).
+
+          Popper: Albuminlehti (Janos Starker, sello, ja Shigeo Neriki, piano).
+
+          Rubinstein: Sävelmä F-duuri (Toselli-ork.).
+
+          Crusell: Alla polacca klarinettikonsertosta nro 3 B-duuri (Kari Kriikku ja RSO/Sakari Oramo).
+
+          Wagner: Albuminlehti C-duuri (Eero Heinonen, piano).
+
+          Bernstein: Aristofanes teoksesta Serenadi (Platonin Pitojen mukaan) (Anne-Sophie Mutter, viulu, ja Lontoon SO/André Previn).
+
+          Sibelius: Rondino (Arto Noras, sello, ja Tapani Valsta, piano).
+
       - title: Yle Uutiset ja sää
         start_time: '2027-01-20T08:00:00+02:00'
         end_time: '2027-01-20T08:07:00+02:00'

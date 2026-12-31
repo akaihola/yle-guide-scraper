@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-30T09:01:08.841487+00:00'
+  generated_at: '2026-12-31T08:59:38.338785+00:00'
   git:
     branch: main
-    commit: 6c0d95f2bccf87fddc5c2ddd55820750f4315bfa
-  data_hash: a421d5a2037ecc7f724044342f46e216ee7ddf55bc041192de4fe6d279908004
+    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
+  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
 data:
   Yle Radio 1:
     programmes:
@@ -27,6 +27,27 @@ data:
       - title: Aamusoitto
         start_time: '2027-01-21T07:06:00+02:00'
         end_time: '2027-01-21T08:00:00+02:00'
+        description: |+
+          Elgar (sov. Cassidy): Aamulaulu (Brodsky-kvartetti). 
+
+          Debussy (sov. Harjanne): Arabeski n:o 1 (Jouko Harjanne, trumpetti, ja Anni Kuusimäki, harppu).
+
+          Bonis: Carillon mystique (Myriam Barbaux-Cohen, piano).
+
+          Strauss: Balettimusiikkia oper. Lepakko (Wienin filharmonikot/Herbert von Karajan).
+
+          Paganini: Cantabile (Joshua Bell, viulu, ja Samuel Sanders, piano).
+
+          Scarlatti: Sonaatti C-duuri (John Browning, piano).
+
+          Saint-Saëns: Dance macabre (Susan Graham, mezzosopraano, ja Malcolm Martineau, piano).
+
+          Aguado: Poloneesi (Julian Bream, kitara).
+
+          Chaminade: Capriccio (Nils-Erik Sparf, viulu, ja Bengt Forsberg, piano).
+
+          Offenbach: Venelaulu oopp. Hoffmannin kertomukset (Cölln-salonkiork.).
+
       - title: Yle Uutiset ja sää
         start_time: '2027-01-21T08:00:00+02:00'
         end_time: '2027-01-21T08:07:00+02:00'
