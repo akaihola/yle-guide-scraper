@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-31T08:59:34.233939+00:00'
+  generated_at: '2027-01-01T09:22:47.007813+00:00'
   git:
     branch: main
-    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
-  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
+    commit: 8d5f48534a63bb58dc77cea65206216eb2eaaac1
+  data_hash: 3517dcff37236c606f5985d9e6918dd265fbaafe3ccedc307827f2c8e9f1d086
 data:
   Yle Radio 1:
     programmes:
@@ -77,7 +77,7 @@ data:
       - title: Aamusoitto
         start_time: '2027-01-01T08:05:00+02:00'
         end_time: '2027-01-01T09:00:00+02:00'
-        description: |+
+        description: |-
           Turina: Fandanguillo (Osmo Palmu, kitara). 
 
           Palmgren: Tammikuu "Uuden vuoden kellot" sarj. Aurinkoa ja pilviä (Izumi Tateno, piano).
@@ -102,6 +102,7 @@ data:
 
           Dvorák: Finaali jousikvartetosta nro 12 F-duuri "Amerikkalainen" (Cypress-kvartetti).
 
+          Juontajana on Tuija Kurvinen.
       - title: 'Yle Uutiset '
         start_time: '2027-01-01T09:00:00+02:00'
         end_time: '2027-01-01T09:03:00+02:00'
@@ -124,7 +125,7 @@ data:
           Weiss/Peretti/Creatore: Jos alkaa saan uudelleen (Tapani Kansa).
           Andersson/Ulvaeus: Happy New Year (Abba).
 
-          Konsertin on toimittanut Jenna Bågeberg.
+          Konsertin on toimittanut Jenna Bågeberg. Juontajana on Tuija Kurvinen.
       - title: Tervetuloa jumalanpalvelukseen
         start_time: '2027-01-01T09:56:00+02:00'
         end_time: '2027-01-01T09:59:00+02:00'
@@ -315,6 +316,12 @@ data:
         end_time: '2027-01-01T23:07:23+02:00'
         description: |-
           Musiikin avulla voi matkustaa Andien ylängöille, sumuisille saarille tai Kalkutan ruuhkaisille kaduille. Silti mielenkiintoisin matka laulun siivittämänä tehdään jokaisen omaan mieleen. Tuuli Saksalan keidas avaa maailman ihmeitä musiikin keinoin.
+      - title: Radio 1 soi
+        start_time: '2027-01-01T23:07:23+02:00'
+        end_time: '2027-01-01T23:15:32+02:00'
+        description: |+
+          Buxtehude: Toccata d-molli (Olli Porthan, urut).
+
       - title: 'Tiedetrippi: K13J5 Peliteoria - yhteistyö syntyy pelosta'
         start_time: '2027-01-01T23:15:32+02:00'
         end_time: '2027-01-01T23:38:46+02:00'

@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-31T08:59:35.054908+00:00'
+  generated_at: '2027-01-01T09:22:47.725670+00:00'
   git:
     branch: main
-    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
-  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
+    commit: 8d5f48534a63bb58dc77cea65206216eb2eaaac1
+  data_hash: 3517dcff37236c606f5985d9e6918dd265fbaafe3ccedc307827f2c8e9f1d086
 data:
   Yle Radio 1:
     programmes:
@@ -87,10 +87,10 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2027-01-04T10:55:00+02:00'
         end_time: '2027-01-04T11:00:00+02:00'
-      - title: Välilevyjä - Kare Eskola
+      - title: 'Välilevyjä: Musiikin salainen tieto'
         start_time: '2027-01-04T11:00:00+02:00'
         end_time: '2027-01-04T11:57:00+02:00'
-        description: |-
+        description: |
           Taidemusiikin tarinoita kertoo ja purkaa Kare Eskola.
       - title: Päivän mietelause ja Turun tuomiokirkon kello lyö 12
         start_time: '2027-01-04T11:57:00+02:00'
@@ -100,11 +100,16 @@ data:
       - title: Yle Uutiset ja sää
         start_time: '2027-01-04T12:00:00+02:00'
         end_time: '2027-01-04T12:05:00+02:00'
-      - title: Elävä historia
+      - title: 'Elävä historia: Astrid Reposen vaiettu kohtalo – 1930-luvun kulttuuriaktivistille isänmaasta tuli elämäntehtävä'
         start_time: '2027-01-04T12:05:00+02:00'
-        end_time: '2027-01-04T12:55:00+02:00'
-        description: |-
-          Elävä historia vie matkalle menneisyyden ihmisten tarinoihin aina muinaisesta Egyptistä Suomen lähihistoriaan. Kuuntelemalla näet maailman toisin.
+        end_time: '2027-01-04T12:46:00+02:00'
+        description: |
+          Astrid Reponen oli kolmekymppinen kulttuuriaktivisti, tutkija ja pienten lasten äiti, joka innostui aina palavasti siitä, mihin ryhtyi. Toisaalta elämän vastoinkäymiset ahdistivat häntä suuresti. Miksi talvisodan päättymisestä vuonna 1940 tuli hänelle hänelle kohtalonkysymys, ja millainen oli Reposen lyhyt mutta intensiivinen elämä?
+
+          Haastateltava: historian professori Tuomas Tepora, Helsingin yliopisto
+          Toimittaja: Anna-Kaisa Brenner
+          Äänisuunnittelija: Jukka Herva
+          Lukija: Jaana Sormunen
       - title: 'Tiedetrippi: K13J6 Kemikaalit kehossamme'
         start_time: '2027-01-04T13:00:00+02:00'
         end_time: '2027-01-04T13:25:00+02:00'
@@ -229,6 +234,9 @@ data:
         end_time: '2027-01-04T19:52:00+02:00'
         description: |-
           Välillä paras tapa hiljentää pään sisäinen melu on viedä keho niin tiukille, ettei mielessä ole tilaa kuin seuraavalle askeleelle. Karhunkierroksen yöstä Rovaniemen arkeen ja hyiseen Kemijokeen kulkeva dokumentti seuraa polkujuoksija Kristiane Widthiä, joka etsii itseään haastamalla mielenrauhaa ja vapautta. Toteutus: Päivi Leino.
+      - title: Musiikkikamari
+        start_time: '2027-01-04T19:52:00+02:00'
+        end_time: '2027-01-04T20:05:00+02:00'
       - title: 'Kun pahin tapahtuu J5: Hashisbiitti räsymatolla '
         start_time: '2027-01-04T20:05:00+02:00'
         end_time: '2027-01-04T20:27:00+02:00'

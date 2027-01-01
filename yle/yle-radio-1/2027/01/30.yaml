@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-31T08:59:39.889297+00:00'
+  generated_at: '2027-01-01T09:22:54.500610+00:00'
   git:
     branch: main
-    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
-  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
+    commit: 8d5f48534a63bb58dc77cea65206216eb2eaaac1
+  data_hash: 3517dcff37236c606f5985d9e6918dd265fbaafe3ccedc307827f2c8e9f1d086
 data:
   Yle Radio 1:
     programmes:
@@ -109,6 +109,32 @@ data:
       - title: Faunin iltapäivä
         start_time: '2027-01-30T16:07:00+02:00'
         end_time: '2027-01-30T16:59:59+02:00'
+        description: |-
+          Mendelssohn: Scherzo näyt. Ein Sommernachtstraum (Kesäyön unelma) (Ruotsalainen kamariork./Thomas Dausgaard).
+
+          Tschetschulin: Gavotte (Mirka Malmi, viulu, ja Tiina Karakorpi, piano).
+
+          Mahler: Ging heut' morgen übers Feld (Kuljin tänä aamuna niityn halki) sarj. Lieder eines fahrenden Gesellen (Vaeltavan kisällin lauluja) (Andreas Schmidt, baritoni, ja Cincinnatin SO/Jesús Lóbez-Cobos).
+
+          Netzel: Allegro appassionato sonaatista e-molli (Ola Karlsson, sello, ja Lucia Negro, piano).
+
+          Tanzil: Remembering (Berliinin saksalainen SO/Anna Handler).
+
+          Price: Scherzo kvintetosta pianolle ja jousille a-molli (Kaleidoscope Chamber Collective).
+
+          Beach: Berceuse (Andreas Ottensamer, klarinetti, ja Rotterdamin FO/Yannick Nézet-Séguin).
+
+          Tailleferre: Pastorale (Erin Kendall Murphy, huilu, ja Kirstin Ihde, piano).
+
+          Gounod: Julian valssi-arietta "Ah! Je veux vivre" oopp. Romeo et Juliette (Pretty Yende, sopraano, ja Milanon Giuseppe Verdi -SO/Giacomo Sagripanti). 
+
+          C. Schumann: Romanssi es-molli (Isata Kanneh-Mason, piano).
+
+          Morales: Parce mihi, Domine (Hilliard Ensemble ja Jan Garbarek, saksofoni).
+
+          Williams: Teema elok. E.T. (The Extra-Terrestrial) (Lontoon kuninkaallinen FO/Ron Goodwin).
+
+          Konsertin on toimittanut Annina Aho.
       - title: Yle Uutiset ja sää
         start_time: '2027-01-30T17:00:00+02:00'
         end_time: '2027-01-30T17:05:00+02:00'
@@ -118,7 +144,7 @@ data:
       - title: Yksi on hyvää seuraa
         start_time: '2027-01-30T17:58:00+02:00'
         end_time: '2027-01-30T18:00:00+02:00'
-      - title: Ehtookellot
+      - title: 'Ehtookellot: Pihlajamäen kirkon kellot'
         start_time: '2027-01-30T18:00:00+02:00'
         end_time: '2027-01-30T18:01:00+02:00'
       - title: Iltahartaus

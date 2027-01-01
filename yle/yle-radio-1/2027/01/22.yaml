@@ -1,9 +1,9 @@
 metadata:
-  generated_at: '2026-12-31T08:59:38.517640+00:00'
+  generated_at: '2027-01-01T09:22:52.360630+00:00'
   git:
     branch: main
-    commit: 0121f6b0137f36f85cfade5b53d000acabb24be7
-  data_hash: 25b1ee6047c1bb176d4ddec572836744b26be6aeef0aeba261498e0c574c1771
+    commit: 8d5f48534a63bb58dc77cea65206216eb2eaaac1
+  data_hash: 3517dcff37236c606f5985d9e6918dd265fbaafe3ccedc307827f2c8e9f1d086
 data:
   Yle Radio 1:
     programmes:
@@ -26,6 +26,27 @@ data:
       - title: Aamusoitto
         start_time: '2027-01-22T07:06:00+02:00'
         end_time: '2027-01-22T08:00:00+02:00'
+        description: |+
+          Fauré: Alkusoitto sarjasta Masques et bergamasques (Orpheus-kamariorkesteri).
+
+          Taffanel: Andante puhallinkvintetosta g-molli (Berliinin filharmoninen puhallinkvintetti). 
+
+          Weiss: Passacaille sarj. luutulle D-duuri (Göran Söllscher, barokkikitara).
+
+          Beethoven: Teema ja muunnelmia septetosta Es-duuri (Lincoln Centerin kamarimusiikkiseuran yhtye).
+
+          Erkel: Palotache (czardas) oopp. Hunyadi László (Tonavan SO/Domonkos Héja).
+
+          Melartin: Preludi op.85/10 (Talvitie) (Risto Kyrö, piano).
+
+          Rossini: Don Basilion aaria "La calunnia è un venticello" oopp. Sevillan parturi (Antti Suhonen ja RSO / Alberto Hold-Garrido).
+
+          Yamada: Punainen sudenkorento (Jean-Pierre Rampal, huilu, ja Lily Laskine, harppu).
+
+          Granados: Espanjalainen tanssi nro 4 "Villanesca" (Alicia de Larrocha, piano).
+
+          Messager: Finaali bal. Les deux pigeons (Kaksi kyyhkystä) (Covent Garden -oopperan ork./Charles Mackerras).
+
       - title: Yle Uutiset ja sää
         start_time: '2027-01-22T08:00:00+02:00'
         end_time: '2027-01-22T08:07:00+02:00'
