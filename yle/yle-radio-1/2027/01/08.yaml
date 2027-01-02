@@ -1,17 +1,42 @@
 metadata:
-  generated_at: '2027-01-01T09:22:48.669358+00:00'
+  generated_at: '2027-01-02T08:50:23.357947+00:00'
   git:
     branch: main
-    commit: 8d5f48534a63bb58dc77cea65206216eb2eaaac1
-  data_hash: 3517dcff37236c606f5985d9e6918dd265fbaafe3ccedc307827f2c8e9f1d086
+    commit: 82d90039d36348c30f460704fbd2ac9bb3474a06
+  data_hash: 5a4e992ddc49b8eb4a719945244d0655513f3b7af92b000bddae53a9a67c9f22
 data:
   Yle Radio 1:
     programmes:
       - title: Yöklassinen
         start_time: '2027-01-08T00:00:00+02:00'
         end_time: '2027-01-08T06:30:00+02:00'
-        description: |-
-          Klassista musiikkia.
+        description: |+
+          Montéclair: Airs tendres (Ensemble Odyssee).
+
+          00:13 Coste: Kuusitoista Johann Straussin suosittua valssia (Jeffrey McFadden, kitara).
+
+          00:30 Hubay: Viulukonsertto n:o 1 a-molli (Concerto dramatique) (Cloë Hanslip ja Bournemouthin SO/Andrew Mogrelia).
+
+          01:03 Bauldeweyn: Missa En douleur en tristesse (Beauty Farm).
+
+          01:31 Mielck: Konserttikappale (Liisa Pohjola, piano, ja RSO/Petri Sakari).
+
+          01:58 Spohr: Klarinettikonsertto n:o 1 c-molli (Andreas Ottensamer ja Rotterdamin FO/Yannick Nézet-Séguin).
+
+          02:21 Mahler: Sinfonia n:o 3 d-molli (Nathalie Stutzmann, altto, Dallasin sinfoniakuoron naisäänet ja Texasin poikakuoro, sekä Dallasin SO/Andrew Litton).
+
+          04:02 Telemann: Sarja kahdelle huilulle, jousille ja continuolle e-molli (Wienin Concentus Musicus/Nikolaus Harnoncourt).
+
+          04:33 Brahms: Pianokvartetto g-molli (Artur Rubinstein ja Guarneri-kvartetti).
+
+          05:12 E.T.A. Hoffmann: Arlequin (Harlekiini), balettimusiikkia (Deutsche Kammerakademie Neuss/Johannes Goritzki).
+
+          05:44 Demersseman: Johdanto ja poloneesi (Nick Byrne, ofikleidi, ja David Miller, piano).
+
+          05:53 Agrell: Sinfonia D-duuri (Drottningholmin barokkiyhtye).
+
+          06:09 Händel: Tra le fiamme (Liekkien keskellä) (Catherine Bott, sopraano, ja Purcell-kvartetti, sekä Caroline Kershaw ja Jane Downer, nokkahuilu & oboe, sekä Tim Amherst, violone, ja Jonathan Manson, sello).
+
       - title: Hartaita säveliä
         start_time: '2027-01-08T06:30:50+02:00'
         end_time: '2027-01-08T06:50:00+02:00'
